@@ -1,0 +1,14 @@
+{
+  "editor_http_status": 200,
+  "editor_html": true,
+  "api_intentionally_offline": true,
+  "connection_refused_executions": [
+    {
+      "id": 20,
+      "status": "success",
+      "error_code": "ECONNREFUSED",
+      "node": "Pending jobs"
+    }
+  ],
+  "all_automation_jobs_unchanged": true
+}

@@ -1,0 +1,16 @@
+{
+  "publisher": "sentence-transformers",
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "license": "Apache-2.0",
+  "license_evidence": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "format": "Official publisher ONNX uint8 AVX2; checksum-pinned, no downloaded Python code",
+  "pooling": {
+    "word_embedding_dimension": 384,
+    "pooling_mode_cls_token": false,
+    "pooling_mode_mean_tokens": true,
+    "pooling_mode_max_tokens": false,
+    "pooling_mode_mean_sqrt_len_tokens": false
+  },
+  "use": "Frozen chunk embeddings plus local LogisticRegression; research-only comparison, not a generative model"
+}

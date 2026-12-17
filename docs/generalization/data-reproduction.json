@@ -1,0 +1,7 @@
+{
+  "isolated_namespace": "data/phase3-reproduction-check",
+  "source_files_reused_after_hash_verification": true,
+  "prepared_hash_matches_frozen_lock": true,
+  "no_production_or_recorded_selection_files_overwritten": true,
+  "models_retrained_in_reproduction_check": false
+}

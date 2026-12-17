@@ -1,0 +1,403 @@
+{
+  "source": "Established synthetic held-out dataset, unchanged; no retraining or threshold tuning",
+  "model_version": "tfidf-lr-6bf19357851cc972",
+  "training_performed": false,
+  "test_examples": 20,
+  "accuracy": 1.0,
+  "classification_report": {
+    "invoice": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "contract": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "certificate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "form": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "other": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    }
+  },
+  "labels": [
+    "invoice",
+    "contract",
+    "certificate",
+    "form",
+    "other"
+  ],
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "selective_accepted": 19,
+  "predictions": [
+    {
+      "id": "invoice-08-en",
+      "expected": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.5289342489777156,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "invoice-08-fr",
+      "expected": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.46542900874727333,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "invoice-06-en",
+      "expected": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.6237415663759807,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "invoice-06-fr",
+      "expected": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.6832625900332124,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-06-en",
+      "expected": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.3712232309756987,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-06-fr",
+      "expected": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.49493092163712216,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-08-en",
+      "expected": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.477566017501378,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-08-fr",
+      "expected": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.4615208613680719,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-09-en",
+      "expected": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.5848224730017265,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-09-fr",
+      "expected": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.6090926216912437,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-11-en",
+      "expected": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.5005644709443968,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-11-fr",
+      "expected": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.6071071527022539,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-12-en",
+      "expected": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.4931665145134966,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-12-fr",
+      "expected": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.5150580793771471,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-09-en",
+      "expected": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.7141205647261324,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-09-fr",
+      "expected": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.708969783872395,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "other-12-en",
+      "expected": "other",
+      "category": "unknown",
+      "candidate_category": "other",
+      "confidence": 0.3616273883198274,
+      "status": "needs_review",
+      "reason": "unfamiliar_vocabulary"
+    },
+    {
+      "id": "other-12-fr",
+      "expected": "other",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.36004613628306265,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "other-01-en",
+      "expected": "other",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.42545413970275836,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "other-01-fr",
+      "expected": "other",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.3638775560422874,
+      "status": "classified",
+      "reason": null
+    }
+  ],
+  "fields": {
+    "extractor_version": "rules-1.0.1",
+    "dataset": "datasets\\field_extraction\\test.json",
+    "dataset_sha256": "e35f79f074d8ee253b07f7ee590a315fe2ab0475ec99cf9154d39c0b35cd7f15",
+    "source": "SYNTHETIC; does not demonstrate real-world extraction accuracy",
+    "documents": 20,
+    "category_distribution": {
+      "invoice": 4,
+      "contract": 4,
+      "certificate": 4,
+      "form": 4,
+      "other": 2,
+      "unknown": 2
+    },
+    "schema_documents": 16,
+    "metric_definition": "Exact top-level schema fields; lists/dictionaries require whole-field matches. Expected nulls count only as TN, never TP. Wrong values count as FP and FN. ISO dates, Decimal-equivalent money, case/accent-sensitive strings; no fuzzy matching.",
+    "overall": {
+      "tp": 81,
+      "fp": 0,
+      "fn": 8,
+      "tn": 23,
+      "slots": 112,
+      "exact": 104,
+      "absent": 23,
+      "precision": 1.0,
+      "recall": 0.9101123595505618,
+      "f1": 0.9529411764705883,
+      "exact_match_accuracy": 0.9285714285714286,
+      "missing_field_accuracy": 1.0
+    },
+    "per_category": {
+      "invoice": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "tn": 9,
+        "slots": 36,
+        "exact": 36,
+        "absent": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match_accuracy": 1.0,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.004221899900585413
+      },
+      "contract": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 3,
+        "tn": 6,
+        "slots": 32,
+        "exact": 29,
+        "absent": 6,
+        "precision": 1.0,
+        "recall": 0.8846153846153846,
+        "f1": 0.9387755102040816,
+        "exact_match_accuracy": 0.90625,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.0029410000424832106
+      },
+      "certificate": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 3,
+        "tn": 6,
+        "slots": 24,
+        "exact": 21,
+        "absent": 6,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "exact_match_accuracy": 0.875,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.0021800000686198473
+      },
+      "form": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 2,
+        "tn": 2,
+        "slots": 20,
+        "exact": 18,
+        "absent": 2,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "exact_match_accuracy": 0.9,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.001847200095653534
+      }
+    },
+    "duration_seconds": 0.011233300319872797,
+    "policy_checks": [
+      {
+        "id": "test-other-newsletter",
+        "category": "other",
+        "no_specialized_data": true,
+        "review_required": false
+      },
+      {
+        "id": "test-other-notes",
+        "category": "other",
+        "no_specialized_data": true,
+        "review_required": false
+      },
+      {
+        "id": "test-unknown-ambiguous",
+        "category": "unknown",
+        "no_specialized_data": true,
+        "review_required": true
+      },
+      {
+        "id": "test-unknown-short",
+        "category": "unknown",
+        "no_specialized_data": true,
+        "review_required": true
+      }
+    ]
+  }
+}

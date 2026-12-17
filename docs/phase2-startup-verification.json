@@ -1,0 +1,8 @@
+{
+  "mode": "automatic",
+  "services": {
+    "api": "started",
+    "frontend": "started",
+    "worker": "started; authenticated queue poll verified"
+  }
+}

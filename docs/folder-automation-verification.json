@@ -1,0 +1,45 @@
+{
+  "verified_at": "2026-12-11T20:12:16.536163+00:00",
+  "schema": "folder_verify_b59bd5ebd15344d5af13db59314579ed",
+  "real_http_worker_ocr": true,
+  "mocked_ocr": false,
+  "results": [
+    {
+      "category": "unknown",
+      "job_status": "needs_review",
+      "ocr_method": "ocr",
+      "ocr_pages": 1,
+      "document_id": "3de587de-d4f6-423a-9c5d-84764f2edc90",
+      "field_count": 0,
+      "extraction_seconds": 0.6127995999995619
+    },
+    {
+      "category": "invoice",
+      "job_status": "ready_for_review",
+      "ocr_method": "ocr",
+      "ocr_pages": 1,
+      "document_id": "42fb66e7-65d4-4098-875a-5dfb84269794",
+      "field_count": 9,
+      "extraction_seconds": 0.8926581999994596
+    },
+    {
+      "category": "certificate",
+      "job_status": "ready_for_review",
+      "ocr_method": "ocr",
+      "ocr_pages": 1,
+      "document_id": "fdbad77d-0b28-4821-a0b9-a0f59dc62917",
+      "field_count": 6,
+      "extraction_seconds": 2.377425399999993
+    }
+  ],
+  "queued_jobs_survived_api_restart": true,
+  "importer_restart_no_duplicate_jobs": true,
+  "no_automatic_approval": true,
+  "account_isolation_verified": true,
+  "original_inbox_files_retained": true,
+  "existing_production_processes_untouched": true,
+  "production_credentials_rotated": false,
+  "n8n_executed": false,
+  "success": true,
+  "owned_processes_stopped": true
+}

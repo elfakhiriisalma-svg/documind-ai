@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv
+data
+uploads
+exports
+output
+tmp
+web/node_modules
+web/dist
+.git
+**/__pycache__

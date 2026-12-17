@@ -1,0 +1,4 @@
+# Optional QA tools; never required by the running application.
+-r dev.txt
+coverage==7.17.5
+pip-audit==2.10.1

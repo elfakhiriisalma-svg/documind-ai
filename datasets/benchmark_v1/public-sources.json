@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ca-invoice",
+    "label": "invoice",
+    "url": "https://www.dds.ca.gov/wp-content/uploads/2023/07/Enclosure-Sample-Invoice-Template.pdf",
+    "downloaded": false,
+    "error_type": "HTTPStatusError"
+  },
+  {
+    "id": "az-invoice",
+    "label": "invoice",
+    "url": "https://www.azed.gov/sites/default/files/2019/02/Invoice%20sample.pdf?id=5c7847d41dcb250aec60e2b6",
+    "downloaded": false,
+    "error_type": "HTTPStatusError"
+  },
+  {
+    "id": "irs-w9",
+    "group": "irs-w9",
+    "label": "form",
+    "language": "en",
+    "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+    "page": 0,
+    "sha256": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+    "downloaded": true
+  },
+  {
+    "id": "fr-cerfa",
+    "group": "fr-cerfa",
+    "label": "form",
+    "language": "fr",
+    "url": "https://www.formulaires.service-public.gouv.fr/cerfas/15776?lang=fr",
+    "page": 0,
+    "sha256": "c28daa99c33ce605a93b50cdbc2cabfc52ee489b3ff236b27071d9dec4061ae7",
+    "downloaded": true
+  },
+  {
+    "id": "uk-contract",
+    "group": "uk-contract",
+    "label": "contract",
+    "language": "en",
+    "url": "https://assets.publishing.service.gov.uk/media/6953ae6897f1c5e3c92a8322/MHCLG__Model_Services_Contract_Terms_and_Conditions.pdf",
+    "page": 0,
+    "sha256": "00f37dbba296eb4f3db214f24cc7f8a478ebe48ab494669e0c494e98424c1f3d",
+    "downloaded": true
+  },
+  {
+    "id": "tx-certificate",
+    "label": "certificate",
+    "url": "https://www.prb.texas.gov/wp-content/uploads/2017/02/Certificate-of-Completion.pdf",
+    "downloaded": false,
+    "error_type": "HTTPStatusError"
+  },
+  {
+    "id": "usgs-report",
+    "label": "other",
+    "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.pdf",
+    "downloaded": false,
+    "error_type": "HTTPStatusError"
+  }
+]

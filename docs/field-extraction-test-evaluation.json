@@ -1,0 +1,1705 @@
+{
+  "extractor_version": "rules-1.0.0",
+  "dataset": "datasets\\field_extraction\\test.json",
+  "dataset_sha256": "e35f79f074d8ee253b07f7ee590a315fe2ab0475ec99cf9154d39c0b35cd7f15",
+  "source": "SYNTHETIC; does not demonstrate real-world extraction accuracy",
+  "documents": 20,
+  "category_distribution": {
+    "invoice": 4,
+    "contract": 4,
+    "certificate": 4,
+    "form": 4,
+    "other": 2,
+    "unknown": 2
+  },
+  "schema_documents": 16,
+  "metric_definition": "Exact top-level schema field match; lists/dictionaries are strict whole-field matches. Missing expected values count only as TN, never TP. Wrong nonnull values count as FP and FN. Dates ISO; money Decimal-equivalent; other strings case/accent-sensitive, no fuzzy matching.",
+  "overall": {
+    "tp": 81,
+    "fp": 0,
+    "fn": 8,
+    "tn": 23,
+    "slots": 112,
+    "exact": 104,
+    "absent": 23,
+    "precision": 1.0,
+    "recall": 0.9101123595505618,
+    "f1": 0.9529411764705883,
+    "exact_match_accuracy": 0.9285714285714286,
+    "missing_field_accuracy": 1.0
+  },
+  "per_category": {
+    "invoice": {
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "tn": 9,
+      "slots": 36,
+      "exact": 36,
+      "absent": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match_accuracy": 1.0,
+      "missing_field_accuracy": 1.0,
+      "documents": 4,
+      "duration_seconds": 0.007863599923439324
+    },
+    "contract": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 3,
+      "tn": 6,
+      "slots": 32,
+      "exact": 29,
+      "absent": 6,
+      "precision": 1.0,
+      "recall": 0.8846153846153846,
+      "f1": 0.9387755102040816,
+      "exact_match_accuracy": 0.90625,
+      "missing_field_accuracy": 1.0,
+      "documents": 4,
+      "duration_seconds": 0.00492340000346303
+    },
+    "certificate": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 3,
+      "tn": 6,
+      "slots": 24,
+      "exact": 21,
+      "absent": 6,
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "exact_match_accuracy": 0.875,
+      "missing_field_accuracy": 1.0,
+      "documents": 4,
+      "duration_seconds": 0.005664799944497645
+    },
+    "form": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 2,
+      "tn": 2,
+      "slots": 20,
+      "exact": 18,
+      "absent": 2,
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353,
+      "exact_match_accuracy": 0.9,
+      "missing_field_accuracy": 1.0,
+      "documents": 4,
+      "duration_seconds": 0.003864800091832876
+    }
+  },
+  "duration_seconds": 0.022362800198607147,
+  "policy_checks": [
+    {
+      "id": "test-other-newsletter",
+      "category": "other",
+      "no_specialized_data": true,
+      "review_required": false
+    },
+    {
+      "id": "test-other-notes",
+      "category": "other",
+      "no_specialized_data": true,
+      "review_required": false
+    },
+    {
+      "id": "test-unknown-ambiguous",
+      "category": "unknown",
+      "no_specialized_data": true,
+      "review_required": true
+    },
+    {
+      "id": "test-unknown-short",
+      "category": "unknown",
+      "no_specialized_data": true,
+      "review_required": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "test-invoice-fr-reordered",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "FACTURE\nClient: Librairie Aube\nTotal TTC: 2 500,50 MAD\nDate de facture: 28 octobre 2026\nFournisseur: Atelier Érable\nFacture N° FIN-901\nÉchéance: 30/11/2026\nMontant TVA: 416,75 MAD\nSous-total: 2083,75 MAD",
+      "ground_truth": {
+        "invoice_number": "FIN-901",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Atelier Érable",
+        "customer_name": "Librairie Aube",
+        "subtotal": "2083.75",
+        "tax_amount": "416.75",
+        "total_amount": "2500.50",
+        "currency": "MAD"
+      },
+      "result": {
+        "data": {
+          "invoice_number": "FIN-901",
+          "invoice_date": "2026-10-28",
+          "due_date": "2026-11-30",
+          "supplier_name": "Atelier Érable",
+          "customer_name": "Librairie Aube",
+          "subtotal": "2083.75",
+          "tax_amount": "416.75",
+          "total_amount": "2500.50",
+          "currency": "MAD"
+        },
+        "evidence": [
+          {
+            "field": "invoice_number",
+            "raw_value": "FIN-901",
+            "snippet": "Facture N° FIN-901",
+            "start": 116,
+            "end": 134
+          },
+          {
+            "field": "invoice_date",
+            "raw_value": "28 octobre 2026",
+            "snippet": "Date de facture: 28 octobre 2026",
+            "start": 55,
+            "end": 87
+          },
+          {
+            "field": "due_date",
+            "raw_value": "30/11/2026",
+            "snippet": "Échéance: 30/11/2026",
+            "start": 135,
+            "end": 155
+          },
+          {
+            "field": "supplier_name",
+            "raw_value": "Atelier Érable",
+            "snippet": "Fournisseur: Atelier Érable",
+            "start": 88,
+            "end": 115
+          },
+          {
+            "field": "customer_name",
+            "raw_value": "Librairie Aube",
+            "snippet": "Client: Librairie Aube",
+            "start": 8,
+            "end": 30
+          },
+          {
+            "field": "subtotal",
+            "raw_value": "2083,75 MAD",
+            "snippet": "Sous-total: 2083,75 MAD",
+            "start": 180,
+            "end": 203
+          },
+          {
+            "field": "tax_amount",
+            "raw_value": "416,75 MAD",
+            "snippet": "Montant TVA: 416,75 MAD",
+            "start": 156,
+            "end": 179
+          },
+          {
+            "field": "total_amount",
+            "raw_value": "2 500,50 MAD",
+            "snippet": "Total TTC: 2 500,50 MAD",
+            "start": 31,
+            "end": 54
+          },
+          {
+            "field": "currency",
+            "raw_value": "2083,75 MAD",
+            "snippet": "Sous-total: 2083,75 MAD",
+            "start": 180,
+            "end": 203
+          },
+          {
+            "field": "currency",
+            "raw_value": "416,75 MAD",
+            "snippet": "Montant TVA: 416,75 MAD",
+            "start": 156,
+            "end": 179
+          },
+          {
+            "field": "currency",
+            "raw_value": "2 500,50 MAD",
+            "snippet": "Total TTC: 2 500,50 MAD",
+            "start": 31,
+            "end": 54
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.00621669995598495,
+      "errors": []
+    },
+    {
+      "id": "test-invoice-us-money",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice No.: FIN-902\nBill To: Fern College\nSeller: Opal Office\nDue Date: November 30, 2026\nInvoice Date: 2026-10-28\nSubtotal: 1,000.40 EUR\nTax: 250.10 EUR\nGrand Total: 1,250.50 EUR",
+      "ground_truth": {
+        "invoice_number": "FIN-902",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Opal Office",
+        "customer_name": "Fern College",
+        "subtotal": "1000.40",
+        "tax_amount": "250.10",
+        "total_amount": "1250.50",
+        "currency": "EUR"
+      },
+      "result": {
+        "data": {
+          "invoice_number": "FIN-902",
+          "invoice_date": "2026-10-28",
+          "due_date": "2026-11-30",
+          "supplier_name": "Opal Office",
+          "customer_name": "Fern College",
+          "subtotal": "1000.40",
+          "tax_amount": "250.10",
+          "total_amount": "1250.50",
+          "currency": "EUR"
+        },
+        "evidence": [
+          {
+            "field": "invoice_number",
+            "raw_value": "FIN-902",
+            "snippet": "Invoice No.: FIN-902",
+            "start": 8,
+            "end": 28
+          },
+          {
+            "field": "invoice_date",
+            "raw_value": "2026-10-28",
+            "snippet": "Invoice Date: 2026-10-28",
+            "start": 99,
+            "end": 123
+          },
+          {
+            "field": "due_date",
+            "raw_value": "November 30, 2026",
+            "snippet": "Due Date: November 30, 2026",
+            "start": 71,
+            "end": 98
+          },
+          {
+            "field": "supplier_name",
+            "raw_value": "Opal Office",
+            "snippet": "Seller: Opal Office",
+            "start": 51,
+            "end": 70
+          },
+          {
+            "field": "customer_name",
+            "raw_value": "Fern College",
+            "snippet": "Bill To: Fern College",
+            "start": 29,
+            "end": 50
+          },
+          {
+            "field": "subtotal",
+            "raw_value": "1,000.40 EUR",
+            "snippet": "Subtotal: 1,000.40 EUR",
+            "start": 124,
+            "end": 146
+          },
+          {
+            "field": "tax_amount",
+            "raw_value": "250.10 EUR",
+            "snippet": "Tax: 250.10 EUR",
+            "start": 147,
+            "end": 162
+          },
+          {
+            "field": "total_amount",
+            "raw_value": "1,250.50 EUR",
+            "snippet": "Grand Total: 1,250.50 EUR",
+            "start": 163,
+            "end": 188
+          },
+          {
+            "field": "currency",
+            "raw_value": "1,000.40 EUR",
+            "snippet": "Subtotal: 1,000.40 EUR",
+            "start": 124,
+            "end": 146
+          },
+          {
+            "field": "currency",
+            "raw_value": "250.10 EUR",
+            "snippet": "Tax: 250.10 EUR",
+            "start": 147,
+            "end": 162
+          },
+          {
+            "field": "currency",
+            "raw_value": "1,250.50 EUR",
+            "snippet": "Grand Total: 1,250.50 EUR",
+            "start": 163,
+            "end": 188
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.000826900009997189,
+      "errors": []
+    },
+    {
+      "id": "test-invoice-missing-total",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice  Number: FIN-903\nSupplier: Valley Press\nCustomer: Slate Museum\nInvoice Date: 28/10/2026\nSubtotal: 900.00\nTax Amount: 180.00",
+      "ground_truth": {
+        "invoice_number": "FIN-903",
+        "invoice_date": "2026-10-28",
+        "due_date": null,
+        "supplier_name": "Valley Press",
+        "customer_name": "Slate Museum",
+        "subtotal": "900.00",
+        "tax_amount": "180.00",
+        "total_amount": null,
+        "currency": null
+      },
+      "result": {
+        "data": {
+          "invoice_number": "FIN-903",
+          "invoice_date": "2026-10-28",
+          "due_date": null,
+          "supplier_name": "Valley Press",
+          "customer_name": "Slate Museum",
+          "subtotal": "900.00",
+          "tax_amount": "180.00",
+          "total_amount": null,
+          "currency": null
+        },
+        "evidence": [
+          {
+            "field": "invoice_number",
+            "raw_value": "FIN-903",
+            "snippet": "Invoice  Number: FIN-903",
+            "start": 8,
+            "end": 32
+          },
+          {
+            "field": "invoice_date",
+            "raw_value": "28/10/2026",
+            "snippet": "Invoice Date: 28/10/2026",
+            "start": 79,
+            "end": 103
+          },
+          {
+            "field": "supplier_name",
+            "raw_value": "Valley Press",
+            "snippet": "Supplier: Valley Press",
+            "start": 33,
+            "end": 55
+          },
+          {
+            "field": "customer_name",
+            "raw_value": "Slate Museum",
+            "snippet": "Customer: Slate Museum",
+            "start": 56,
+            "end": 78
+          },
+          {
+            "field": "subtotal",
+            "raw_value": "900.00",
+            "snippet": "Subtotal: 900.00",
+            "start": 104,
+            "end": 120
+          },
+          {
+            "field": "tax_amount",
+            "raw_value": "180.00",
+            "snippet": "Tax Amount: 180.00",
+            "start": 121,
+            "end": 139
+          }
+        ],
+        "missing_fields": [
+          "due_date",
+          "total_amount",
+          "currency"
+        ],
+        "review_issues": [
+          {
+            "field": "total_amount",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.00041550002060830593,
+      "errors": []
+    },
+    {
+      "id": "test-invoice-conflicts",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice Number: FIN-904\nInvoice Date: 04/05/2026\nTotal: 100.00 USD\nTotal: 200.00 USD\nCustomer: North Studio",
+      "ground_truth": {
+        "invoice_number": "FIN-904",
+        "invoice_date": null,
+        "due_date": null,
+        "supplier_name": null,
+        "customer_name": "North Studio",
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": null,
+        "currency": "USD"
+      },
+      "result": {
+        "data": {
+          "invoice_number": "FIN-904",
+          "invoice_date": null,
+          "due_date": null,
+          "supplier_name": null,
+          "customer_name": "North Studio",
+          "subtotal": null,
+          "tax_amount": null,
+          "total_amount": null,
+          "currency": "USD"
+        },
+        "evidence": [
+          {
+            "field": "invoice_number",
+            "raw_value": "FIN-904",
+            "snippet": "Invoice Number: FIN-904",
+            "start": 8,
+            "end": 31
+          },
+          {
+            "field": "invoice_date",
+            "raw_value": "04/05/2026",
+            "snippet": "Invoice Date: 04/05/2026",
+            "start": 32,
+            "end": 56
+          },
+          {
+            "field": "customer_name",
+            "raw_value": "North Studio",
+            "snippet": "Customer: North Studio",
+            "start": 93,
+            "end": 115
+          },
+          {
+            "field": "total_amount",
+            "raw_value": "100.00 USD",
+            "snippet": "Total: 100.00 USD",
+            "start": 57,
+            "end": 74
+          },
+          {
+            "field": "total_amount",
+            "raw_value": "200.00 USD",
+            "snippet": "Total: 200.00 USD",
+            "start": 75,
+            "end": 92
+          },
+          {
+            "field": "currency",
+            "raw_value": "100.00 USD",
+            "snippet": "Total: 100.00 USD",
+            "start": 57,
+            "end": 74
+          },
+          {
+            "field": "currency",
+            "raw_value": "200.00 USD",
+            "snippet": "Total: 200.00 USD",
+            "start": 75,
+            "end": 92
+          }
+        ],
+        "missing_fields": [
+          "invoice_date",
+          "due_date",
+          "supplier_name",
+          "subtotal",
+          "tax_amount",
+          "total_amount"
+        ],
+        "review_issues": [
+          {
+            "field": "invoice_date",
+            "code": "ambiguous_value",
+            "message": "Conflicting, invalid or ambiguous values were left null. Inspect the evidence."
+          },
+          {
+            "field": "total_amount",
+            "code": "ambiguous_value",
+            "message": "Conflicting, invalid or ambiguous values were left null. Inspect the evidence."
+          },
+          {
+            "field": "total_amount",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.00040449993684887886,
+      "errors": []
+    },
+    {
+      "id": "test-contract-three-parties",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "SUPPLY CONTRACT\nContract Reference: SUP-711\nParty 1: Amber Mills\nParty 2: Ocean Trading\nParty 3: Willow Storage\nSigning Date: 28/10/2026\nEffective Date: 2026-12-01\nExpiration Date: 2027-12-31\nContract Amount: 12 500,50 EUR",
+      "ground_truth": {
+        "contract_title": "SUPPLY CONTRACT",
+        "contract_reference": "SUP-711",
+        "parties": [
+          "Amber Mills",
+          "Ocean Trading",
+          "Willow Storage"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-12-01",
+        "expiration_date": "2027-12-31",
+        "contract_amount": "12500.50",
+        "currency": "EUR"
+      },
+      "result": {
+        "data": {
+          "contract_title": "SUPPLY CONTRACT",
+          "contract_reference": "SUP-711",
+          "parties": [
+            "Amber Mills",
+            "Ocean Trading",
+            "Willow Storage"
+          ],
+          "signing_date": "2026-10-28",
+          "effective_date": "2026-12-01",
+          "expiration_date": "2027-12-31",
+          "contract_amount": "12500.50",
+          "currency": "EUR"
+        },
+        "evidence": [
+          {
+            "field": "contract_title",
+            "raw_value": "SUPPLY CONTRACT",
+            "snippet": "SUPPLY CONTRACT",
+            "start": 0,
+            "end": 15
+          },
+          {
+            "field": "contract_reference",
+            "raw_value": "SUP-711",
+            "snippet": "Contract Reference: SUP-711",
+            "start": 16,
+            "end": 43
+          },
+          {
+            "field": "parties",
+            "raw_value": "Amber Mills",
+            "snippet": "Party 1: Amber Mills",
+            "start": 44,
+            "end": 64
+          },
+          {
+            "field": "parties",
+            "raw_value": "Ocean Trading",
+            "snippet": "Party 2: Ocean Trading",
+            "start": 65,
+            "end": 87
+          },
+          {
+            "field": "parties",
+            "raw_value": "Willow Storage",
+            "snippet": "Party 3: Willow Storage",
+            "start": 88,
+            "end": 111
+          },
+          {
+            "field": "signing_date",
+            "raw_value": "28/10/2026",
+            "snippet": "Signing Date: 28/10/2026",
+            "start": 112,
+            "end": 136
+          },
+          {
+            "field": "effective_date",
+            "raw_value": "2026-12-01",
+            "snippet": "Effective Date: 2026-12-01",
+            "start": 137,
+            "end": 163
+          },
+          {
+            "field": "expiration_date",
+            "raw_value": "2027-12-31",
+            "snippet": "Expiration Date: 2027-12-31",
+            "start": 164,
+            "end": 191
+          },
+          {
+            "field": "contract_amount",
+            "raw_value": "12 500,50 EUR",
+            "snippet": "Contract Amount: 12 500,50 EUR",
+            "start": 192,
+            "end": 222
+          },
+          {
+            "field": "currency",
+            "raw_value": "12 500,50 EUR",
+            "snippet": "Contract Amount: 12 500,50 EUR",
+            "start": 192,
+            "end": 222
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.002627899986691773,
+      "errors": []
+    },
+    {
+      "id": "test-contract-fr",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "CONTRAT DE PRESTATION\nDate de signature: 28 octobre 2026\nRéférence du contrat: PRE-712\nPartie 1: Studio Quartz\nPartie 2: Éditions Saule\nDate d'effet: 2026-11-15\nDate de fin: 2027-11-15\nMontant du contrat: 4000.00 CHF",
+      "ground_truth": {
+        "contract_title": "CONTRAT DE PRESTATION",
+        "contract_reference": "PRE-712",
+        "parties": [
+          "Studio Quartz",
+          "Éditions Saule"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-11-15",
+        "expiration_date": "2027-11-15",
+        "contract_amount": "4000.00",
+        "currency": "CHF"
+      },
+      "result": {
+        "data": {
+          "contract_title": "CONTRAT DE PRESTATION",
+          "contract_reference": "PRE-712",
+          "parties": [
+            "Studio Quartz",
+            "Éditions Saule"
+          ],
+          "signing_date": "2026-10-28",
+          "effective_date": "2026-11-15",
+          "expiration_date": "2027-11-15",
+          "contract_amount": "4000.00",
+          "currency": "CHF"
+        },
+        "evidence": [
+          {
+            "field": "contract_title",
+            "raw_value": "CONTRAT DE PRESTATION",
+            "snippet": "CONTRAT DE PRESTATION",
+            "start": 0,
+            "end": 21
+          },
+          {
+            "field": "contract_reference",
+            "raw_value": "PRE-712",
+            "snippet": "Référence du contrat: PRE-712",
+            "start": 57,
+            "end": 86
+          },
+          {
+            "field": "parties",
+            "raw_value": "Studio Quartz",
+            "snippet": "Partie 1: Studio Quartz",
+            "start": 87,
+            "end": 110
+          },
+          {
+            "field": "parties",
+            "raw_value": "Éditions Saule",
+            "snippet": "Partie 2: Éditions Saule",
+            "start": 111,
+            "end": 135
+          },
+          {
+            "field": "signing_date",
+            "raw_value": "28 octobre 2026",
+            "snippet": "Date de signature: 28 octobre 2026",
+            "start": 22,
+            "end": 56
+          },
+          {
+            "field": "effective_date",
+            "raw_value": "2026-11-15",
+            "snippet": "Date d'effet: 2026-11-15",
+            "start": 136,
+            "end": 160
+          },
+          {
+            "field": "expiration_date",
+            "raw_value": "2027-11-15",
+            "snippet": "Date de fin: 2027-11-15",
+            "start": 161,
+            "end": 184
+          },
+          {
+            "field": "contract_amount",
+            "raw_value": "4000.00 CHF",
+            "snippet": "Montant du contrat: 4000.00 CHF",
+            "start": 185,
+            "end": 216
+          },
+          {
+            "field": "currency",
+            "raw_value": "4000.00 CHF",
+            "snippet": "Montant du contrat: 4000.00 CHF",
+            "start": 185,
+            "end": 216
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.0005602999590337276,
+      "errors": []
+    },
+    {
+      "id": "test-contract-dollar",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "SERVICE AGREEMENT\nContract Reference: AMB-713\nParty 1: Iris Works\nParty 2: Kite Labs\nEffective Date: 05/06/2026\nContract Amount: $ 700.00",
+      "ground_truth": {
+        "contract_title": "SERVICE AGREEMENT",
+        "contract_reference": "AMB-713",
+        "parties": [
+          "Iris Works",
+          "Kite Labs"
+        ],
+        "signing_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": "700.00",
+        "currency": null
+      },
+      "result": {
+        "data": {
+          "contract_title": "SERVICE AGREEMENT",
+          "contract_reference": "AMB-713",
+          "parties": [
+            "Iris Works",
+            "Kite Labs"
+          ],
+          "signing_date": null,
+          "effective_date": null,
+          "expiration_date": null,
+          "contract_amount": "700.00",
+          "currency": null
+        },
+        "evidence": [
+          {
+            "field": "contract_title",
+            "raw_value": "SERVICE AGREEMENT",
+            "snippet": "SERVICE AGREEMENT",
+            "start": 0,
+            "end": 17
+          },
+          {
+            "field": "contract_reference",
+            "raw_value": "AMB-713",
+            "snippet": "Contract Reference: AMB-713",
+            "start": 18,
+            "end": 45
+          },
+          {
+            "field": "parties",
+            "raw_value": "Iris Works",
+            "snippet": "Party 1: Iris Works",
+            "start": 46,
+            "end": 65
+          },
+          {
+            "field": "parties",
+            "raw_value": "Kite Labs",
+            "snippet": "Party 2: Kite Labs",
+            "start": 66,
+            "end": 84
+          },
+          {
+            "field": "effective_date",
+            "raw_value": "05/06/2026",
+            "snippet": "Effective Date: 05/06/2026",
+            "start": 85,
+            "end": 111
+          },
+          {
+            "field": "contract_amount",
+            "raw_value": "$ 700.00",
+            "snippet": "Contract Amount: $ 700.00",
+            "start": 112,
+            "end": 137
+          },
+          {
+            "field": "currency",
+            "raw_value": "$ 700.00",
+            "snippet": "Contract Amount: $ 700.00",
+            "start": 112,
+            "end": 137
+          }
+        ],
+        "missing_fields": [
+          "signing_date",
+          "effective_date",
+          "expiration_date",
+          "currency"
+        ],
+        "review_issues": [
+          {
+            "field": "effective_date",
+            "code": "ambiguous_value",
+            "message": "Conflicting, invalid or ambiguous values were left null. Inspect the evidence."
+          },
+          {
+            "field": "currency",
+            "code": "ambiguous_currency",
+            "message": "Currency symbols or multiple currencies cannot be resolved safely."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.0005555000388994813,
+      "errors": []
+    },
+    {
+      "id": "test-contract-prose",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "CONSULTING CONTRACT\nContract Reference: TXT-714\nThis agreement is between Cobalt Design and Maple Labs.\nThe parties executed this contract on 28 October 2026.\nRemuneration is 9500 MAD for the full engagement.",
+      "ground_truth": {
+        "contract_title": "CONSULTING CONTRACT",
+        "contract_reference": "TXT-714",
+        "parties": [
+          "Cobalt Design",
+          "Maple Labs"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": "9500",
+        "currency": "MAD"
+      },
+      "result": {
+        "data": {
+          "contract_title": "CONSULTING CONTRACT",
+          "contract_reference": "TXT-714",
+          "parties": [
+            "Cobalt Design",
+            "Maple Labs"
+          ],
+          "signing_date": null,
+          "effective_date": null,
+          "expiration_date": null,
+          "contract_amount": null,
+          "currency": null
+        },
+        "evidence": [
+          {
+            "field": "contract_title",
+            "raw_value": "CONSULTING CONTRACT",
+            "snippet": "CONSULTING CONTRACT",
+            "start": 0,
+            "end": 19
+          },
+          {
+            "field": "contract_reference",
+            "raw_value": "TXT-714",
+            "snippet": "Contract Reference: TXT-714",
+            "start": 20,
+            "end": 47
+          },
+          {
+            "field": "parties",
+            "raw_value": "Cobalt Design",
+            "snippet": "between Cobalt Design and Maple Labs.",
+            "start": 66,
+            "end": 103
+          },
+          {
+            "field": "parties",
+            "raw_value": "Maple Labs",
+            "snippet": "between Cobalt Design and Maple Labs.",
+            "start": 66,
+            "end": 103
+          }
+        ],
+        "missing_fields": [
+          "signing_date",
+          "effective_date",
+          "expiration_date",
+          "contract_amount",
+          "currency"
+        ],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.001179700018838048,
+      "errors": [
+        {
+          "field": "signing_date",
+          "expected": "2026-10-28",
+          "actual": null
+        },
+        {
+          "field": "contract_amount",
+          "expected": "9500",
+          "actual": null
+        },
+        {
+          "field": "currency",
+          "expected": "MAD",
+          "actual": null
+        }
+      ]
+    },
+    {
+      "id": "test-certificate-fr",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICAT DE RÉUSSITE\nNuméro de certificat: CER-801\nBénéficiaire: Inès Rami\nÉmis par: Institut Horizon\nDate de délivrance: 28 octobre 2026\nDate d'expiration: 2028-10-28",
+      "ground_truth": {
+        "certificate_type": "CERTIFICAT DE RÉUSSITE",
+        "certificate_number": "CER-801",
+        "issuer": "Institut Horizon",
+        "recipient_name": "Inès Rami",
+        "issue_date": "2026-10-28",
+        "expiration_date": "2028-10-28"
+      },
+      "result": {
+        "data": {
+          "certificate_type": "CERTIFICAT DE RÉUSSITE",
+          "certificate_number": "CER-801",
+          "issuer": "Institut Horizon",
+          "recipient_name": "Inès Rami",
+          "issue_date": "2026-10-28",
+          "expiration_date": "2028-10-28"
+        },
+        "evidence": [
+          {
+            "field": "certificate_type",
+            "raw_value": "CERTIFICAT DE RÉUSSITE",
+            "snippet": "CERTIFICAT DE RÉUSSITE",
+            "start": 0,
+            "end": 22
+          },
+          {
+            "field": "certificate_number",
+            "raw_value": "CER-801",
+            "snippet": "Numéro de certificat: CER-801",
+            "start": 23,
+            "end": 52
+          },
+          {
+            "field": "issuer",
+            "raw_value": "Institut Horizon",
+            "snippet": "Émis par: Institut Horizon",
+            "start": 77,
+            "end": 103
+          },
+          {
+            "field": "recipient_name",
+            "raw_value": "Inès Rami",
+            "snippet": "Bénéficiaire: Inès Rami",
+            "start": 53,
+            "end": 76
+          },
+          {
+            "field": "issue_date",
+            "raw_value": "28 octobre 2026",
+            "snippet": "Date de délivrance: 28 octobre 2026",
+            "start": 104,
+            "end": 139
+          },
+          {
+            "field": "expiration_date",
+            "raw_value": "2028-10-28",
+            "snippet": "Date d'expiration: 2028-10-28",
+            "start": 140,
+            "end": 169
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.003713599988259375,
+      "errors": []
+    },
+    {
+      "id": "test-certificate-en",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICATE OF ATTENDANCE\nCertificate Number: CER-802\nIssued By: Dune Academy\nAwarded To: Yara Flint\nIssue Date: October 28, 2026",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF ATTENDANCE",
+        "certificate_number": "CER-802",
+        "issuer": "Dune Academy",
+        "recipient_name": "Yara Flint",
+        "issue_date": "2026-10-28",
+        "expiration_date": null
+      },
+      "result": {
+        "data": {
+          "certificate_type": "CERTIFICATE OF ATTENDANCE",
+          "certificate_number": "CER-802",
+          "issuer": "Dune Academy",
+          "recipient_name": "Yara Flint",
+          "issue_date": "2026-10-28",
+          "expiration_date": null
+        },
+        "evidence": [
+          {
+            "field": "certificate_type",
+            "raw_value": "CERTIFICATE OF ATTENDANCE",
+            "snippet": "CERTIFICATE OF ATTENDANCE",
+            "start": 0,
+            "end": 25
+          },
+          {
+            "field": "certificate_number",
+            "raw_value": "CER-802",
+            "snippet": "Certificate Number: CER-802",
+            "start": 26,
+            "end": 53
+          },
+          {
+            "field": "issuer",
+            "raw_value": "Dune Academy",
+            "snippet": "Issued By: Dune Academy",
+            "start": 54,
+            "end": 77
+          },
+          {
+            "field": "recipient_name",
+            "raw_value": "Yara Flint",
+            "snippet": "Awarded To: Yara Flint",
+            "start": 78,
+            "end": 100
+          },
+          {
+            "field": "issue_date",
+            "raw_value": "October 28, 2026",
+            "snippet": "Issue Date: October 28, 2026",
+            "start": 101,
+            "end": 129
+          }
+        ],
+        "missing_fields": [
+          "expiration_date"
+        ],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.00044790003448724747,
+      "errors": []
+    },
+    {
+      "id": "test-certificate-ambiguous",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "PROFESSIONAL CERTIFICATE\nCertificate Number: CER-803\nIssuer: Lake Institute\nRecipient: Sara Bloom\nIssue Date: 31/02/2026\nRecipient: Sami Bloom",
+      "ground_truth": {
+        "certificate_type": "PROFESSIONAL CERTIFICATE",
+        "certificate_number": "CER-803",
+        "issuer": "Lake Institute",
+        "recipient_name": null,
+        "issue_date": null,
+        "expiration_date": null
+      },
+      "result": {
+        "data": {
+          "certificate_type": "PROFESSIONAL CERTIFICATE",
+          "certificate_number": "CER-803",
+          "issuer": "Lake Institute",
+          "recipient_name": null,
+          "issue_date": null,
+          "expiration_date": null
+        },
+        "evidence": [
+          {
+            "field": "certificate_type",
+            "raw_value": "PROFESSIONAL CERTIFICATE",
+            "snippet": "PROFESSIONAL CERTIFICATE",
+            "start": 0,
+            "end": 24
+          },
+          {
+            "field": "certificate_number",
+            "raw_value": "CER-803",
+            "snippet": "Certificate Number: CER-803",
+            "start": 25,
+            "end": 52
+          },
+          {
+            "field": "issuer",
+            "raw_value": "Lake Institute",
+            "snippet": "Issuer: Lake Institute",
+            "start": 53,
+            "end": 75
+          },
+          {
+            "field": "recipient_name",
+            "raw_value": "Sara Bloom",
+            "snippet": "Recipient: Sara Bloom",
+            "start": 76,
+            "end": 97
+          },
+          {
+            "field": "recipient_name",
+            "raw_value": "Sami Bloom",
+            "snippet": "Recipient: Sami Bloom",
+            "start": 121,
+            "end": 142
+          },
+          {
+            "field": "issue_date",
+            "raw_value": "31/02/2026",
+            "snippet": "Issue Date: 31/02/2026",
+            "start": 98,
+            "end": 120
+          }
+        ],
+        "missing_fields": [
+          "recipient_name",
+          "issue_date",
+          "expiration_date"
+        ],
+        "review_issues": [
+          {
+            "field": "recipient_name",
+            "code": "ambiguous_value",
+            "message": "Conflicting, invalid or ambiguous values were left null. Inspect the evidence."
+          },
+          {
+            "field": "issue_date",
+            "code": "ambiguous_value",
+            "message": "Conflicting, invalid or ambiguous values were left null. Inspect the evidence."
+          },
+          {
+            "field": "recipient_name",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.000458399998024106,
+      "errors": []
+    },
+    {
+      "id": "test-certificate-prose",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICATE OF MERIT\nThis award is presented to Lina Cove for outstanding research.\nGranted by Aurora Council on October 28, 2026.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF MERIT",
+        "certificate_number": null,
+        "issuer": "Aurora Council",
+        "recipient_name": "Lina Cove",
+        "issue_date": "2026-10-28",
+        "expiration_date": null
+      },
+      "result": {
+        "data": {
+          "certificate_type": "CERTIFICATE OF MERIT",
+          "certificate_number": null,
+          "issuer": null,
+          "recipient_name": null,
+          "issue_date": null,
+          "expiration_date": null
+        },
+        "evidence": [
+          {
+            "field": "certificate_type",
+            "raw_value": "CERTIFICATE OF MERIT",
+            "snippet": "CERTIFICATE OF MERIT",
+            "start": 0,
+            "end": 20
+          }
+        ],
+        "missing_fields": [
+          "certificate_number",
+          "issuer",
+          "recipient_name",
+          "issue_date",
+          "expiration_date"
+        ],
+        "review_issues": [
+          {
+            "field": "recipient_name",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.0010448999237269163,
+      "errors": [
+        {
+          "field": "issuer",
+          "expected": "Aurora Council",
+          "actual": null
+        },
+        {
+          "field": "recipient_name",
+          "expected": "Lina Cove",
+          "actual": null
+        },
+        {
+          "field": "issue_date",
+          "expected": "2026-10-28",
+          "actual": null
+        }
+      ]
+    },
+    {
+      "id": "test-form-fr",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "FORMULAIRE DE CANDIDATURE\nRéférence du formulaire: FRM-601\nDate de soumission: 28 octobre 2026\nNom du demandeur: Émile Rivière\nCourriel: emile@example.test\nVille: Rabat",
+      "ground_truth": {
+        "form_title": "FORMULAIRE DE CANDIDATURE",
+        "form_reference": "FRM-601",
+        "applicant_name": "Émile Rivière",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Courriel": "emile@example.test",
+          "Ville": "Rabat"
+        }
+      },
+      "result": {
+        "data": {
+          "form_title": "FORMULAIRE DE CANDIDATURE",
+          "form_reference": "FRM-601",
+          "applicant_name": "Émile Rivière",
+          "submission_date": "2026-10-28",
+          "identified_fields": {
+            "Courriel": "emile@example.test",
+            "Ville": "Rabat"
+          }
+        },
+        "evidence": [
+          {
+            "field": "identified_fields.Courriel",
+            "raw_value": "emile@example.test",
+            "snippet": "Courriel: emile@example.test",
+            "start": 127,
+            "end": 155
+          },
+          {
+            "field": "identified_fields.Ville",
+            "raw_value": "Rabat",
+            "snippet": "Ville: Rabat",
+            "start": 156,
+            "end": 168
+          },
+          {
+            "field": "form_title",
+            "raw_value": "FORMULAIRE DE CANDIDATURE",
+            "snippet": "FORMULAIRE DE CANDIDATURE",
+            "start": 0,
+            "end": 25
+          },
+          {
+            "field": "form_reference",
+            "raw_value": "FRM-601",
+            "snippet": "Référence du formulaire: FRM-601",
+            "start": 26,
+            "end": 58
+          },
+          {
+            "field": "applicant_name",
+            "raw_value": "Émile Rivière",
+            "snippet": "Nom du demandeur: Émile Rivière",
+            "start": 95,
+            "end": 126
+          },
+          {
+            "field": "submission_date",
+            "raw_value": "28 octobre 2026",
+            "snippet": "Date de soumission: 28 octobre 2026",
+            "start": 59,
+            "end": 94
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.002812499995343387,
+      "errors": []
+    },
+    {
+      "id": "test-form-en",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "EQUIPMENT REQUEST FORM\nForm Number: FRM-602\nFull Name: Adam Stone\nSubmission Date: 2026-10-28\nItem: Monitor\nQuantity: 2\nManager: Leila Bay",
+      "ground_truth": {
+        "form_title": "EQUIPMENT REQUEST FORM",
+        "form_reference": "FRM-602",
+        "applicant_name": "Adam Stone",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Item": "Monitor",
+          "Quantity": "2",
+          "Manager": "Leila Bay"
+        }
+      },
+      "result": {
+        "data": {
+          "form_title": "EQUIPMENT REQUEST FORM",
+          "form_reference": "FRM-602",
+          "applicant_name": "Adam Stone",
+          "submission_date": "2026-10-28",
+          "identified_fields": {
+            "Item": "Monitor",
+            "Quantity": "2",
+            "Manager": "Leila Bay"
+          }
+        },
+        "evidence": [
+          {
+            "field": "identified_fields.Item",
+            "raw_value": "Monitor",
+            "snippet": "Item: Monitor",
+            "start": 94,
+            "end": 107
+          },
+          {
+            "field": "identified_fields.Quantity",
+            "raw_value": "2",
+            "snippet": "Quantity: 2",
+            "start": 108,
+            "end": 119
+          },
+          {
+            "field": "identified_fields.Manager",
+            "raw_value": "Leila Bay",
+            "snippet": "Manager: Leila Bay",
+            "start": 120,
+            "end": 138
+          },
+          {
+            "field": "form_title",
+            "raw_value": "EQUIPMENT REQUEST FORM",
+            "snippet": "EQUIPMENT REQUEST FORM",
+            "start": 0,
+            "end": 22
+          },
+          {
+            "field": "form_reference",
+            "raw_value": "FRM-602",
+            "snippet": "Form Number: FRM-602",
+            "start": 23,
+            "end": 43
+          },
+          {
+            "field": "applicant_name",
+            "raw_value": "Adam Stone",
+            "snippet": "Full Name: Adam Stone",
+            "start": 44,
+            "end": 65
+          },
+          {
+            "field": "submission_date",
+            "raw_value": "2026-10-28",
+            "snippet": "Submission Date: 2026-10-28",
+            "start": 66,
+            "end": 93
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false
+      },
+      "duration_seconds": 0.0004376000724732876,
+      "errors": []
+    },
+    {
+      "id": "test-form-empty",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "CONTACT UPDATE FORM\nForm Reference: FRM-603\nApplicant Name: ____\nSubmission Date: ____\nEmail: ____\nPhone: ____",
+      "ground_truth": {
+        "form_title": "CONTACT UPDATE FORM",
+        "form_reference": "FRM-603",
+        "applicant_name": null,
+        "submission_date": null,
+        "identified_fields": {
+          "Email": null,
+          "Phone": null
+        }
+      },
+      "result": {
+        "data": {
+          "form_title": "CONTACT UPDATE FORM",
+          "form_reference": "FRM-603",
+          "applicant_name": null,
+          "submission_date": null,
+          "identified_fields": {
+            "Email": null,
+            "Phone": null
+          }
+        },
+        "evidence": [
+          {
+            "field": "identified_fields.Email",
+            "raw_value": "____",
+            "snippet": "Email: ____",
+            "start": 87,
+            "end": 98
+          },
+          {
+            "field": "identified_fields.Phone",
+            "raw_value": "____",
+            "snippet": "Phone: ____",
+            "start": 99,
+            "end": 110
+          },
+          {
+            "field": "form_title",
+            "raw_value": "CONTACT UPDATE FORM",
+            "snippet": "CONTACT UPDATE FORM",
+            "start": 0,
+            "end": 19
+          },
+          {
+            "field": "form_reference",
+            "raw_value": "FRM-603",
+            "snippet": "Form Reference: FRM-603",
+            "start": 20,
+            "end": 43
+          },
+          {
+            "field": "applicant_name",
+            "raw_value": "____",
+            "snippet": "Applicant Name: ____",
+            "start": 44,
+            "end": 64
+          },
+          {
+            "field": "submission_date",
+            "raw_value": "____",
+            "snippet": "Submission Date: ____",
+            "start": 65,
+            "end": 86
+          }
+        ],
+        "missing_fields": [
+          "applicant_name",
+          "submission_date"
+        ],
+        "review_issues": [
+          {
+            "field": "identified_fields.Email",
+            "code": "blank_field",
+            "message": "The form field is unfilled or ambiguous."
+          },
+          {
+            "field": "identified_fields.Phone",
+            "code": "blank_field",
+            "message": "The form field is unfilled or ambiguous."
+          },
+          {
+            "field": "applicant_name",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.00033549999352544546,
+      "errors": []
+    },
+    {
+      "id": "test-form-unseen-labels",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "VOLUNTEER REGISTRATION FORM\nForm Reference: FRM-604\nVolunteer: Amal Reed\nSent on: 2026-10-28\nSkills: Translation",
+      "ground_truth": {
+        "form_title": "VOLUNTEER REGISTRATION FORM",
+        "form_reference": "FRM-604",
+        "applicant_name": "Amal Reed",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Volunteer": "Amal Reed",
+          "Sent on": "2026-10-28",
+          "Skills": "Translation"
+        }
+      },
+      "result": {
+        "data": {
+          "form_title": "VOLUNTEER REGISTRATION FORM",
+          "form_reference": "FRM-604",
+          "applicant_name": null,
+          "submission_date": null,
+          "identified_fields": {
+            "Volunteer": "Amal Reed",
+            "Sent on": "2026-10-28",
+            "Skills": "Translation"
+          }
+        },
+        "evidence": [
+          {
+            "field": "identified_fields.Volunteer",
+            "raw_value": "Amal Reed",
+            "snippet": "Volunteer: Amal Reed",
+            "start": 52,
+            "end": 72
+          },
+          {
+            "field": "identified_fields.Sent on",
+            "raw_value": "2026-10-28",
+            "snippet": "Sent on: 2026-10-28",
+            "start": 73,
+            "end": 92
+          },
+          {
+            "field": "identified_fields.Skills",
+            "raw_value": "Translation",
+            "snippet": "Skills: Translation",
+            "start": 93,
+            "end": 112
+          },
+          {
+            "field": "form_title",
+            "raw_value": "VOLUNTEER REGISTRATION FORM",
+            "snippet": "VOLUNTEER REGISTRATION FORM",
+            "start": 0,
+            "end": 27
+          },
+          {
+            "field": "form_reference",
+            "raw_value": "FRM-604",
+            "snippet": "Form Reference: FRM-604",
+            "start": 28,
+            "end": 51
+          }
+        ],
+        "missing_fields": [
+          "applicant_name",
+          "submission_date"
+        ],
+        "review_issues": [
+          {
+            "field": "applicant_name",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 0.00027920003049075603,
+      "errors": [
+        {
+          "field": "applicant_name",
+          "expected": "Amal Reed",
+          "actual": null
+        },
+        {
+          "field": "submission_date",
+          "expected": "2026-10-28",
+          "actual": null
+        }
+      ]
+    },
+    {
+      "id": "test-other-newsletter",
+      "category": "other",
+      "classification_status": "classified",
+      "text": "Community newsletter. Our garden club planted twelve trees this weekend.",
+      "ground_truth": null,
+      "result": {
+        "data": null,
+        "evidence": [],
+        "missing_fields": [],
+        "review_issues": [
+          {
+            "field": null,
+            "code": "unsupported_category",
+            "message": "No specialized extraction schema is available for this category."
+          }
+        ],
+        "review_required": false
+      },
+      "duration_seconds": 2.2300053387880325e-05,
+      "errors": []
+    },
+    {
+      "id": "test-other-notes",
+      "category": "other",
+      "classification_status": "classified",
+      "text": "Meeting minutes. The team reviewed testing tasks and scheduled a follow-up.",
+      "ground_truth": null,
+      "result": {
+        "data": null,
+        "evidence": [],
+        "missing_fields": [],
+        "review_issues": [
+          {
+            "field": null,
+            "code": "unsupported_category",
+            "message": "No specialized extraction schema is available for this category."
+          }
+        ],
+        "review_required": false
+      },
+      "duration_seconds": 8.70006624609232e-06,
+      "errors": []
+    },
+    {
+      "id": "test-unknown-ambiguous",
+      "category": "unknown",
+      "classification_status": "needs_review",
+      "text": "Invoice contract form certificate: multiple document purposes are unclear.",
+      "ground_truth": null,
+      "result": {
+        "data": null,
+        "evidence": [],
+        "missing_fields": [],
+        "review_issues": [
+          {
+            "field": null,
+            "code": "classification_review",
+            "message": "Classification requires review; no category was assumed."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 7.900060154497623e-06,
+      "errors": []
+    },
+    {
+      "id": "test-unknown-short",
+      "category": "unknown",
+      "classification_status": "needs_review",
+      "text": "ABC 123",
+      "ground_truth": null,
+      "result": {
+        "data": null,
+        "evidence": [],
+        "missing_fields": [],
+        "review_issues": [
+          {
+            "field": null,
+            "code": "classification_review",
+            "message": "Classification requires review; no category was assumed."
+          }
+        ],
+        "review_required": true
+      },
+      "duration_seconds": 7.300055585801601e-06,
+      "errors": []
+    }
+  ]
+}

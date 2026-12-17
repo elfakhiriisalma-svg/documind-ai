@@ -1,0 +1,11 @@
+{
+  "development_test_max_sequence_similarity": 0.6033898305084746,
+  "closest_pair": [
+    "dev-16",
+    "test-22"
+  ],
+  "exact_cross_split_duplicates": 0,
+  "same_input_sha256_in_all_repetitions_and_both_conditions": true,
+  "samples_per_condition": 90,
+  "unique_examples_per_condition": 30
+}

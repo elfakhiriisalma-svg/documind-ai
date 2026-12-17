@@ -1,0 +1,31 @@
+{
+  "documents": {
+    "before": 56,
+    "after": 58,
+    "changed_original_rows": 0
+  },
+  "document_reviews": {
+    "before": 7,
+    "after": 7,
+    "changed_original_rows": 0
+  },
+  "review_events": {
+    "before": 75,
+    "after": 75,
+    "changed_original_rows": 0
+  },
+  "automation_jobs": {
+    "before": 16,
+    "after": 18,
+    "changed_original_rows": 0
+  },
+  "automation_events": {
+    "before": 100,
+    "after": 112,
+    "changed_original_rows": 0
+  },
+  "original_file_hashes_checked": 76,
+  "private_env_identical": true,
+  "published_model_and_old_datasets_identical": true,
+  "n8n_credentials_and_workflow_identical": true
+}

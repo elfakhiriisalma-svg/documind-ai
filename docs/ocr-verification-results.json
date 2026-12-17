@@ -1,0 +1,181 @@
+{
+  "verification_date": "2026-10-28",
+  "environment": {
+    "python": "3.14.3",
+    "tesseract": "5.4.0.20240606",
+    "languages": [
+      "eng",
+      "osd"
+    ],
+    "ocr_language": "eng",
+    "pytesseract": "0.3.13",
+    "pillow": "13.0.0",
+    "pymupdf": "1.28.2",
+    "postgresql": "17.9",
+    "application_database": "127.0.0.1:55432/documind"
+  },
+  "metric": {
+    "formula": "(substitutions + insertions + deletions) / reference characters",
+    "normalization": "Whitespace only; case, punctuation and digits preserved.",
+    "scope": "Clean high-contrast synthetic samples; not a representative accuracy benchmark."
+  },
+  "standalone": [
+    {
+      "filename": "invoice.png",
+      "duration_seconds": 0.8893253999995068,
+      "method": "ocr",
+      "page_count": 1,
+      "ocr_page_count": 1,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.020618556701030927,
+      "missing_expected_phrases": [],
+      "passed": true,
+      "expected_text": "INVOICE\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD",
+      "recognized_text": "INVOICE\n\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD"
+    },
+    {
+      "filename": "invoice.jpg",
+      "duration_seconds": 0.40155810001306236,
+      "method": "ocr",
+      "page_count": 1,
+      "ocr_page_count": 1,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.020618556701030927,
+      "missing_expected_phrases": [],
+      "passed": true,
+      "expected_text": "INVOICE\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD",
+      "recognized_text": "INVOICE\n\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD"
+    },
+    {
+      "filename": "scanned-invoice.pdf",
+      "duration_seconds": 0.5214801999973133,
+      "method": "ocr",
+      "page_count": 1,
+      "ocr_page_count": 1,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.020618556701030927,
+      "missing_expected_phrases": [],
+      "passed": true,
+      "expected_text": "INVOICE\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD",
+      "recognized_text": "INVOICE\n\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD"
+    },
+    {
+      "filename": "multiple-scans.pdf",
+      "duration_seconds": 0.9376301999436691,
+      "method": "ocr",
+      "page_count": 2,
+      "ocr_page_count": 2,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.014778325123152709,
+      "missing_expected_phrases": [],
+      "passed": true,
+      "expected_text": "INVOICE\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD\n\nINVOICE PAGE 2\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD",
+      "recognized_text": "INVOICE\n\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD\n\nINVOICE PAGE 2\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD"
+    },
+    {
+      "filename": "mixed-invoice.pdf",
+      "duration_seconds": 0.5038186999736354,
+      "method": "mixed",
+      "page_count": 2,
+      "ocr_page_count": 1,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.014814814814814815,
+      "missing_expected_phrases": [],
+      "digital_page_cer": 0.0,
+      "ocr_page_cer": 0.0,
+      "passed": true,
+      "expected_text": "DocuMind digital cover: INV-2026-001\n\nINVOICE\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD",
+      "recognized_text": "DocuMind digital cover: INV-2026-001\n\nINVOICE\n\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD"
+    }
+  ],
+  "application": {
+    "passed": true,
+    "real_ocr": true,
+    "real_postgresql": true,
+    "streamlit_interactions": "AppTest against real HTTP API; no API/OCR mocks",
+    "backend_restart_verified": true,
+    "documents": [
+      {
+        "filename": "invoice.png",
+        "document_id": "21930430-e204-4cc3-b4c5-4a438107b8a0",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.26687399996444583,
+        "ui_request_seconds": 2.597433099988848,
+        "sql_verified": true,
+        "display_verified": true,
+        "normalized_cer": 0.0,
+        "raw_cer": 0.020618556701030927,
+        "missing_expected_phrases": []
+      },
+      {
+        "filename": "invoice.jpg",
+        "document_id": "44c51cd6-d299-4102-acb4-7fa5d1bf9b7d",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.3709989000344649,
+        "ui_request_seconds": 2.488294600043446,
+        "sql_verified": true,
+        "display_verified": true,
+        "normalized_cer": 0.0,
+        "raw_cer": 0.020618556701030927,
+        "missing_expected_phrases": []
+      },
+      {
+        "filename": "scanned-invoice.pdf",
+        "document_id": "646c91db-7c05-4e92-b229-1551743cba41",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.3393385000526905,
+        "ui_request_seconds": 2.5519820000045,
+        "sql_verified": true,
+        "display_verified": true,
+        "normalized_cer": 0.0,
+        "raw_cer": 0.020618556701030927,
+        "missing_expected_phrases": []
+      },
+      {
+        "filename": "multiple-scans.pdf",
+        "document_id": "956ba800-32c9-4808-83c5-272bfa6915f9",
+        "method": "ocr",
+        "page_count": 2,
+        "ocr_page_count": 2,
+        "processing_time_seconds": 0.6411903999978676,
+        "ui_request_seconds": 2.7753386000404134,
+        "sql_verified": true,
+        "display_verified": true,
+        "normalized_cer": 0.0,
+        "raw_cer": 0.014778325123152709,
+        "missing_expected_phrases": []
+      },
+      {
+        "filename": "mixed-invoice.pdf",
+        "document_id": "9ca92dcc-e4f5-46bd-80b5-576ee8307e13",
+        "method": "mixed",
+        "page_count": 2,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.3292088999878615,
+        "ui_request_seconds": 2.4564537999685854,
+        "sql_verified": true,
+        "display_verified": true,
+        "normalized_cer": 0.0,
+        "raw_cer": 0.014814814814814815,
+        "missing_expected_phrases": [],
+        "digital_page_cer": 0.0,
+        "ocr_page_cer": 0.0
+      }
+    ]
+  },
+  "tests": {
+    "pytest_passed": 132,
+    "pytest_skipped": 0,
+    "pytest_seconds": 14.8,
+    "real_ocr_passed": 6,
+    "ruff_lint": "passed",
+    "ruff_format": "passed",
+    "pip_check": "passed"
+  }
+}

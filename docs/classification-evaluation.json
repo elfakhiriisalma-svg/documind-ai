@@ -1,0 +1,736 @@
+{
+  "metadata": {
+    "version": "tfidf-lr-6bf19357851cc972",
+    "trained_at": "2026-10-30T19:59:16.713524+00:00",
+    "dependencies": {
+      "sklearn": "1.9.1",
+      "skops": "0.16.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    },
+    "python": "3.14.3",
+    "preprocessing_version": "1",
+    "threshold": 0.35,
+    "minimum_margin": 0.1,
+    "minimum_vocabulary_coverage": 0.15,
+    "dataset_sha256": "424b072579779a9b826940658bff65ecc1036dbf337b145909b4f3d3cd9ad890",
+    "seed": 42,
+    "source": "SYNTHETIC proof-of-concept; not real-world accuracy evidence"
+  },
+  "partitions": {
+    "train": {
+      "size": 80,
+      "distribution": {
+        "invoice": 16,
+        "contract": 16,
+        "certificate": 16,
+        "form": 16,
+        "other": 16
+      },
+      "groups": [
+        "certificate-template-01",
+        "certificate-template-02",
+        "certificate-template-04",
+        "certificate-template-05",
+        "certificate-template-07",
+        "certificate-template-08",
+        "certificate-template-10",
+        "certificate-template-12",
+        "contract-template-01",
+        "contract-template-02",
+        "contract-template-04",
+        "contract-template-05",
+        "contract-template-07",
+        "contract-template-09",
+        "contract-template-11",
+        "contract-template-12",
+        "form-template-01",
+        "form-template-02",
+        "form-template-03",
+        "form-template-04",
+        "form-template-06",
+        "form-template-07",
+        "form-template-10",
+        "form-template-11",
+        "invoice-template-01",
+        "invoice-template-02",
+        "invoice-template-04",
+        "invoice-template-05",
+        "invoice-template-07",
+        "invoice-template-10",
+        "invoice-template-11",
+        "invoice-template-12",
+        "other-template-02",
+        "other-template-05",
+        "other-template-06",
+        "other-template-07",
+        "other-template-08",
+        "other-template-09",
+        "other-template-10",
+        "other-template-11"
+      ],
+      "ids": [
+        "invoice-10-en",
+        "invoice-10-fr",
+        "invoice-07-en",
+        "invoice-07-fr",
+        "invoice-12-en",
+        "invoice-12-fr",
+        "invoice-04-en",
+        "invoice-04-fr",
+        "invoice-05-en",
+        "invoice-05-fr",
+        "invoice-01-en",
+        "invoice-01-fr",
+        "invoice-02-en",
+        "invoice-02-fr",
+        "invoice-11-en",
+        "invoice-11-fr",
+        "contract-11-en",
+        "contract-11-fr",
+        "contract-07-en",
+        "contract-07-fr",
+        "contract-05-en",
+        "contract-05-fr",
+        "contract-09-en",
+        "contract-09-fr",
+        "contract-04-en",
+        "contract-04-fr",
+        "contract-02-en",
+        "contract-02-fr",
+        "contract-12-en",
+        "contract-12-fr",
+        "contract-01-en",
+        "contract-01-fr",
+        "certificate-12-en",
+        "certificate-12-fr",
+        "certificate-02-en",
+        "certificate-02-fr",
+        "certificate-07-en",
+        "certificate-07-fr",
+        "certificate-01-en",
+        "certificate-01-fr",
+        "certificate-05-en",
+        "certificate-05-fr",
+        "certificate-10-en",
+        "certificate-10-fr",
+        "certificate-08-en",
+        "certificate-08-fr",
+        "certificate-04-en",
+        "certificate-04-fr",
+        "form-11-en",
+        "form-11-fr",
+        "form-03-en",
+        "form-03-fr",
+        "form-01-en",
+        "form-01-fr",
+        "form-07-en",
+        "form-07-fr",
+        "form-10-en",
+        "form-10-fr",
+        "form-02-en",
+        "form-02-fr",
+        "form-06-en",
+        "form-06-fr",
+        "form-04-en",
+        "form-04-fr",
+        "other-08-en",
+        "other-08-fr",
+        "other-06-en",
+        "other-06-fr",
+        "other-10-en",
+        "other-10-fr",
+        "other-05-en",
+        "other-05-fr",
+        "other-11-en",
+        "other-11-fr",
+        "other-07-en",
+        "other-07-fr",
+        "other-02-en",
+        "other-02-fr",
+        "other-09-en",
+        "other-09-fr"
+      ]
+    },
+    "validation": {
+      "size": 20,
+      "distribution": {
+        "invoice": 4,
+        "contract": 4,
+        "certificate": 4,
+        "form": 4,
+        "other": 4
+      },
+      "groups": [
+        "certificate-template-03",
+        "certificate-template-06",
+        "contract-template-03",
+        "contract-template-10",
+        "form-template-05",
+        "form-template-08",
+        "invoice-template-03",
+        "invoice-template-09",
+        "other-template-03",
+        "other-template-04"
+      ],
+      "ids": [
+        "invoice-03-en",
+        "invoice-03-fr",
+        "invoice-09-en",
+        "invoice-09-fr",
+        "contract-03-en",
+        "contract-03-fr",
+        "contract-10-en",
+        "contract-10-fr",
+        "certificate-06-en",
+        "certificate-06-fr",
+        "certificate-03-en",
+        "certificate-03-fr",
+        "form-08-en",
+        "form-08-fr",
+        "form-05-en",
+        "form-05-fr",
+        "other-04-en",
+        "other-04-fr",
+        "other-03-en",
+        "other-03-fr"
+      ]
+    },
+    "test": {
+      "size": 20,
+      "distribution": {
+        "invoice": 4,
+        "contract": 4,
+        "certificate": 4,
+        "form": 4,
+        "other": 4
+      },
+      "groups": [
+        "certificate-template-09",
+        "certificate-template-11",
+        "contract-template-06",
+        "contract-template-08",
+        "form-template-09",
+        "form-template-12",
+        "invoice-template-06",
+        "invoice-template-08",
+        "other-template-01",
+        "other-template-12"
+      ],
+      "ids": [
+        "invoice-08-en",
+        "invoice-08-fr",
+        "invoice-06-en",
+        "invoice-06-fr",
+        "contract-06-en",
+        "contract-06-fr",
+        "contract-08-en",
+        "contract-08-fr",
+        "certificate-09-en",
+        "certificate-09-fr",
+        "certificate-11-en",
+        "certificate-11-fr",
+        "form-12-en",
+        "form-12-fr",
+        "form-09-en",
+        "form-09-fr",
+        "other-12-en",
+        "other-12-fr",
+        "other-01-en",
+        "other-01-fr"
+      ]
+    }
+  },
+  "accuracy": 1.0,
+  "classification_report": {
+    "invoice": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "contract": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "certificate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "form": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "other": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "invoice",
+    "contract",
+    "certificate",
+    "form",
+    "other"
+  ],
+  "dummy_accuracy": 0.2,
+  "dummy_macro_f1": 0.06666666666666667,
+  "threshold_selection": {
+    "objective": "mean(known correct acceptance, unknown rejection)",
+    "validation_unknown_count": 8,
+    "candidates": [
+      {
+        "threshold": 0.35,
+        "balanced_utility": 0.7875,
+        "known_correct_accepted": 14,
+        "unknown_rejected": 7
+      },
+      {
+        "threshold": 0.4,
+        "balanced_utility": 0.75,
+        "known_correct_accepted": 10,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.45,
+        "balanced_utility": 0.7,
+        "known_correct_accepted": 8,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.5,
+        "balanced_utility": 0.675,
+        "known_correct_accepted": 7,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.55,
+        "balanced_utility": 0.625,
+        "known_correct_accepted": 5,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.6,
+        "balanced_utility": 0.6,
+        "known_correct_accepted": 4,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.65,
+        "balanced_utility": 0.6,
+        "known_correct_accepted": 4,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.7,
+        "balanced_utility": 0.6,
+        "known_correct_accepted": 4,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.75,
+        "balanced_utility": 0.525,
+        "known_correct_accepted": 1,
+        "unknown_rejected": 8
+      },
+      {
+        "threshold": 0.8,
+        "balanced_utility": 0.525,
+        "known_correct_accepted": 1,
+        "unknown_rejected": 8
+      }
+    ]
+  },
+  "selective": {
+    "accepted": 19,
+    "total": 20,
+    "coverage": 0.95,
+    "accepted_accuracy": 1.0
+  },
+  "held_out_predictions": [
+    {
+      "id": "invoice-08-en",
+      "label": "invoice",
+      "group": "invoice-template-08",
+      "language": "en",
+      "text": "Repair services invoice R-67. Willow Garage charges for brake replacement, parts 700 MAD and labour 300 MAD. Total incl tax 1200 MAD. Payment reference R-67. Please settle this invoice in seven days.",
+      "raw_prediction": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.5289342489777156,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "invoice-08-fr",
+      "label": "invoice",
+      "group": "invoice-template-08",
+      "language": "fr",
+      "text": "Facture réparation R-67. Garage Saule : remplacement des freins, pièces 700 MAD et main-d'œuvre 300 MAD. Total TTC 1200 MAD. Référence règlement R-67. Merci de payer cette facture sous sept jours.",
+      "raw_prediction": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.46542900874727333,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "invoice-06-en",
+      "label": "invoice",
+      "group": "invoice-template-06",
+      "language": "en",
+      "text": "Tax invoice T-306 from Harbor Print. Customer Amber School. Printing 500 booklets: 2500 MAD; VAT 500 MAD. Invoice total 3000 MAD. Balance outstanding 3000 MAD, due on receipt.",
+      "raw_prediction": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.6237415663759807,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "invoice-06-fr",
+      "label": "invoice",
+      "group": "invoice-template-06",
+      "language": "fr",
+      "text": "Facture fiscale T-306, Imprimerie Port. Client : École Ambre. Impression de 500 livrets : 2500 MAD ; TVA 500 MAD. Total facture 3000 MAD. Solde dû 3000 MAD, payable à réception.",
+      "raw_prediction": "invoice",
+      "category": "invoice",
+      "candidate_category": "invoice",
+      "confidence": 0.6832625900332124,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-06-en",
+      "label": "contract",
+      "group": "contract-template-06",
+      "language": "en",
+      "text": "Partnership contract. Nova Cooperative and Iris Farm agree to distribute produce jointly. Each partner contributes resources and shares profits equally. Duration two years. Withdrawal requires consent. Executed in two originals by the parties.",
+      "raw_prediction": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.3712232309756987,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-06-fr",
+      "label": "contract",
+      "group": "contract-template-06",
+      "language": "fr",
+      "text": "Contrat de partenariat. Coopérative Nova et Ferme Iris conviennent d'une distribution commune. Chaque partenaire apporte des ressources et partage les bénéfices à égalité. Durée deux ans. Retrait soumis à accord. Signé en deux originaux par les parties.",
+      "raw_prediction": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.49493092163712216,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-08-en",
+      "label": "contract",
+      "group": "contract-template-08",
+      "language": "en",
+      "text": "Consultancy agreement. Expert Lina Shore undertakes a security audit for Aster Group. Deliverables due 30 June. The consultant retains no client data. This contract defines remuneration, obligations, intellectual property and termination. Signed by both parties.",
+      "raw_prediction": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.477566017501378,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "contract-08-fr",
+      "label": "contract",
+      "group": "contract-template-08",
+      "language": "fr",
+      "text": "Contrat de conseil. L'experte Lina Shore réalisera un audit sécurité pour Groupe Aster. Livrables attendus le 30 juin. Aucune donnée client conservée. Ce contrat définit rémunération, obligations, propriété intellectuelle et résiliation. Signatures des deux parties.",
+      "raw_prediction": "contract",
+      "category": "contract",
+      "candidate_category": "contract",
+      "confidence": 0.4615208613680719,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-09-en",
+      "label": "certificate",
+      "group": "certificate-template-09",
+      "language": "en",
+      "text": "Scholarship award certificate. The foundation confirms that Yara Flint has been awarded a merit scholarship for the academic year. This certificate attests the board's decision. Issued by the secretary with signature and official seal.",
+      "raw_prediction": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.5848224730017265,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-09-fr",
+      "label": "certificate",
+      "group": "certificate-template-09",
+      "language": "fr",
+      "text": "Attestation de bourse. La fondation confirme que Yara Flint bénéficie d'une bourse au mérite pour l'année universitaire. Ce certificat atteste la décision du conseil. Délivré par le secrétariat, signature et cachet officiel.",
+      "raw_prediction": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.6090926216912437,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-11-en",
+      "label": "certificate",
+      "group": "certificate-template-11",
+      "language": "en",
+      "text": "Enrollment certificate. The registrar certifies that Lina Bay is enrolled in the engineering programme at Coral College for 2026/2027. This attestation is provided for official purposes. Signed by registrar and stamped by the institution.",
+      "raw_prediction": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.5005644709443968,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "certificate-11-fr",
+      "label": "certificate",
+      "group": "certificate-template-11",
+      "language": "fr",
+      "text": "Attestation de scolarité. Le responsable certifie que Lina Bay est inscrite au cursus ingénieur du Collège Corail pour 2026/2027. Cette attestation est délivrée pour usage officiel. Signature de la scolarité et cachet de l'établissement.",
+      "raw_prediction": "certificate",
+      "category": "certificate",
+      "candidate_category": "certificate",
+      "confidence": 0.6071071527022539,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-12-en",
+      "label": "form",
+      "group": "form-template-12",
+      "language": "en",
+      "text": "Research survey form. Participant code: ____. How often do you read? [ ] Daily [ ] Weekly. Preferred format: [ ] Paper [ ] Digital. Additional comments: ____. Participation is optional. Complete the relevant boxes.",
+      "raw_prediction": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.4931665145134966,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-12-fr",
+      "label": "form",
+      "group": "form-template-12",
+      "language": "fr",
+      "text": "Formulaire enquête recherche. Code participant : ____. Fréquence lecture ? [ ] Quotidienne [ ] Hebdomadaire. Support préféré : [ ] Papier [ ] Numérique. Observations : ____. Participation facultative. Remplir les cases appropriées.",
+      "raw_prediction": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.5150580793771471,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-09-en",
+      "label": "form",
+      "group": "form-template-09",
+      "language": "en",
+      "text": "Volunteer application form. Your name: ____. Available days: [ ] Monday [ ] Saturday. Skills: ____. Motivation: ____. Contact telephone: ____. Please fill all starred fields. Consent signature: ____.",
+      "raw_prediction": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.7141205647261324,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "form-09-fr",
+      "label": "form",
+      "group": "form-template-09",
+      "language": "fr",
+      "text": "Formulaire de candidature bénévole. Votre nom : ____. Disponibilités : [ ] Lundi [ ] Samedi. Compétences : ____. Motivation : ____. Téléphone : ____. Remplir les champs marqués. Signature consentement : ____.",
+      "raw_prediction": "form",
+      "category": "form",
+      "candidate_category": "form",
+      "confidence": 0.708969783872395,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "other-12-en",
+      "label": "other",
+      "group": "other-template-12",
+      "language": "en",
+      "text": "Book review. The novel follows a young botanist exploring an island. Its strongest passages describe landscapes and friendship. The final chapters move slowly, but the narrative offers a thoughtful reflection on memory and belonging.",
+      "raw_prediction": "other",
+      "category": "unknown",
+      "candidate_category": "other",
+      "confidence": 0.3616273883198274,
+      "status": "needs_review",
+      "reason": "unfamiliar_vocabulary"
+    },
+    {
+      "id": "other-12-fr",
+      "label": "other",
+      "group": "other-template-12",
+      "language": "fr",
+      "text": "Critique littéraire. Le roman suit une jeune botaniste explorant une île. Les meilleurs passages décrivent les paysages et l'amitié. Les derniers chapitres sont lents, mais le récit propose une réflexion sur la mémoire et l'appartenance.",
+      "raw_prediction": "other",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.36004613628306265,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "other-01-en",
+      "label": "other",
+      "group": "other-template-01",
+      "language": "en",
+      "text": "Meeting minutes, product team. The team discussed release scheduling and assigned testing to Omar. Next meeting Tuesday at ten. Action items: revise timeline and circulate design notes. These minutes record discussion only.",
+      "raw_prediction": "other",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.42545413970275836,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "id": "other-01-fr",
+      "label": "other",
+      "group": "other-template-01",
+      "language": "fr",
+      "text": "Compte rendu réunion équipe produit. Discussion du calendrier de livraison ; tests confiés à Omar. Prochaine réunion mardi à dix heures. Actions : réviser le planning et diffuser les notes de conception. Ce compte rendu rapporte les échanges.",
+      "raw_prediction": "other",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.3638775560422874,
+      "status": "classified",
+      "reason": null
+    }
+  ],
+  "unknown_test": [
+    {
+      "text": "Mitochondrial ribosomes synthesize polypeptides through messenger RNA translation.",
+      "category": "unknown",
+      "candidate_category": "other",
+      "confidence": 0.22895583409041012,
+      "status": "needs_review",
+      "reason": "unfamiliar_vocabulary"
+    },
+    {
+      "text": "La tectonique des plaques explique les mouvements du manteau et les fosses océaniques.",
+      "category": "other",
+      "candidate_category": "other",
+      "confidence": 0.4751911540200328,
+      "status": "classified",
+      "reason": null
+    },
+    {
+      "text": "chmod kubectl daemonset iptables kubelet etcd namespace pod ingress tcpdump.",
+      "category": "unknown",
+      "candidate_category": "other",
+      "confidence": 0.23905834220764535,
+      "status": "needs_review",
+      "reason": "unfamiliar_vocabulary"
+    },
+    {
+      "text": "998 112 313 2028 663 002 998 441 772 228 541 994 331",
+      "category": "unknown",
+      "candidate_category": null,
+      "confidence": null,
+      "status": "needs_review",
+      "reason": "insufficient_text"
+    },
+    {
+      "text": "Certificate invoice form contract. Certificate invoice form contract. Signature and total.",
+      "category": "unknown",
+      "candidate_category": "certificate",
+      "confidence": 0.29738677973390854,
+      "status": "needs_review",
+      "reason": "low_confidence"
+    },
+    {
+      "text": "Formulaire facture attestation contrat. Formulaire facture attestation contrat.",
+      "category": "unknown",
+      "candidate_category": "invoice",
+      "confidence": 0.2501153662594162,
+      "status": "needs_review",
+      "reason": "low_confidence"
+    },
+    {
+      "text": "Please sign the employment contract and pay the attached tax invoice using the application form.",
+      "category": "unknown",
+      "candidate_category": "contract",
+      "confidence": 0.23837008458814163,
+      "status": "needs_review",
+      "reason": "low_confidence"
+    },
+    {
+      "text": "B-883 Valley Green 74 2027 department account note office item information.",
+      "category": "unknown",
+      "candidate_category": "invoice",
+      "confidence": 0.23148268152227858,
+      "status": "needs_review",
+      "reason": "low_confidence"
+    }
+  ]
+}

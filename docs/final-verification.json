@@ -1,0 +1,113 @@
+{
+  "verified_at": "2026-11-01T10:46:01.077251+00:00",
+  "pytest": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "405",
+    "time": "122.367",
+    "timestamp": "2026-11-01T10:43:01.291192+00:00",
+    "hostname": "DESKTOP-C4APT9T"
+  },
+  "test_modules": {
+    "tests.test_automation": 24,
+    "tests.test_automation_frontend": 2,
+    "tests.test_automation_postgres": 2,
+    "tests.test_automation_workflow": 1,
+    "tests.test_classification_api": 19,
+    "tests.test_classification_frontend": 4,
+    "tests.test_classification_postgres": 4,
+    "tests.test_config": 2,
+    "tests.test_documents": 44,
+    "tests.test_exports": 26,
+    "tests.test_extraction_api": 18,
+    "tests.test_extraction_frontend": 5,
+    "tests.test_extraction_postgres": 2,
+    "tests.test_field_extraction": 61,
+    "tests.test_fields_api": 20,
+    "tests.test_fields_frontend": 4,
+    "tests.test_fields_postgres": 2,
+    "tests.test_final_workspace_ui": 6,
+    "tests.test_frontend": 8,
+    "tests.test_health": 3,
+    "tests.test_migrations": 4,
+    "tests.test_ml": 36,
+    "tests.test_ocr_integration": 6,
+    "tests.test_ocr_metrics": 6,
+    "tests.test_postgres_integration": 1,
+    "tests.test_previews": 7,
+    "tests.test_review_frontend": 3,
+    "tests.test_review_postgres": 3,
+    "tests.test_reviews": 38,
+    "tests.test_text_extraction": 35,
+    "tests.test_workspace": 9
+  },
+  "native_postgresql_tests": 14,
+  "real_ocr_integration_tests": 6,
+  "ruff_lint": "passed",
+  "ruff_format": "136 files already formatted",
+  "pip_check": "No broken requirements found",
+  "alembic_current": "0006_automation_jobs (head)",
+  "alembic_check": "No new upgrade operations detected",
+  "preservation": {
+    "documents": {
+      "before": 24,
+      "after": 29,
+      "changed_original_rows": 0
+    },
+    "document_reviews": {
+      "before": 5,
+      "after": 6,
+      "changed_original_rows": 0
+    },
+    "review_events": {
+      "before": 51,
+      "after": 63,
+      "changed_original_rows": 0
+    },
+    "automation_jobs": {
+      "before": 4,
+      "after": 8,
+      "changed_original_rows": 0
+    },
+    "automation_events": {
+      "before": 25,
+      "after": 50,
+      "changed_original_rows": 0
+    },
+    "original_upload_hashes_checked": 24,
+    "artifact_hashes_checked": 15,
+    "n8n_definitions_and_credentials_preserved": true
+  },
+  "private_configuration_scan": {
+    "text_files": 192,
+    "secret_matches": 0
+  },
+  "real_n8n_evidence": "final-automation-verification.json",
+  "actual_browser_evidence": "final-browser-verification.json",
+  "evaluation": "final-evaluation.json",
+  "startup_smoke_test": {
+    "passed": true,
+    "services": {
+      "mode": "automatic",
+      "services": {
+        "api": "started",
+        "frontend": "started",
+        "n8n": "started"
+      }
+    },
+    "postgres_started_from_stopped_cluster": true,
+    "inherited_pipe_regression_fixed": true,
+    "owned_application_processes_cleaned": true,
+    "postgres_retained": true
+  },
+  "post_reboot_exact_result_comparison": true,
+  "current_postgres_batch_status_check": true,
+  "latest_n8n_execution_after_startup": [
+    42,
+    "success",
+    "trigger"
+  ],
+  "required_documentation_local_links_valid": true
+}

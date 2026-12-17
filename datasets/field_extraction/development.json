@@ -1,0 +1,203 @@
+{
+  "source": "SYNTHETIC fictional authored annotations; not real-world accuracy evidence",
+  "split": "development",
+  "documents": [
+    {
+      "id": "dev-invoice-en",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice Number: DEV-101\nInvoice Date: 28/10/2026\nDue Date: 2026-11-30\nSupplier: Cedar Systems\nCustomer: Bay Labs\nSubtotal: 2000.00 MAD\nTax Amount: 400.00 MAD\nTotal: 2400.00 MAD",
+      "ground_truth": {
+        "invoice_number": "DEV-101",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Cedar Systems",
+        "customer_name": "Bay Labs",
+        "subtotal": "2000.00",
+        "tax_amount": "400.00",
+        "total_amount": "2400.00",
+        "currency": "MAD"
+      }
+    },
+    {
+      "id": "dev-invoice-fr",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "FACTURE\nFacture N° DEV-FR-102\nDate de facture: 28 octobre 2026\nFournisseur: Éditions Cèdre\nClient: École Iris\nTotal TTC: 2 500,50 EUR",
+      "ground_truth": {
+        "invoice_number": "DEV-FR-102",
+        "invoice_date": "2026-10-28",
+        "due_date": null,
+        "supplier_name": "Éditions Cèdre",
+        "customer_name": "École Iris",
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": "2500.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "dev-invoice-ambiguous",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice Number: DEV-103\nInvoice Date: 03/04/2026\nTotal: 100 MAD\nTotal: 200 MAD",
+      "ground_truth": {
+        "invoice_number": "DEV-103",
+        "invoice_date": null,
+        "due_date": null,
+        "supplier_name": null,
+        "customer_name": null,
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": null,
+        "currency": "MAD"
+      }
+    },
+    {
+      "id": "dev-contract-en",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "EMPLOYMENT CONTRACT\nContract Reference: DEV-C-11\nParty 1: Cedar Systems\nParty 2: Ada Vale\nSigning Date: October 28, 2026\nEffective Date: 2026-11-01\nExpiration Date: 2027-10-31\nContract Amount: 1,250.50 EUR\nThe parties agree to confidentiality obligations. Both parties sign this contract.",
+      "ground_truth": {
+        "contract_title": "EMPLOYMENT CONTRACT",
+        "contract_reference": "DEV-C-11",
+        "parties": [
+          "Cedar Systems",
+          "Ada Vale"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-11-01",
+        "expiration_date": "2027-10-31",
+        "contract_amount": "1250.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "dev-contract-fr",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "CONTRAT DE BAIL\nRéférence contrat: DEV-C-12\nBailleur: Maisons Orme\nLocataire: Sami Reed\nDate d'effet: 28/10/2026\nMontant du contrat: 3000 EUR",
+      "ground_truth": {
+        "contract_title": "CONTRAT DE BAIL",
+        "contract_reference": "DEV-C-12",
+        "parties": [
+          "Maisons Orme",
+          "Sami Reed"
+        ],
+        "signing_date": null,
+        "effective_date": "2026-10-28",
+        "expiration_date": null,
+        "contract_amount": "3000",
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "dev-contract-missing",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "SERVICE AGREEMENT\nContract Reference: DEV-C-13\nParty 1: Lumen Studio\nParty 2: Bay Research\nSigning Date: 04/05/2026",
+      "ground_truth": {
+        "contract_title": "SERVICE AGREEMENT",
+        "contract_reference": "DEV-C-13",
+        "parties": [
+          "Lumen Studio",
+          "Bay Research"
+        ],
+        "signing_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": null
+      }
+    },
+    {
+      "id": "dev-certificate-en",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICATE OF COMPLETION\nCertificate Number: DEV-CERT-21\nIssuer: Coral Academy\nRecipient: Omar Vale\nIssue Date: October 28, 2026\nExpiration Date: 2028-10-28\nThis certificate confirms completion of the training course. Director signature and official seal.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF COMPLETION",
+        "certificate_number": "DEV-CERT-21",
+        "issuer": "Coral Academy",
+        "recipient_name": "Omar Vale",
+        "issue_date": "2026-10-28",
+        "expiration_date": "2028-10-28"
+      }
+    },
+    {
+      "id": "dev-certificate-fr",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "ATTESTATION DE STAGE\nNuméro de certificat: DEV-CERT-22\nDélivré par: Laboratoire Azur\nBénéficiaire: Léa Morel\nDate de délivrance: 28 octobre 2026",
+      "ground_truth": {
+        "certificate_type": "ATTESTATION DE STAGE",
+        "certificate_number": "DEV-CERT-22",
+        "issuer": "Laboratoire Azur",
+        "recipient_name": "Léa Morel",
+        "issue_date": "2026-10-28",
+        "expiration_date": null
+      }
+    },
+    {
+      "id": "dev-certificate-context",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICATE OF COMPLETION\nThis certifies that Mina Shore completed the security training course.\nIssuer: Birch Academy",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF COMPLETION",
+        "certificate_number": null,
+        "issuer": "Birch Academy",
+        "recipient_name": "Mina Shore",
+        "issue_date": null,
+        "expiration_date": null
+      }
+    },
+    {
+      "id": "dev-form-en",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "APPLICATION FORM\nForm Reference: DEV-F-31\nApplicant Name: Nora Vale\nSubmission Date: 2026-10-28\nEmail: nora@example.test\nDepartment: Research\nPlease complete all required fields and sign this application form.",
+      "ground_truth": {
+        "form_title": "APPLICATION FORM",
+        "form_reference": "DEV-F-31",
+        "applicant_name": "Nora Vale",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Email": "nora@example.test",
+          "Department": "Research"
+        }
+      }
+    },
+    {
+      "id": "dev-form-fr",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "FORMULAIRE D’INSCRIPTION\nRéférence formulaire: DEV-F-32\nNom complet: Amine Rami\nDate de soumission: 28 octobre 2026\nTéléphone: 0600000000",
+      "ground_truth": {
+        "form_title": "FORMULAIRE D’INSCRIPTION",
+        "form_reference": "DEV-F-32",
+        "applicant_name": "Amine Rami",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Téléphone": "0600000000"
+        }
+      }
+    },
+    {
+      "id": "dev-form-blank",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "REGISTRATION FORM\nApplicant Name: ____\nEmail: ____\nPhone: ____\nPlease complete all required fields. Choose [ ] Morning [ ] Evening.",
+      "ground_truth": {
+        "form_title": "REGISTRATION FORM",
+        "form_reference": null,
+        "applicant_name": null,
+        "submission_date": null,
+        "identified_fields": {
+          "Email": null,
+          "Phone": null
+        }
+      }
+    }
+  ]
+}

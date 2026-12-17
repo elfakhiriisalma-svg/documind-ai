@@ -1,0 +1,301 @@
+{
+  "source": "SYNTHETIC fictional authored annotations; not real-world accuracy evidence",
+  "split": "test",
+  "documents": [
+    {
+      "id": "test-invoice-fr-reordered",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "FACTURE\nClient: Librairie Aube\nTotal TTC: 2 500,50 MAD\nDate de facture: 28 octobre 2026\nFournisseur: Atelier Érable\nFacture N° FIN-901\nÉchéance: 30/11/2026\nMontant TVA: 416,75 MAD\nSous-total: 2083,75 MAD",
+      "ground_truth": {
+        "invoice_number": "FIN-901",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Atelier Érable",
+        "customer_name": "Librairie Aube",
+        "subtotal": "2083.75",
+        "tax_amount": "416.75",
+        "total_amount": "2500.50",
+        "currency": "MAD"
+      }
+    },
+    {
+      "id": "test-invoice-us-money",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice No.: FIN-902\nBill To: Fern College\nSeller: Opal Office\nDue Date: November 30, 2026\nInvoice Date: 2026-10-28\nSubtotal: 1,000.40 EUR\nTax: 250.10 EUR\nGrand Total: 1,250.50 EUR",
+      "ground_truth": {
+        "invoice_number": "FIN-902",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Opal Office",
+        "customer_name": "Fern College",
+        "subtotal": "1000.40",
+        "tax_amount": "250.10",
+        "total_amount": "1250.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "test-invoice-missing-total",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice  Number: FIN-903\nSupplier: Valley Press\nCustomer: Slate Museum\nInvoice Date: 28/10/2026\nSubtotal: 900.00\nTax Amount: 180.00",
+      "ground_truth": {
+        "invoice_number": "FIN-903",
+        "invoice_date": "2026-10-28",
+        "due_date": null,
+        "supplier_name": "Valley Press",
+        "customer_name": "Slate Museum",
+        "subtotal": "900.00",
+        "tax_amount": "180.00",
+        "total_amount": null,
+        "currency": null
+      }
+    },
+    {
+      "id": "test-invoice-conflicts",
+      "category": "invoice",
+      "classification_status": "classified",
+      "text": "INVOICE\nInvoice Number: FIN-904\nInvoice Date: 04/05/2026\nTotal: 100.00 USD\nTotal: 200.00 USD\nCustomer: North Studio",
+      "ground_truth": {
+        "invoice_number": "FIN-904",
+        "invoice_date": null,
+        "due_date": null,
+        "supplier_name": null,
+        "customer_name": "North Studio",
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "id": "test-contract-three-parties",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "SUPPLY CONTRACT\nContract Reference: SUP-711\nParty 1: Amber Mills\nParty 2: Ocean Trading\nParty 3: Willow Storage\nSigning Date: 28/10/2026\nEffective Date: 2026-12-01\nExpiration Date: 2027-12-31\nContract Amount: 12 500,50 EUR",
+      "ground_truth": {
+        "contract_title": "SUPPLY CONTRACT",
+        "contract_reference": "SUP-711",
+        "parties": [
+          "Amber Mills",
+          "Ocean Trading",
+          "Willow Storage"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-12-01",
+        "expiration_date": "2027-12-31",
+        "contract_amount": "12500.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "test-contract-fr",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "CONTRAT DE PRESTATION\nDate de signature: 28 octobre 2026\nRéférence du contrat: PRE-712\nPartie 1: Studio Quartz\nPartie 2: Éditions Saule\nDate d'effet: 2026-11-15\nDate de fin: 2027-11-15\nMontant du contrat: 4000.00 CHF",
+      "ground_truth": {
+        "contract_title": "CONTRAT DE PRESTATION",
+        "contract_reference": "PRE-712",
+        "parties": [
+          "Studio Quartz",
+          "Éditions Saule"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-11-15",
+        "expiration_date": "2027-11-15",
+        "contract_amount": "4000.00",
+        "currency": "CHF"
+      }
+    },
+    {
+      "id": "test-contract-dollar",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "SERVICE AGREEMENT\nContract Reference: AMB-713\nParty 1: Iris Works\nParty 2: Kite Labs\nEffective Date: 05/06/2026\nContract Amount: $ 700.00",
+      "ground_truth": {
+        "contract_title": "SERVICE AGREEMENT",
+        "contract_reference": "AMB-713",
+        "parties": [
+          "Iris Works",
+          "Kite Labs"
+        ],
+        "signing_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": "700.00",
+        "currency": null
+      }
+    },
+    {
+      "id": "test-contract-prose",
+      "category": "contract",
+      "classification_status": "classified",
+      "text": "CONSULTING CONTRACT\nContract Reference: TXT-714\nThis agreement is between Cobalt Design and Maple Labs.\nThe parties executed this contract on 28 October 2026.\nRemuneration is 9500 MAD for the full engagement.",
+      "ground_truth": {
+        "contract_title": "CONSULTING CONTRACT",
+        "contract_reference": "TXT-714",
+        "parties": [
+          "Cobalt Design",
+          "Maple Labs"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": "9500",
+        "currency": "MAD"
+      }
+    },
+    {
+      "id": "test-certificate-fr",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICAT DE RÉUSSITE\nNuméro de certificat: CER-801\nBénéficiaire: Inès Rami\nÉmis par: Institut Horizon\nDate de délivrance: 28 octobre 2026\nDate d'expiration: 2028-10-28",
+      "ground_truth": {
+        "certificate_type": "CERTIFICAT DE RÉUSSITE",
+        "certificate_number": "CER-801",
+        "issuer": "Institut Horizon",
+        "recipient_name": "Inès Rami",
+        "issue_date": "2026-10-28",
+        "expiration_date": "2028-10-28"
+      }
+    },
+    {
+      "id": "test-certificate-en",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICATE OF ATTENDANCE\nCertificate Number: CER-802\nIssued By: Dune Academy\nAwarded To: Yara Flint\nIssue Date: October 28, 2026",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF ATTENDANCE",
+        "certificate_number": "CER-802",
+        "issuer": "Dune Academy",
+        "recipient_name": "Yara Flint",
+        "issue_date": "2026-10-28",
+        "expiration_date": null
+      }
+    },
+    {
+      "id": "test-certificate-ambiguous",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "PROFESSIONAL CERTIFICATE\nCertificate Number: CER-803\nIssuer: Lake Institute\nRecipient: Sara Bloom\nIssue Date: 31/02/2026\nRecipient: Sami Bloom",
+      "ground_truth": {
+        "certificate_type": "PROFESSIONAL CERTIFICATE",
+        "certificate_number": "CER-803",
+        "issuer": "Lake Institute",
+        "recipient_name": null,
+        "issue_date": null,
+        "expiration_date": null
+      }
+    },
+    {
+      "id": "test-certificate-prose",
+      "category": "certificate",
+      "classification_status": "classified",
+      "text": "CERTIFICATE OF MERIT\nThis award is presented to Lina Cove for outstanding research.\nGranted by Aurora Council on October 28, 2026.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF MERIT",
+        "certificate_number": null,
+        "issuer": "Aurora Council",
+        "recipient_name": "Lina Cove",
+        "issue_date": "2026-10-28",
+        "expiration_date": null
+      }
+    },
+    {
+      "id": "test-form-fr",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "FORMULAIRE DE CANDIDATURE\nRéférence du formulaire: FRM-601\nDate de soumission: 28 octobre 2026\nNom du demandeur: Émile Rivière\nCourriel: emile@example.test\nVille: Rabat",
+      "ground_truth": {
+        "form_title": "FORMULAIRE DE CANDIDATURE",
+        "form_reference": "FRM-601",
+        "applicant_name": "Émile Rivière",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Courriel": "emile@example.test",
+          "Ville": "Rabat"
+        }
+      }
+    },
+    {
+      "id": "test-form-en",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "EQUIPMENT REQUEST FORM\nForm Number: FRM-602\nFull Name: Adam Stone\nSubmission Date: 2026-10-28\nItem: Monitor\nQuantity: 2\nManager: Leila Bay",
+      "ground_truth": {
+        "form_title": "EQUIPMENT REQUEST FORM",
+        "form_reference": "FRM-602",
+        "applicant_name": "Adam Stone",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Item": "Monitor",
+          "Quantity": "2",
+          "Manager": "Leila Bay"
+        }
+      }
+    },
+    {
+      "id": "test-form-empty",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "CONTACT UPDATE FORM\nForm Reference: FRM-603\nApplicant Name: ____\nSubmission Date: ____\nEmail: ____\nPhone: ____",
+      "ground_truth": {
+        "form_title": "CONTACT UPDATE FORM",
+        "form_reference": "FRM-603",
+        "applicant_name": null,
+        "submission_date": null,
+        "identified_fields": {
+          "Email": null,
+          "Phone": null
+        }
+      }
+    },
+    {
+      "id": "test-form-unseen-labels",
+      "category": "form",
+      "classification_status": "classified",
+      "text": "VOLUNTEER REGISTRATION FORM\nForm Reference: FRM-604\nVolunteer: Amal Reed\nSent on: 2026-10-28\nSkills: Translation",
+      "ground_truth": {
+        "form_title": "VOLUNTEER REGISTRATION FORM",
+        "form_reference": "FRM-604",
+        "applicant_name": "Amal Reed",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Volunteer": "Amal Reed",
+          "Sent on": "2026-10-28",
+          "Skills": "Translation"
+        }
+      }
+    },
+    {
+      "id": "test-other-newsletter",
+      "category": "other",
+      "classification_status": "classified",
+      "text": "Community newsletter. Our garden club planted twelve trees this weekend.",
+      "ground_truth": null
+    },
+    {
+      "id": "test-other-notes",
+      "category": "other",
+      "classification_status": "classified",
+      "text": "Meeting minutes. The team reviewed testing tasks and scheduled a follow-up.",
+      "ground_truth": null
+    },
+    {
+      "id": "test-unknown-ambiguous",
+      "category": "unknown",
+      "classification_status": "needs_review",
+      "text": "Invoice contract form certificate: multiple document purposes are unclear.",
+      "ground_truth": null
+    },
+    {
+      "id": "test-unknown-short",
+      "category": "unknown",
+      "classification_status": "needs_review",
+      "text": "ABC 123",
+      "ground_truth": null
+    }
+  ]
+}

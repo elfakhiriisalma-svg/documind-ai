@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ca-invoice-excerpt",
+    "group": "ca-invoice",
+    "label": "invoice",
+    "language": "en",
+    "url": "https://www.dds.ca.gov/wp-content/uploads/2023/07/Enclosure-Sample-Invoice-Template.pdf",
+    "text": "Enclosure\nSample Invoice Template\nName:\nAddress:\nPhone Number:\nHourly Billing Rate:\nName of Consumer:\nUCI Number:\nRegional Center:\nMonth/Year:\nDate Specific Service/Task Time by Task Cost of Task\nX/X/XXXX Service/Task 1: Description of service/task performed\nAmount of time spent on service/task\nAmount of time x hourly billing rate"
+  },
+  {
+    "id": "tx-certificate-excerpt",
+    "group": "tx-certificate",
+    "label": "certificate",
+    "language": "en",
+    "url": "https://www.prb.texas.gov/wp-content/uploads/2017/02/Certificate-of-Completion.pdf",
+    "text": "CERTIFICATE OF COMPLETION\nFrom\n____________________________________________\nHAS SUCCESSFULLY COMPLETED THE MET ACTIVITY\n____________________________________________\nOn ___________________________ At __________________________________\nFor _____________ MET Hours in __________________________________\n____________________________________________\nSponsor Name"
+  },
+  {
+    "id": "usgs-report-excerpt",
+    "group": "usgs-report",
+    "label": "other",
+    "language": "en",
+    "url": "https://nehrpsearch.nist.gov/static/files/USGS/PB2004101893.pdf",
+    "text": "USGS\nThis Dynamic Earth: the Story of Plate Tectonics\nOnline edition\nView of the planet Earth from the Apollo spacecraft. The Red Sea, which separates Saudi Arabia from the continent of Africa, is clearly visible at the top. (Photograph courtesy of NASA.)\nContents\nPreface\nHistorical perspective\nDeveloping the theory\nUnderstanding plate motions\nHotspots: Mantle thermal plumes\nSome unanswered questions\nPlate tectonics and people\nEndnotes"
+  }
+]

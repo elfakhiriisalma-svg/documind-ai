@@ -1,0 +1,34 @@
+{
+  "documents": {
+    "before": 52,
+    "after": 56,
+    "changed_original_rows": 0
+  },
+  "document_reviews": {
+    "before": 7,
+    "after": 7,
+    "changed_original_rows": 0
+  },
+  "review_events": {
+    "before": 75,
+    "after": 75,
+    "changed_original_rows": 0
+  },
+  "automation_jobs": {
+    "before": 12,
+    "after": 16,
+    "changed_original_rows": 0
+  },
+  "automation_events": {
+    "before": 75,
+    "after": 100,
+    "changed_original_rows": 0
+  },
+  "original_files_checked": 63,
+  "original_env_values_preserved": true,
+  "added_nonsecret_env_keys": [
+    "OCR_ADDITIONAL_LANGUAGE",
+    "OCR_TESSDATA_DIR"
+  ],
+  "legacy_workflow_and_encrypted_credentials_preserved": true
+}

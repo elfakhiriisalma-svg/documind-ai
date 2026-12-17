@@ -1,0 +1,13 @@
+{
+  "selected_before_final": "char_lr",
+  "raw_gain_at_least_5_percentage_points": true,
+  "paired_group_gain_lower_95_bound_above_zero": true,
+  "real_test_support_at_least_20_in_every_target_class": false,
+  "independent_human_five_way_class_annotations": false,
+  "no_historical_synthetic_accuracy_regression": false,
+  "no_historical_unknown_probe_regression": false,
+  "production_promoted": false,
+  "decision": "Retain original model; missing real categories, source/language confounding, annotation limitations and observed regressions prevent a fair deployment claim",
+  "full_software_regression_passed": true,
+  "software_tests_passed": 450
+}

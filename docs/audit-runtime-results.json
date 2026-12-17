@@ -1,0 +1,428 @@
+{
+  "verified_at": "2026-11-29T13:05:23.150052+00:00",
+  "source": "New fictional audit documents; not real-world accuracy evidence",
+  "cases": [
+    {
+      "filename": "audit-20261129-invoice.png",
+      "document_id": "44fc724f-b0bf-4b8d-954a-c73132759869",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7299928866628955,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.8113646999699995,
+      "pipeline_seconds": 2.6874589000362903,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-invoice.jpg",
+      "document_id": "c935c10f-0a27-455c-8da2-71e167c77e0e",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7299928866628955,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.7840850000502542,
+      "pipeline_seconds": 0.8739852000726387,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-digital.pdf",
+      "document_id": "20e655c1-06c2-4ee5-ac9c-8dce9a06a287",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7299928866628955,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "digital",
+      "pages": 1,
+      "ocr_pages": 0,
+      "ocr_seconds": 0.04183640005066991,
+      "pipeline_seconds": 0.1125471000559628,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-scanned.pdf",
+      "document_id": "c2048931-71a6-41d5-9937-849b6928a118",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7299928866628955,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.6622013000305742,
+      "pipeline_seconds": 0.7904323999537155,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-multipage.pdf",
+      "document_id": "392f08d1-6606-48f0-93e1-c1e09b0631ed",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7041377370620464,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 2,
+      "ocr_pages": 2,
+      "ocr_seconds": 1.5881306000519544,
+      "pipeline_seconds": 1.7305334999691695,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-mixed.pdf",
+      "document_id": "edf63f68-8c44-46d7-a883-77194011ef3f",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7041377370620464,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "mixed",
+      "pages": 2,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.5766139000188559,
+      "pipeline_seconds": 0.6831292000133544,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-footer.pdf",
+      "document_id": "6a1071da-da99-42fe-803f-d6ce3209e42b",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7299928866628955,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "mixed",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.8981382999336347,
+      "pipeline_seconds": 1.0172196999192238,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-french.pdf",
+      "document_id": "c73329d4-f1cd-4b0e-b785-90a8dddbeaa0",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.6366478271674333,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "digital",
+      "pages": 1,
+      "ocr_pages": 0,
+      "ocr_seconds": 0.03211830009240657,
+      "pipeline_seconds": 0.10216729994863272,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [
+        "due_date"
+      ],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-french.png",
+      "document_id": "6e35729c-38c5-41ad-888b-58ca9e104fed",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.6366478271674333,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.5795690000522882,
+      "pipeline_seconds": 0.6475036001065746,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [
+        "due_date"
+      ],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-contract.pdf",
+      "document_id": "af7e4a2a-993f-4233-b562-79205d47cb9e",
+      "expected_category": "contract",
+      "actual_category": "contract",
+      "classification_status": "classified",
+      "confidence": 0.3767021029553513,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "digital",
+      "pages": 1,
+      "ocr_pages": 0,
+      "ocr_seconds": 0.024354299996048212,
+      "pipeline_seconds": 0.09727729996666312,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "contract_reference": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-certificate.png",
+      "document_id": "7c54b909-0e36-4638-9fd1-857879bd7047",
+      "expected_category": "certificate",
+      "actual_category": "certificate",
+      "classification_status": "classified",
+      "confidence": 0.5954672785881759,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.5682373000308871,
+      "pipeline_seconds": 0.6297885000240058,
+      "normalized_cer": 0.0,
+      "expected_field_matches": {
+        "recipient_name": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [
+        "expiration_date"
+      ],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-form.png",
+      "document_id": "b48fc138-6f39-40d1-96b6-3b45f35335d4",
+      "expected_category": "form",
+      "actual_category": "form",
+      "classification_status": "classified",
+      "confidence": 0.408556557569918,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.6879453000146896,
+      "pipeline_seconds": 0.7738914000801742,
+      "normalized_cer": 0.004098360655737705,
+      "expected_field_matches": {
+        "applicant_name": true
+      },
+      "fields_status": "extracted",
+      "missing_fields": [],
+      "review_issues": [],
+      "database_and_evidence_verified": true,
+      "result": "PASS"
+    },
+    {
+      "filename": "audit-20261129-receipt.png",
+      "document_id": "834454ec-9e2f-4727-8695-498b15dc3a49",
+      "expected_category": "unsupported_receipt",
+      "actual_category": "unknown",
+      "classification_status": "needs_review",
+      "confidence": 0.28987298658347055,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.5559300000313669,
+      "pipeline_seconds": 0.6454267000081018,
+      "normalized_cer": null,
+      "expected_field_matches": {},
+      "fields_status": "needs_review",
+      "missing_fields": [],
+      "review_issues": [
+        {
+          "field": null,
+          "code": "classification_review",
+          "message": "Classification requires review; no category was assumed."
+        }
+      ],
+      "database_and_evidence_verified": true,
+      "result": "PARTIAL",
+      "expected_policy": "Abstain and require review; no specialized field schema",
+      "policy_verified": true
+    },
+    {
+      "filename": "audit-20261129-unknown.png",
+      "document_id": "85158ffa-bb90-4973-8827-67fdfbcc59a6",
+      "expected_category": "unknown_probe",
+      "actual_category": "unknown",
+      "classification_status": "needs_review",
+      "confidence": 0.26374918104134676,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.4474665999878198,
+      "pipeline_seconds": 0.5119989999802783,
+      "normalized_cer": null,
+      "expected_field_matches": {},
+      "fields_status": "needs_review",
+      "missing_fields": [],
+      "review_issues": [
+        {
+          "field": null,
+          "code": "classification_review",
+          "message": "Classification requires review; no category was assumed."
+        }
+      ],
+      "database_and_evidence_verified": true,
+      "result": "PARTIAL",
+      "expected_policy": "Abstain and require review; no specialized field schema",
+      "policy_verified": true
+    },
+    {
+      "filename": "audit-20261129-low-quality.jpg",
+      "document_id": "cee7e7d4-4fee-435a-9dfd-5aad6a651e22",
+      "expected_category": "invoice",
+      "actual_category": "invoice",
+      "classification_status": "classified",
+      "confidence": 0.7299928866628955,
+      "model_version": "tfidf-lr-6bf19357851cc972",
+      "method": "ocr",
+      "pages": 1,
+      "ocr_pages": 1,
+      "ocr_seconds": 0.41332629998214543,
+      "pipeline_seconds": 0.4747980999527499,
+      "normalized_cer": 0.026455026455026454,
+      "expected_field_matches": {
+        "invoice_number": true,
+        "total_amount": false
+      },
+      "fields_status": "needs_review",
+      "missing_fields": [
+        "due_date",
+        "total_amount"
+      ],
+      "review_issues": [
+        {
+          "field": "total_amount",
+          "code": "ambiguous_value",
+          "message": "Conflicting or uncertain values were left null. Inspect the evidence."
+        },
+        {
+          "field": "total_amount",
+          "code": "missing_important_field",
+          "message": "An important field was not found; review the original text."
+        }
+      ],
+      "database_and_evidence_verified": true,
+      "result": "PARTIAL",
+      "follow_up": {
+        "change": "Accept sentence punctuation after an explicit currency; no digit guessing",
+        "before_total": null,
+        "after_total": "2400.00",
+        "extractor_version": "rules-1.0.1",
+        "due_date_still_missing": true,
+        "evidence_preserved": true
+      }
+    }
+  ],
+  "invalid_uploads": [
+    {
+      "filename": "empty.pdf",
+      "status": 400,
+      "result": "PASS"
+    },
+    {
+      "filename": "corrupt.pdf",
+      "status": 400,
+      "result": "PASS"
+    },
+    {
+      "filename": "corrupt.png",
+      "status": 400,
+      "result": "PASS"
+    },
+    {
+      "filename": "unsupported.txt",
+      "status": 415,
+      "result": "PASS"
+    }
+  ],
+  "duplicate_upload": {
+    "document_id": "8e2ba074-7964-4580-88e8-c099049f1028",
+    "distinct_uuid": true,
+    "policy": "Allowed separate original; automatic jobs deduplicate per document generation"
+  }
+}

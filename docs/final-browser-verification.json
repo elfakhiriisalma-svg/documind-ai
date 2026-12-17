@@ -1,0 +1,42 @@
+{
+  "method": "Actual browser UI through CUA; no AppTest or mocked HTTP for this journey",
+  "document_id": "8fe8e1fb-2bdb-4880-b83a-68f7e66b34a5",
+  "filename": "m8-demo-invoice.png",
+  "upload_mode": "Manual",
+  "real_ocr": true,
+  "model_version": "tfidf-lr-6bf19357851cc972",
+  "machine_total": "2400.00",
+  "human_total": "2450.00",
+  "correction_note": "Fictional demonstration correction, not an OCR accuracy claim",
+  "review_status": "approved",
+  "revision": 2,
+  "audit_events": 12,
+  "actual_browser_downloads": [
+    "docs/examples/m8-reviewed-invoice.json",
+    "docs/examples/m8-reviewed-invoice.csv"
+  ],
+  "not_authenticated_reviewer_identity": true,
+  "screenshots": [
+    "docs/screenshots/dashboard.jpg",
+    "docs/screenshots/analysis.jpg",
+    "docs/screenshots/review.jpg"
+  ],
+  "viewports_checked": [
+    {
+      "width": 614,
+      "layout": "native columns stack; tabs horizontally scroll"
+    },
+    {
+      "width": 1280,
+      "layout": "four metric cards and two charts side by side"
+    }
+  ],
+  "actual_browser_audit_panel_verified": true,
+  "downloaded_csv_precision_verified": true,
+  "csv_money_text_prefix": "TAB (existing Excel text/injection protection)",
+  "manual_stage_review_audit_exact_restart_comparison_passed": true,
+  "resumed_on": "2026-11-01",
+  "post_reboot_filter_and_approved_review_browser_verified": true,
+  "current_dashboard_documents": 29,
+  "clean_dashboard_and_review_screenshots_refreshed": true
+}

@@ -1,0 +1,92 @@
+{
+  "prepared_sha256": "5f468f89031c1052417f7daa999177bf2de2203076b96e856b95a403d770248f",
+  "audit": {
+    "raw_documents": 709,
+    "exact_prefix_duplicates_removed": 2,
+    "near_duplicate_pairs_grouped": 43,
+    "similarity_threshold": 0.9,
+    "partitions": {
+      "train": {
+        "total": 468,
+        "class_counts": {
+          "contract": 295,
+          "form": 125,
+          "invoice": 16,
+          "certificate": 16,
+          "other": 16
+        },
+        "real_class_counts": {
+          "contract": 279,
+          "form": 109
+        },
+        "language_counts": {
+          "en": 319,
+          "fr": 149
+        },
+        "groups": 391
+      },
+      "calibration": {
+        "total": 117,
+        "class_counts": {
+          "contract": 79,
+          "form": 32,
+          "certificate": 2,
+          "invoice": 2,
+          "other": 2
+        },
+        "real_class_counts": {
+          "contract": 77,
+          "form": 30
+        },
+        "language_counts": {
+          "en": 82,
+          "fr": 35
+        },
+        "groups": 101
+      },
+      "validation": {
+        "total": 116,
+        "class_counts": {
+          "contract": 78,
+          "form": 32,
+          "certificate": 2,
+          "invoice": 2,
+          "other": 2
+        },
+        "real_class_counts": {
+          "contract": 76,
+          "form": 30
+        },
+        "language_counts": {
+          "en": 81,
+          "fr": 35
+        },
+        "groups": 100
+      },
+      "test": {
+        "total": 106,
+        "class_counts": {
+          "contract": 76,
+          "form": 30
+        },
+        "real_class_counts": {
+          "contract": 76,
+          "form": 30
+        },
+        "language_counts": {
+          "en": 76,
+          "fr": 30
+        },
+        "groups": 95
+      }
+    },
+    "seed": 20261129,
+    "common_prefix_words": 400,
+    "actual_final_categories": [
+      "contract",
+      "form"
+    ],
+    "human_annotation_scope": "Source corpora have expert clause/entity annotations; five-way category is mapped from document purpose, not independently human-labelled here",
+    "limitation": "No real invoice/certificate/other final examples; language/source/class are confounded. No production promotion is justified by this benchmark alone."
+  }
+}

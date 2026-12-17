@@ -1,0 +1,16 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = [
+    "integration: requires an explicit TEST_DATABASE_URL pointing to PostgreSQL",
+    "ocr_integration: requires an installed Tesseract executable and English language data",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["tmp", "web/node_modules"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

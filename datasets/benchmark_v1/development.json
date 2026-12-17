@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "source": "New synthetic, independently authored relative to published training corpus; not representative real customer data",
+  "documents": [
+    {
+      "id": "dev-01",
+      "group": "dev-01",
+      "label": "invoice",
+      "language": "en",
+      "text": "SERVICE INVOICE\nInvoice No.: LAB-41\nVendor: Helix Repairs\nBuyer: Orbit College\nInvoice Date: 2026-02-18\nAmount Due: 780.50 EUR\nPayment for microscope maintenance.",
+      "ground_truth": {
+        "invoice_number": "LAB-41",
+        "invoice_date": "2026-02-18",
+        "due_date": null,
+        "supplier_name": "Helix Repairs",
+        "customer_name": "Orbit College",
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": "780.50",
+        "currency": "EUR"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-02",
+      "group": "dev-02",
+      "label": "invoice",
+      "language": "fr",
+      "text": "FACTURE DE LOCATION\nFacture N°: LOC-87\nSociété: Aube Mobilier\nClient: Bureau Saphir\nDate de facture: 18 février 2026\nTotal TTC: 1500,00 MAD.",
+      "ground_truth": {
+        "invoice_number": "LOC-87",
+        "invoice_date": "2026-02-18",
+        "due_date": null,
+        "supplier_name": "Aube Mobilier",
+        "customer_name": "Bureau Saphir",
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": "1500.00",
+        "currency": "MAD"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-03",
+      "group": "dev-03",
+      "label": "invoice",
+      "language": "en",
+      "text": "STATEMENT FOR PAYMENT\nInvoice Number: ST-44\nCompany: Hearth Publishing\nCustomer: Library Cooperative\nSubtotal: 120.00 GBP\nTax: 24.00 GBP\nTotal: 144.00 GBP\nBooks delivered under purchase order Q12.",
+      "ground_truth": {
+        "invoice_number": "ST-44",
+        "invoice_date": null,
+        "due_date": null,
+        "supplier_name": "Hearth Publishing",
+        "customer_name": "Library Cooperative",
+        "subtotal": "120.00",
+        "tax_amount": "24.00",
+        "total_amount": "144.00",
+        "currency": "GBP"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-04",
+      "group": "dev-04",
+      "label": "invoice",
+      "language": "en",
+      "text": "INVOICE\nInvoice Number: IMG-83\nSupplier: Field Optics\nInvoice Date; 2026-03-19\nTotal: 390.00 EUR\nTwo replacement lenses supplied.",
+      "ground_truth": {
+        "invoice_number": "IMG-83",
+        "invoice_date": "2026-03-19",
+        "due_date": null,
+        "supplier_name": "Field Optics",
+        "customer_name": null,
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": "390.00",
+        "currency": "EUR"
+      },
+      "layout": "degraded",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-05",
+      "group": "dev-05",
+      "label": "contract",
+      "language": "en",
+      "text": "RESEARCH COLLABORATION AGREEMENT\nAgreement Reference: RC-62\nParties: Kestrel Lab | Elm Institute\nStart Date: 2026-04-17\nEnd Date: 2027-04-17\nEach party retains ownership of its data and agrees to confidentiality.",
+      "ground_truth": {
+        "contract_title": "RESEARCH COLLABORATION AGREEMENT",
+        "contract_reference": "RC-62",
+        "parties": [
+          "Kestrel Lab",
+          "Elm Institute"
+        ],
+        "signing_date": null,
+        "effective_date": "2026-04-17",
+        "expiration_date": "2027-04-17",
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-06",
+      "group": "dev-06",
+      "label": "contract",
+      "language": "fr",
+      "text": "CONTRAT DE PRESTATION\nRéférence contrat: ET-39\nPartie 1: Studio Quartz\nPartie 2: Atelier Mistral\nDate de signature: 2026-05-23\nMontant du contrat: 9000,00 EUR\nLes parties acceptent les obligations et les conditions de résiliation.",
+      "ground_truth": {
+        "contract_title": "CONTRAT DE PRESTATION",
+        "contract_reference": "ET-39",
+        "parties": [
+          "Studio Quartz",
+          "Atelier Mistral"
+        ],
+        "signing_date": "2026-05-23",
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": "9000.00",
+        "currency": "EUR"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-07",
+      "group": "dev-07",
+      "label": "contract",
+      "language": "en",
+      "text": "NON DISCLOSURE AGREEMENT\nContract Title: Mutual Confidentiality Agreement\nParty 1: Boreal Robotics\nParty 2: Vela Materials\nEffective Date: 2026-01-15\nThe receiving party shall not disclose confidential technical information.",
+      "ground_truth": {
+        "contract_title": "Mutual Confidentiality Agreement",
+        "contract_reference": null,
+        "parties": [
+          "Boreal Robotics",
+          "Vela Materials"
+        ],
+        "signing_date": null,
+        "effective_date": "2026-01-15",
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-08",
+      "group": "dev-08",
+      "label": "contract",
+      "language": "en",
+      "text": "Equipment lease\nContract Reference: LEASE-70\nLandlord: Canal Instruments\nTenant: Delta School\nStart Date: 2026-09-22\nThe tenant agrees to return the equipment and pay the agreed rental charges.",
+      "ground_truth": {
+        "contract_title": null,
+        "contract_reference": "LEASE-70",
+        "parties": [
+          "Canal Instruments",
+          "Delta School"
+        ],
+        "signing_date": null,
+        "effective_date": "2026-09-22",
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-09",
+      "group": "dev-09",
+      "label": "certificate",
+      "language": "en",
+      "text": "CERTIFICATE OF PARTICIPATION\nAwarded To: Mina Sample\nCertificate Number: CP-58\nIssued By: Harbour Workshop\nIssue Date: 2026-06-21\nThis certifies completion of the laboratory safety workshop.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF PARTICIPATION",
+        "certificate_number": "CP-58",
+        "issuer": "Harbour Workshop",
+        "recipient_name": "Mina Sample",
+        "issue_date": "2026-06-21",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-10",
+      "group": "dev-10",
+      "label": "certificate",
+      "language": "fr",
+      "text": "ATTESTATION DE FORMATION\nTitulaire: Nora Exemple\nOrganisme: Centre des Sciences\nDate de délivrance: 2026-07-24\nNous attestons la participation au programme de formation technique.",
+      "ground_truth": {
+        "certificate_type": "ATTESTATION DE FORMATION",
+        "certificate_number": null,
+        "issuer": "Centre des Sciences",
+        "recipient_name": "Nora Exemple",
+        "issue_date": "2026-07-24",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-11",
+      "group": "dev-11",
+      "label": "certificate",
+      "language": "en",
+      "text": "TRAINING AWARD\nCertificate Type: Workshop Completion\nRecipient: Elias Sample\nIssuer: Lantern Academy\nIssue Date: 2026-08-20\nThe learner has fulfilled the attendance and assessment requirements.",
+      "ground_truth": {
+        "certificate_type": "Workshop Completion",
+        "certificate_number": null,
+        "issuer": "Lantern Academy",
+        "recipient_name": "Elias Sample",
+        "issue_date": "2026-08-20",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-12",
+      "group": "dev-12",
+      "label": "certificate",
+      "language": "en",
+      "text": "CERTIFICATE\nCertificate Number: CC-19\nRecipient: Unclear Person\nRecipient: Different Person\nIssuer: Crane School\nValid Until: 2027-11-25\nCompletion is certified subject to checking the recipient.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE",
+        "certificate_number": "CC-19",
+        "issuer": "Crane School",
+        "recipient_name": null,
+        "issue_date": null,
+        "expiration_date": "2027-11-25"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-13",
+      "group": "dev-13",
+      "label": "form",
+      "language": "en",
+      "text": "EQUIPMENT REQUEST FORM\nForm Reference: ER-15\nFull Name: Priya Example\nSubmission Date: 2026-06-18\nDepartment: Chemistry\nRequested equipment: Balance\nPlease complete the required fields.",
+      "ground_truth": {
+        "form_title": "EQUIPMENT REQUEST FORM",
+        "form_reference": "ER-15",
+        "applicant_name": "Priya Example",
+        "submission_date": "2026-06-18",
+        "identified_fields": {
+          "Department": "Chemistry",
+          "Requested equipment": "Balance"
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-14",
+      "group": "dev-14",
+      "label": "form",
+      "language": "fr",
+      "text": "FORMULAIRE DE CANDIDATURE\nNom complet: Ilyana Exemple\nRéférence formulaire: FC-17\nDate de soumission: 2026-10-27\nCompétence: Python\nSignature: ____",
+      "ground_truth": {
+        "form_title": "FORMULAIRE DE CANDIDATURE",
+        "form_reference": "FC-17",
+        "applicant_name": "Ilyana Exemple",
+        "submission_date": "2026-10-27",
+        "identified_fields": {
+          "Compétence": "Python",
+          "Signature": null
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-15",
+      "group": "dev-15",
+      "label": "form",
+      "language": "en",
+      "text": "TRAVEL APPLICATION\nForm Title: Research Visit Request\nApplicant Name: Daniel Sample\nDestination: Alpine Laboratory\nSubmission Date: 2026-12-19\nSupervisor approval: Pending",
+      "ground_truth": {
+        "form_title": "Research Visit Request",
+        "form_reference": null,
+        "applicant_name": "Daniel Sample",
+        "submission_date": "2026-12-19",
+        "identified_fields": {
+          "Destination": "Alpine Laboratory",
+          "Supervisor approval": "Pending"
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-16",
+      "group": "dev-16",
+      "label": "form",
+      "language": "en",
+      "text": "REGISTRATION FORM\nApplicant Name: ____\nSubmission Date: ____\nEmail: ____\nPlease fill in the registration details before submitting your application.",
+      "ground_truth": {
+        "form_title": "REGISTRATION FORM",
+        "form_reference": null,
+        "applicant_name": null,
+        "submission_date": null,
+        "identified_fields": {
+          "Email": null
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-17",
+      "group": "dev-17",
+      "label": "other",
+      "language": "en",
+      "text": "WEEKLY LABORATORY REPORT\nThe humidity sensor drifted during the experiment. Calibration will be repeated next week. The team recorded temperature readings and archived the measurements.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-18",
+      "group": "dev-18",
+      "label": "other",
+      "language": "fr",
+      "text": "NOTE DE SERVICE\nLa salle de réunion sera indisponible mardi. Les équipes sont invitées à utiliser la bibliothèque. Merci de confirmer la réception de cette note.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-19",
+      "group": "dev-19",
+      "label": "other",
+      "language": "en",
+      "text": "Lentil soup recipe\nRinse lentils, dice carrots and simmer with water. Stir occasionally and season before serving. This recipe makes four portions and requires no special equipment.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "dev-20",
+      "group": "dev-20",
+      "label": "other",
+      "language": "en",
+      "text": "Maintenance checklist notes\nThe supervisor inspected the elevator and reported a loose panel. A replacement bracket was requested. This narrative records observations and is not an application or agreement.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    }
+  ]
+}

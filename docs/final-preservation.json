@@ -1,0 +1,30 @@
+{
+  "documents": {
+    "before": 24,
+    "after": 29,
+    "changed_original_rows": 0
+  },
+  "document_reviews": {
+    "before": 5,
+    "after": 6,
+    "changed_original_rows": 0
+  },
+  "review_events": {
+    "before": 51,
+    "after": 63,
+    "changed_original_rows": 0
+  },
+  "automation_jobs": {
+    "before": 4,
+    "after": 8,
+    "changed_original_rows": 0
+  },
+  "automation_events": {
+    "before": 25,
+    "after": 50,
+    "changed_original_rows": 0
+  },
+  "original_upload_hashes_checked": 24,
+  "artifact_hashes_checked": 15,
+  "n8n_definitions_and_credentials_preserved": true
+}

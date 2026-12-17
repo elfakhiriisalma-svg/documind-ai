@@ -1,0 +1,17 @@
+fastapi==0.162.0
+# FastAPI's transitive tracing API: pin the audited ReDoS patch.
+opentelemetry-api==1.45.2
+uvicorn==0.54.0
+pydantic-settings==2.16.2
+SQLAlchemy==2.0.55
+psycopg[binary]==3.3.6
+alembic==1.20.1
+python-multipart==0.0.32
+pypdf==6.21.4
+Pillow==13.0.0
+# The 1.x PDF engine avoids the optional layout/ONNX/LLM stack bundled by 2.x.
+PyMuPDF==1.28.2
+pytesseract==0.3.13
+scikit-learn==1.9.1
+skops==0.16.0
+argon2-cffi==25.1.0

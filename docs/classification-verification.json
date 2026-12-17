@@ -1,0 +1,93 @@
+{
+  "verified_at": "2026-10-30T20:05:26.009023+00:00",
+  "model_version": "tfidf-lr-6bf19357851cc972",
+  "verification_method": "Streamlit AppTest controls with live HTTP servers and native PostgreSQL; no mocks",
+  "database": {
+    "host": "127.0.0.1",
+    "port": 55432,
+    "name": "documind"
+  },
+  "results": [
+    {
+      "document_id": "7d773fd1-7737-4ab3-b8e9-9ecac075d41f",
+      "filename": "m4-verification-invoice.png",
+      "expected_category": "invoice",
+      "expected_text": "INVOICE\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\nTotal: 2500 MAD",
+      "extraction": {
+        "document_id": "7d773fd1-7737-4ab3-b8e9-9ecac075d41f",
+        "status": "processed",
+        "extracted_text": "INVOICE\n\nInvoice Number: INV-2026-001\nCompany: Atlas Technologies\nDate: 28/10/2026\n\nTotal: 2500 MAD",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.3939090999774635,
+        "extracted_at": "2026-10-30T20:05:56.350999Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "7d773fd1-7737-4ab3-b8e9-9ecac075d41f",
+        "status": "classified",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.6711899850491736,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:06:05.037631Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "ui_display_verified": true,
+      "sql_persistence_verified": true
+    },
+    {
+      "document_id": "d348e708-31e5-4ed1-bda2-c2503ecc5764",
+      "filename": "m4-verification-certificate.png",
+      "expected_category": "certificate",
+      "expected_text": "CERTIFICATE OF COMPLETION\nThis certifies that Omar Vale completed\nthe data science training course.\nAwarded by Coral Academy on 30 October.\nDirector signature and official seal.",
+      "extraction": {
+        "document_id": "d348e708-31e5-4ed1-bda2-c2503ecc5764",
+        "status": "processed",
+        "extracted_text": "CERTIFICATE OF COMPLETION\n\nThis certifies that Omar Vale completed\n\nthe data science training course.\n\nAwarded by Coral Academy on 30 October.\n\nDirector signature and official seal.",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.5015359000535682,
+        "extracted_at": "2026-10-30T20:06:21.392638Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "d348e708-31e5-4ed1-bda2-c2503ecc5764",
+        "status": "classified",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.6599465102461225,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:06:28.368854Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "ui_display_verified": true,
+      "sql_persistence_verified": true
+    }
+  ],
+  "backend_pid_before": 18576,
+  "backend_pid_after": 11060,
+  "previous_records_preserved": 5,
+  "backend_restart_persistence_verified": true,
+  "fresh_streamlit_session_verified": true,
+  "streamlit_server_health_verified": true,
+  "total_records_after": 7
+}

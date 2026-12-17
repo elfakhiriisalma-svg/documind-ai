@@ -1,0 +1,11 @@
+{
+  "original_document_rows_and_files_preserved": 13,
+  "counts": {
+    "documents": 18,
+    "document_reviews": 5,
+    "review_events": 51
+  },
+  "private_configuration_unchanged": true,
+  "published_classifier_manifest_and_dataset_unchanged": true,
+  "ocr_and_field_engines_unchanged": true
+}

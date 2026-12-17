@@ -1,0 +1,67 @@
+{
+  "verified_at": "2026-11-29T19:27:11.029724+00:00",
+  "pytest": {
+    "passed": 450,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "console_wall_seconds": 91.28,
+    "native_postgres_cases": 14,
+    "research_cases": 14,
+    "counts_by_module": {
+      "test_audit_regressions": 16,
+      "test_automation": 24,
+      "test_automation_frontend": 2,
+      "test_automation_postgres": 2,
+      "test_automation_workflow": 1,
+      "test_classification_api": 19,
+      "test_classification_frontend": 4,
+      "test_classification_postgres": 4,
+      "test_config": 2,
+      "test_documents": 44,
+      "test_exports": 26,
+      "test_extraction_api": 18,
+      "test_extraction_frontend": 5,
+      "test_extraction_postgres": 2,
+      "test_field_extraction": 61,
+      "test_fields_api": 20,
+      "test_fields_frontend": 4,
+      "test_fields_postgres": 2,
+      "test_final_workspace_ui": 6,
+      "test_frontend": 8,
+      "test_generalization": 14,
+      "test_health": 3,
+      "test_migrations": 4,
+      "test_ml": 36,
+      "test_ocr_integration": 6,
+      "test_ocr_metrics": 6,
+      "test_phase2": 15,
+      "test_postgres_integration": 1,
+      "test_previews": 7,
+      "test_review_frontend": 3,
+      "test_review_postgres": 3,
+      "test_reviews": 38,
+      "test_text_extraction": 35,
+      "test_workspace": 9
+    }
+  },
+  "ruff_lint": "passed",
+  "ruff_format": {
+    "status": "passed",
+    "python_files": 168
+  },
+  "pip_check": "passed",
+  "pip_audit": {
+    "known_advisories": 0,
+    "packages_scanned": 108
+  },
+  "alembic": {
+    "current": "0006_automation_jobs (head)",
+    "check": "No new upgrade operations detected"
+  },
+  "production_model_promoted": false,
+  "research_promotion_gates": "Failed category/annotation coverage and historical regression checks; this is distinct from software test success",
+  "runtime": "Actual Streamlit AppTest upload -> live worker/API -> real OCR/published ML/fields -> native PostgreSQL; no human save/approval",
+  "preservation": "76 original files, all original rows, .env bytes and archived n8n definitions/credentials unchanged",
+  "staged_or_committed": false
+}

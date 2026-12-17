@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "environment": "Real in-app browser, isolated native PostgreSQL verification schema",
+  "public_landing": true,
+  "signin": true,
+  "logout_and_relogin": true,
+  "services": true,
+  "document_library": true,
+  "filename_category_completed_filters": true,
+  "same_page_top_search": true,
+  "real_browser_certificate_upload": true,
+  "certificate_ocr_pages": 1,
+  "certificate_prediction": "certificate",
+  "certificate_fields": 6,
+  "certificate_human_confirmations_saved": 6,
+  "certificate_explicit_approval": true,
+  "pipeline_completed_visible": true,
+  "approved_csv_download": true,
+  "approved_invoice_json_download": true,
+  "review_history": true,
+  "settings_sessions": true,
+  "admin_users": true,
+  "admin_monitoring": true,
+  "admin_audit": true,
+  "swagger_local_assets_loaded": true,
+  "console_errors_after_navigation": 0,
+  "desktop_viewport": {
+    "width": 1440,
+    "height": 950
+  },
+  "mobile_viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobile_document_width": 375,
+  "dark_mode": true,
+  "mobile_navigation": true,
+  "keyboard_focus_visible": true,
+  "production_documents_or_reviews_modified": false,
+  "notes": "Demo accounts and documents exist only in the verification schema. Browser file upload used a fictional certificate. Original production data was not approved or changed.",
+  "closed_mobile_drawer_inert": true,
+  "processing_chart_uses_extraction_completion_dates": true
+}

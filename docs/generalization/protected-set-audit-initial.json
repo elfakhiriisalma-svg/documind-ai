@@ -1,0 +1,477 @@
+{
+  "purpose": "Protected historical final documents used ONLY for duplicate-exclusion audit, never for fitting or candidate selection",
+  "protected_documents": 76,
+  "exact_matches": 0,
+  "near_matches_at_0_90": [
+    {
+      "protected_id": "tx-certificate-excerpt",
+      "maximum_cosine": 0.9862613203231951,
+      "closest_research_id": "cuad-0121",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "fr-cerfa",
+      "maximum_cosine": 0.9003252763318675,
+      "closest_research_id": "cuad-0121",
+      "split": "calibration"
+    }
+  ],
+  "per_source": [
+    {
+      "protected_id": "phase2-dev-01",
+      "maximum_cosine": 0.3920468377521431,
+      "closest_research_id": "invoice-07-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-02",
+      "maximum_cosine": 0.28825768375386546,
+      "closest_research_id": "invoice-12-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-03",
+      "maximum_cosine": 0.27478029555368866,
+      "closest_research_id": "invoice-05-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-04",
+      "maximum_cosine": 0.3975598370163883,
+      "closest_research_id": "invoice-05-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-05",
+      "maximum_cosine": 0.3152874619386458,
+      "closest_research_id": "cuad-0187",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "phase2-dev-06",
+      "maximum_cosine": 0.31329512167660944,
+      "closest_research_id": "contract-10-fr",
+      "split": "validation"
+    },
+    {
+      "protected_id": "phase2-dev-07",
+      "maximum_cosine": 0.4183675323132334,
+      "closest_research_id": "cuad-0419",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-08",
+      "maximum_cosine": 0.28145018067817,
+      "closest_research_id": "cuad-0494",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-09",
+      "maximum_cosine": 0.2875583073600255,
+      "closest_research_id": "certificate-08-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-10",
+      "maximum_cosine": 0.282235553740635,
+      "closest_research_id": "certificate-02-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-11",
+      "maximum_cosine": 0.320329363290495,
+      "closest_research_id": "certificate-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-12",
+      "maximum_cosine": 0.301143084394752,
+      "closest_research_id": "cuad-0325",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-13",
+      "maximum_cosine": 0.22612036373774583,
+      "closest_research_id": "form-07-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-14",
+      "maximum_cosine": 0.27168795294254955,
+      "closest_research_id": "form-01-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-15",
+      "maximum_cosine": 0.174678464547649,
+      "closest_research_id": "form-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-16",
+      "maximum_cosine": 0.4312191534213506,
+      "closest_research_id": "form-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-17",
+      "maximum_cosine": 0.2074419014661385,
+      "closest_research_id": "cuad-0137",
+      "split": "test"
+    },
+    {
+      "protected_id": "phase2-dev-18",
+      "maximum_cosine": 0.27203662983325533,
+      "closest_research_id": "xfund-train-109",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-19",
+      "maximum_cosine": 0.5235109618026667,
+      "closest_research_id": "other-07-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-dev-20",
+      "maximum_cosine": 0.22690940476919597,
+      "closest_research_id": "cuad-0160",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-01",
+      "maximum_cosine": 0.37552321392577265,
+      "closest_research_id": "invoice-05-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-02",
+      "maximum_cosine": 0.3175639478948936,
+      "closest_research_id": "invoice-04-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-03",
+      "maximum_cosine": 0.29976981701041,
+      "closest_research_id": "invoice-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-04",
+      "maximum_cosine": 0.23321951616825562,
+      "closest_research_id": "invoice-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-05",
+      "maximum_cosine": 0.43136171393823325,
+      "closest_research_id": "invoice-05-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-06",
+      "maximum_cosine": 0.2139901663473243,
+      "closest_research_id": "invoice-01-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-07",
+      "maximum_cosine": 0.37654769827315887,
+      "closest_research_id": "cuad-0256",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "phase2-test-08",
+      "maximum_cosine": 0.27598715047916667,
+      "closest_research_id": "xfund-train-050",
+      "split": "validation"
+    },
+    {
+      "protected_id": "phase2-test-09",
+      "maximum_cosine": 0.24049240780668646,
+      "closest_research_id": "cuad-0187",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "phase2-test-10",
+      "maximum_cosine": 0.574468390700787,
+      "closest_research_id": "contract-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-11",
+      "maximum_cosine": 0.29615480277927253,
+      "closest_research_id": "contract-04-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-12",
+      "maximum_cosine": 0.23735937659968248,
+      "closest_research_id": "cuad-0096",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-13",
+      "maximum_cosine": 0.4175425251590578,
+      "closest_research_id": "certificate-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-14",
+      "maximum_cosine": 0.4120002796317449,
+      "closest_research_id": "certificate-03-fr",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "phase2-test-15",
+      "maximum_cosine": 0.3229184680340291,
+      "closest_research_id": "certificate-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-16",
+      "maximum_cosine": 0.27189740962511416,
+      "closest_research_id": "certificate-07-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-17",
+      "maximum_cosine": 0.3781076540206379,
+      "closest_research_id": "certificate-03-en",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "phase2-test-18",
+      "maximum_cosine": 0.2536402414819454,
+      "closest_research_id": "certificate-03-en",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "phase2-test-19",
+      "maximum_cosine": 0.22440631997416363,
+      "closest_research_id": "form-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-20",
+      "maximum_cosine": 0.2928839244199772,
+      "closest_research_id": "xfund-train-041",
+      "split": "validation"
+    },
+    {
+      "protected_id": "phase2-test-21",
+      "maximum_cosine": 0.1369751978726247,
+      "closest_research_id": "cuad-0050",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-22",
+      "maximum_cosine": 0.4831367808470459,
+      "closest_research_id": "form-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-23",
+      "maximum_cosine": 0.23792069887456446,
+      "closest_research_id": "form-08-en",
+      "split": "validation"
+    },
+    {
+      "protected_id": "phase2-test-24",
+      "maximum_cosine": 0.25452760665341756,
+      "closest_research_id": "form-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-25",
+      "maximum_cosine": 0.21384231050501007,
+      "closest_research_id": "cuad-0129",
+      "split": "test"
+    },
+    {
+      "protected_id": "phase2-test-26",
+      "maximum_cosine": 0.21315870957439256,
+      "closest_research_id": "other-05-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-27",
+      "maximum_cosine": 0.27417485114980356,
+      "closest_research_id": "cuad-0184",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-28",
+      "maximum_cosine": 0.17339682475936916,
+      "closest_research_id": "cuad-0435",
+      "split": "validation"
+    },
+    {
+      "protected_id": "phase2-test-29",
+      "maximum_cosine": 0.3277590023849822,
+      "closest_research_id": "xfund-train-109",
+      "split": "train"
+    },
+    {
+      "protected_id": "phase2-test-30",
+      "maximum_cosine": 0.21222237759920431,
+      "closest_research_id": "other-05-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-invoice-08-en",
+      "maximum_cosine": 0.37739319189890275,
+      "closest_research_id": "invoice-10-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-invoice-08-fr",
+      "maximum_cosine": 0.35156050657904575,
+      "closest_research_id": "invoice-01-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-invoice-06-en",
+      "maximum_cosine": 0.36802405683713585,
+      "closest_research_id": "invoice-12-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-invoice-06-fr",
+      "maximum_cosine": 0.34449910576858284,
+      "closest_research_id": "invoice-12-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-contract-06-en",
+      "maximum_cosine": 0.29066954382823007,
+      "closest_research_id": "cuad-0504",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-contract-06-fr",
+      "maximum_cosine": 0.2253370196281385,
+      "closest_research_id": "contract-09-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-contract-08-en",
+      "maximum_cosine": 0.39772072253912444,
+      "closest_research_id": "cuad-0256",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "legacy-contract-08-fr",
+      "maximum_cosine": 0.19171887647535144,
+      "closest_research_id": "contract-12-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-certificate-09-en",
+      "maximum_cosine": 0.3746299085049147,
+      "closest_research_id": "certificate-04-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-certificate-09-fr",
+      "maximum_cosine": 0.34664855516829096,
+      "closest_research_id": "certificate-03-fr",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "legacy-certificate-11-en",
+      "maximum_cosine": 0.2977671991638994,
+      "closest_research_id": "certificate-03-en",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "legacy-certificate-11-fr",
+      "maximum_cosine": 0.4130193731557431,
+      "closest_research_id": "certificate-03-fr",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "legacy-form-12-en",
+      "maximum_cosine": 0.4535658540335374,
+      "closest_research_id": "form-04-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-form-12-fr",
+      "maximum_cosine": 0.4212443668253114,
+      "closest_research_id": "form-04-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-form-09-en",
+      "maximum_cosine": 0.7031242631914021,
+      "closest_research_id": "form-01-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-form-09-fr",
+      "maximum_cosine": 0.6832951831200649,
+      "closest_research_id": "form-01-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-other-12-en",
+      "maximum_cosine": 0.18139976628942164,
+      "closest_research_id": "cuad-0283",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-other-12-fr",
+      "maximum_cosine": 0.205986122994166,
+      "closest_research_id": "xfund-val-000",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-other-01-en",
+      "maximum_cosine": 0.3139526739164955,
+      "closest_research_id": "other-11-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "legacy-other-01-fr",
+      "maximum_cosine": 0.2401403154694717,
+      "closest_research_id": "other-11-fr",
+      "split": "train"
+    },
+    {
+      "protected_id": "ca-invoice-excerpt",
+      "maximum_cosine": 0.1784462383566644,
+      "closest_research_id": "invoice-07-en",
+      "split": "train"
+    },
+    {
+      "protected_id": "tx-certificate-excerpt",
+      "maximum_cosine": 0.9862613203231951,
+      "closest_research_id": "cuad-0121",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "usgs-report-excerpt",
+      "maximum_cosine": 0.23915075040142572,
+      "closest_research_id": "cuad-0286",
+      "split": "train"
+    },
+    {
+      "protected_id": "irs-w9",
+      "maximum_cosine": 0.3081694302533642,
+      "closest_research_id": "cuad-0309",
+      "split": "test"
+    },
+    {
+      "protected_id": "fr-cerfa",
+      "maximum_cosine": 0.9003252763318675,
+      "closest_research_id": "cuad-0121",
+      "split": "calibration"
+    },
+    {
+      "protected_id": "uk-contract",
+      "maximum_cosine": 0.291541975497914,
+      "closest_research_id": "cuad-0506",
+      "split": "train"
+    }
+  ]
+}

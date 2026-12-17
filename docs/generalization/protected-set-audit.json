@@ -1,0 +1,558 @@
+{
+  "prepared_sha256": "5f468f89031c1052417f7daa999177bf2de2203076b96e856b95a403d770248f",
+  "protected_documents": 76,
+  "exact_matches": 0,
+  "unresolved_candidates": [],
+  "resolved_initial_flags": [
+    {
+      "protected_id": "tx-certificate-excerpt",
+      "research_id": "cuad-0121",
+      "alphanumeric_char_cosine": 0.07391460199064263,
+      "word_cosine": 0.012448118430751715,
+      "resolution": "False positive from repeated punctuation/blank fields: contract operation/maintenance table of contents versus completion certificate / vehicle transfer form; distinct document content"
+    },
+    {
+      "protected_id": "fr-cerfa",
+      "research_id": "cuad-0121",
+      "alphanumeric_char_cosine": 0.0871402292095902,
+      "word_cosine": 0.00019082914480804655,
+      "resolution": "False positive from repeated punctuation/blank fields: contract operation/maintenance table of contents versus completion certificate / vehicle transfer form; distinct document content"
+    }
+  ],
+  "per_source": [
+    {
+      "protected_id": "phase2-dev-01",
+      "closest_research_id": "invoice-07-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.4347135522441841,
+      "word_cosine": 0.15629329117460414
+    },
+    {
+      "protected_id": "phase2-dev-02",
+      "closest_research_id": "invoice-05-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.37393923500510506,
+      "word_cosine": 0.13843822071002196
+    },
+    {
+      "protected_id": "phase2-dev-03",
+      "closest_research_id": "invoice-05-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.25130446333492246,
+      "word_cosine": 0.052582143331235245
+    },
+    {
+      "protected_id": "phase2-dev-04",
+      "closest_research_id": "invoice-05-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.48645764030022637,
+      "word_cosine": 0.15463141504592315
+    },
+    {
+      "protected_id": "phase2-dev-05",
+      "closest_research_id": "cuad-0187",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.34176662880259295,
+      "word_cosine": 0.07470053890160791
+    },
+    {
+      "protected_id": "phase2-dev-06",
+      "closest_research_id": "contract-10-fr",
+      "split": "validation",
+      "alphanumeric_char_cosine": 0.3698398474889441,
+      "word_cosine": 0.1264348655100829
+    },
+    {
+      "protected_id": "phase2-dev-07",
+      "closest_research_id": "cuad-0419",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.4450006494130095,
+      "word_cosine": 0.0856582365720706
+    },
+    {
+      "protected_id": "phase2-dev-08",
+      "closest_research_id": "cuad-0494",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.29822219055433313,
+      "word_cosine": 0.11759633840516269
+    },
+    {
+      "protected_id": "phase2-dev-09",
+      "closest_research_id": "certificate-08-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.299660456049744,
+      "word_cosine": 0.06483424968201774
+    },
+    {
+      "protected_id": "phase2-dev-10",
+      "closest_research_id": "certificate-02-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.30438254322714686,
+      "word_cosine": 0.11832529424063659
+    },
+    {
+      "protected_id": "phase2-dev-11",
+      "closest_research_id": "certificate-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3451612054953549,
+      "word_cosine": 0.07273996989224024
+    },
+    {
+      "protected_id": "phase2-dev-12",
+      "closest_research_id": "cuad-0325",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3153472213619898,
+      "word_cosine": 0.10197804065713006
+    },
+    {
+      "protected_id": "phase2-dev-13",
+      "closest_research_id": "form-07-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.38032428375260396,
+      "word_cosine": 0.10490449518379982
+    },
+    {
+      "protected_id": "phase2-dev-14",
+      "closest_research_id": "form-01-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.34349190298453325,
+      "word_cosine": 0.14121611270616002
+    },
+    {
+      "protected_id": "phase2-dev-15",
+      "closest_research_id": "form-07-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.27523543384357113,
+      "word_cosine": 0.087670065531408
+    },
+    {
+      "protected_id": "phase2-dev-16",
+      "closest_research_id": "form-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3747964184111848,
+      "word_cosine": 0.08082524816390985
+    },
+    {
+      "protected_id": "phase2-dev-17",
+      "closest_research_id": "cuad-0137",
+      "split": "test",
+      "alphanumeric_char_cosine": 0.19693620895187286,
+      "word_cosine": 0.08640225977011776
+    },
+    {
+      "protected_id": "phase2-dev-18",
+      "closest_research_id": "xfund-train-109",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2607106420607729,
+      "word_cosine": 0.11216522539251478
+    },
+    {
+      "protected_id": "phase2-dev-19",
+      "closest_research_id": "other-07-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.5665133443348941,
+      "word_cosine": 0.33110950101821546
+    },
+    {
+      "protected_id": "phase2-dev-20",
+      "closest_research_id": "cuad-0160",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.22867632395027349,
+      "word_cosine": 0.04905490511002429
+    },
+    {
+      "protected_id": "phase2-test-01",
+      "closest_research_id": "invoice-05-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.46120960889550267,
+      "word_cosine": 0.12234333474611715
+    },
+    {
+      "protected_id": "phase2-test-02",
+      "closest_research_id": "invoice-12-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3996923718731537,
+      "word_cosine": 0.21231990169438938
+    },
+    {
+      "protected_id": "phase2-test-03",
+      "closest_research_id": "invoice-05-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.29158073868858503,
+      "word_cosine": 0.06076905110370646
+    },
+    {
+      "protected_id": "phase2-test-04",
+      "closest_research_id": "invoice-03-en",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.318867302967742,
+      "word_cosine": 0.11905384687716229
+    },
+    {
+      "protected_id": "phase2-test-05",
+      "closest_research_id": "invoice-05-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.5490156673488867,
+      "word_cosine": 0.1747103613332946
+    },
+    {
+      "protected_id": "phase2-test-06",
+      "closest_research_id": "invoice-09-fr",
+      "split": "validation",
+      "alphanumeric_char_cosine": 0.2997065696498568,
+      "word_cosine": 0.160017278029796
+    },
+    {
+      "protected_id": "phase2-test-07",
+      "closest_research_id": "cuad-0421",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.4276855492640742,
+      "word_cosine": 0.1144558546513577
+    },
+    {
+      "protected_id": "phase2-test-08",
+      "closest_research_id": "contract-02-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2929888740234722,
+      "word_cosine": 0.08386718391044819
+    },
+    {
+      "protected_id": "phase2-test-09",
+      "closest_research_id": "cuad-0187",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.24629556745384867,
+      "word_cosine": 0.04120655629526993
+    },
+    {
+      "protected_id": "phase2-test-10",
+      "closest_research_id": "contract-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.6102094001251503,
+      "word_cosine": 0.1561547855608216
+    },
+    {
+      "protected_id": "phase2-test-11",
+      "closest_research_id": "contract-04-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.31000667273516264,
+      "word_cosine": 0.10463024060139471
+    },
+    {
+      "protected_id": "phase2-test-12",
+      "closest_research_id": "cuad-0096",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.23268108856335834,
+      "word_cosine": 0.05032028923254988
+    },
+    {
+      "protected_id": "phase2-test-13",
+      "closest_research_id": "certificate-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.4609709356162196,
+      "word_cosine": 0.1278608369093186
+    },
+    {
+      "protected_id": "phase2-test-14",
+      "closest_research_id": "certificate-03-fr",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.4257445743615815,
+      "word_cosine": 0.1985565248202419
+    },
+    {
+      "protected_id": "phase2-test-15",
+      "closest_research_id": "certificate-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3217355392645529,
+      "word_cosine": 0.06868439514969467
+    },
+    {
+      "protected_id": "phase2-test-16",
+      "closest_research_id": "certificate-01-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3179443923788083,
+      "word_cosine": 0.11364410664900268
+    },
+    {
+      "protected_id": "phase2-test-17",
+      "closest_research_id": "certificate-03-en",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.3726549065557929,
+      "word_cosine": 0.11715368999696688
+    },
+    {
+      "protected_id": "phase2-test-18",
+      "closest_research_id": "form-04-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2693185136123203,
+      "word_cosine": 0.028223057040147458
+    },
+    {
+      "protected_id": "phase2-test-19",
+      "closest_research_id": "form-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3930005563116096,
+      "word_cosine": 0.1521645857108438
+    },
+    {
+      "protected_id": "phase2-test-20",
+      "closest_research_id": "xfund-train-041",
+      "split": "validation",
+      "alphanumeric_char_cosine": 0.30828322603936537,
+      "word_cosine": 0.10662223897807743
+    },
+    {
+      "protected_id": "phase2-test-21",
+      "closest_research_id": "cuad-0050",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.15117179863222546,
+      "word_cosine": 0.0003327289410912965
+    },
+    {
+      "protected_id": "phase2-test-22",
+      "closest_research_id": "form-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.4831292597385613,
+      "word_cosine": 0.12350181277106258
+    },
+    {
+      "protected_id": "phase2-test-23",
+      "closest_research_id": "xfund-train-145",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.2490995857355133,
+      "word_cosine": 0.06612473262621812
+    },
+    {
+      "protected_id": "phase2-test-24",
+      "closest_research_id": "form-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3738842040431453,
+      "word_cosine": 0.08929175762826808
+    },
+    {
+      "protected_id": "phase2-test-25",
+      "closest_research_id": "cuad-0165",
+      "split": "test",
+      "alphanumeric_char_cosine": 0.21339032740311487,
+      "word_cosine": 0.06961086695298167
+    },
+    {
+      "protected_id": "phase2-test-26",
+      "closest_research_id": "other-05-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.20662107763267326,
+      "word_cosine": 0.047805468686356004
+    },
+    {
+      "protected_id": "phase2-test-27",
+      "closest_research_id": "cuad-0184",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2829554665579685,
+      "word_cosine": 0.08517422617057648
+    },
+    {
+      "protected_id": "phase2-test-28",
+      "closest_research_id": "cuad-0435",
+      "split": "validation",
+      "alphanumeric_char_cosine": 0.17644333236529,
+      "word_cosine": 0.04869773586887317
+    },
+    {
+      "protected_id": "phase2-test-29",
+      "closest_research_id": "xfund-train-109",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3313055889884732,
+      "word_cosine": 0.10419004587601145
+    },
+    {
+      "protected_id": "phase2-test-30",
+      "closest_research_id": "other-05-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2158384890518227,
+      "word_cosine": 0.026815858533223734
+    },
+    {
+      "protected_id": "legacy-invoice-08-en",
+      "closest_research_id": "invoice-10-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3352248101656494,
+      "word_cosine": 0.12408913412287692
+    },
+    {
+      "protected_id": "legacy-invoice-08-fr",
+      "closest_research_id": "invoice-12-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2899525887188399,
+      "word_cosine": 0.14633297322397448
+    },
+    {
+      "protected_id": "legacy-invoice-06-en",
+      "closest_research_id": "invoice-12-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.38997712144819496,
+      "word_cosine": 0.20581165451729938
+    },
+    {
+      "protected_id": "legacy-invoice-06-fr",
+      "closest_research_id": "invoice-12-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3773812493325247,
+      "word_cosine": 0.20914885397644156
+    },
+    {
+      "protected_id": "legacy-contract-06-en",
+      "closest_research_id": "cuad-0504",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2899715074375487,
+      "word_cosine": 0.053001009523237864
+    },
+    {
+      "protected_id": "legacy-contract-06-fr",
+      "closest_research_id": "contract-09-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.21741059980402389,
+      "word_cosine": 0.07522547109015236
+    },
+    {
+      "protected_id": "legacy-contract-08-en",
+      "closest_research_id": "cuad-0256",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.4047900732371465,
+      "word_cosine": 0.07311891964690775
+    },
+    {
+      "protected_id": "legacy-contract-08-fr",
+      "closest_research_id": "contract-12-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.18547506346392284,
+      "word_cosine": 0.058975580125471376
+    },
+    {
+      "protected_id": "legacy-certificate-09-en",
+      "closest_research_id": "certificate-04-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.34873456852361573,
+      "word_cosine": 0.15317387736955154
+    },
+    {
+      "protected_id": "legacy-certificate-09-fr",
+      "closest_research_id": "certificate-03-fr",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.3430633263649529,
+      "word_cosine": 0.1723554932180471
+    },
+    {
+      "protected_id": "legacy-certificate-11-en",
+      "closest_research_id": "certificate-03-en",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.3168248772797262,
+      "word_cosine": 0.10840011498528153
+    },
+    {
+      "protected_id": "legacy-certificate-11-fr",
+      "closest_research_id": "certificate-03-fr",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.3995796628754208,
+      "word_cosine": 0.14220654450753129
+    },
+    {
+      "protected_id": "legacy-form-12-en",
+      "closest_research_id": "form-04-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.19589623139294693,
+      "word_cosine": 0.03347337140237098
+    },
+    {
+      "protected_id": "legacy-form-12-fr",
+      "closest_research_id": "xfund-train-052",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.20204757589336134,
+      "word_cosine": 0.028313107327867095
+    },
+    {
+      "protected_id": "legacy-form-09-en",
+      "closest_research_id": "form-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.26759948032723463,
+      "word_cosine": 0.09828861757255697
+    },
+    {
+      "protected_id": "legacy-form-09-fr",
+      "closest_research_id": "form-01-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.32052845743982,
+      "word_cosine": 0.16489947990176507
+    },
+    {
+      "protected_id": "legacy-other-12-en",
+      "closest_research_id": "cuad-0283",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.17139295150212003,
+      "word_cosine": 0.0310145532392577
+    },
+    {
+      "protected_id": "legacy-other-12-fr",
+      "closest_research_id": "xfund-val-011",
+      "split": "calibration",
+      "alphanumeric_char_cosine": 0.198262349881474,
+      "word_cosine": 0.047623097379063284
+    },
+    {
+      "protected_id": "legacy-other-01-en",
+      "closest_research_id": "other-11-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.30500265216181416,
+      "word_cosine": 0.03882933441073867
+    },
+    {
+      "protected_id": "legacy-other-01-fr",
+      "closest_research_id": "other-11-fr",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.24134877120554563,
+      "word_cosine": 0.0465323262472558
+    },
+    {
+      "protected_id": "ca-invoice-excerpt",
+      "closest_research_id": "invoice-07-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.1880301855220572,
+      "word_cosine": 0.04275715107374425
+    },
+    {
+      "protected_id": "tx-certificate-excerpt",
+      "closest_research_id": "certificate-01-en",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.4516746962861926,
+      "word_cosine": 0.18385777543751253
+    },
+    {
+      "protected_id": "usgs-report-excerpt",
+      "closest_research_id": "cuad-0486",
+      "split": "test",
+      "alphanumeric_char_cosine": 0.23457348034221984,
+      "word_cosine": 0.0503370328665584
+    },
+    {
+      "protected_id": "irs-w9",
+      "closest_research_id": "cuad-0241",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.3157000702890577,
+      "word_cosine": 0.1075849599094657
+    },
+    {
+      "protected_id": "fr-cerfa",
+      "closest_research_id": "xfund-train-110",
+      "split": "validation",
+      "alphanumeric_char_cosine": 0.5235170655924851,
+      "word_cosine": 0.24532708420013538
+    },
+    {
+      "protected_id": "uk-contract",
+      "closest_research_id": "cuad-0506",
+      "split": "train",
+      "alphanumeric_char_cosine": 0.2931255978872234,
+      "word_cosine": 0.05298617014611482
+    }
+  ],
+  "scope": "Historical documents used only for duplicate prevention; no prediction/label tuning. No new source downloads.",
+  "limitation": "Heuristic text audit cannot prove absence of all paraphrases, source variants or unknown pretraining exposure"
+}

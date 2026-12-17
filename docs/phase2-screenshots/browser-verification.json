@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "surface": "Real in-app Chromium browser",
+  "tabs_reviewed": [
+    "Dashboard",
+    "Upload Documents",
+    "Document Library",
+    "Document Analysis",
+    "Human Review",
+    "Automation Monitor",
+    "About / System"
+  ],
+  "filename_filter_matches": 4,
+  "total_documents": 56,
+  "pagination_page_2": true,
+  "selected_document_preserved_across_analysis_review_monitor": true,
+  "selected_job_status": "ready_for_review",
+  "selected_job_attempts": 2,
+  "human_review_revision": 0,
+  "approval_disabled_for_unreviewed_fields": true,
+  "no_save_or_approval_clicked": true,
+  "viewport_limitation": "Default narrow viewport truncates some metric labels; tab strip scrolls",
+  "screenshots": [
+    "dashboard.jpg",
+    "library.jpg",
+    "analysis.jpg",
+    "review.jpg",
+    "automation.jpg"
+  ]
+}

@@ -1,0 +1,6 @@
+# Optional, separate from application runtime dependencies.
+-r dev.txt
+matplotlib==3.11.2
+psutil==7.2.2
+onnxruntime==1.32.0
+tokenizers==0.23.3

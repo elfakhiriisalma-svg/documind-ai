@@ -1,0 +1,36 @@
+{
+  "tables": {
+    "documents": {
+      "before": 60,
+      "after": 60,
+      "original_columns_unchanged": true
+    },
+    "document_reviews": {
+      "before": 7,
+      "after": 7,
+      "original_columns_unchanged": true
+    },
+    "review_events": {
+      "before": 75,
+      "after": 75,
+      "original_columns_unchanged": true
+    },
+    "automation_jobs": {
+      "before": 20,
+      "after": 20,
+      "original_columns_unchanged": true
+    },
+    "automation_events": {
+      "before": 123,
+      "after": 123,
+      "original_columns_unchanged": true
+    }
+  },
+  "migration": "0007_identity_ownership",
+  "production_admin_count": 0,
+  "legacy_n8n_definitions_credentials_unchanged": true,
+  "original_files_checked": 90,
+  "private_env_unchanged": true,
+  "ai_core_byte_identical": true,
+  "production_model_retrained_or_promoted": false
+}

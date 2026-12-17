@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "source": "New synthetic, independently authored relative to published training corpus; not representative real customer data",
+  "documents": [
+    {
+      "id": "test-01",
+      "group": "test-01",
+      "label": "invoice",
+      "language": "en",
+      "text": "INVOICE FOR ANALYTICAL SERVICES\nInvoice Number: AN-205\nSupplier: Meridian Testing\nCustomer: Horizon Museum\nInvoice Date: 2026-11-29\nSubtotal: 450.00 EUR\nTax Amount: 90.00 EUR\nTotal: 540.00 EUR\nDue Date: 2026-12-30",
+      "ground_truth": {
+        "invoice_number": "AN-205",
+        "invoice_date": "2026-11-29",
+        "due_date": "2026-12-30",
+        "supplier_name": "Meridian Testing",
+        "customer_name": "Horizon Museum",
+        "subtotal": "450.00",
+        "tax_amount": "90.00",
+        "total_amount": "540.00",
+        "currency": "EUR"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-02",
+      "group": "test-02",
+      "label": "invoice",
+      "language": "fr",
+      "text": "FACTURE DE RÉPARATION\nNuméro de facture: REP-706\nFournisseur: Garage Lumière\nClient: Institut Polaire\nDate de facture: 29 novembre 2026\nMontant HT: 800,00 MAD\nTVA: 160,00 MAD\nNet à payer: 960,00 MAD",
+      "ground_truth": {
+        "invoice_number": "REP-706",
+        "invoice_date": "2026-11-29",
+        "due_date": null,
+        "supplier_name": "Garage Lumière",
+        "customer_name": "Institut Polaire",
+        "subtotal": "800.00",
+        "tax_amount": "160.00",
+        "total_amount": "960.00",
+        "currency": "MAD"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-03",
+      "group": "test-03",
+      "label": "invoice",
+      "language": "en",
+      "text": "Invoice # W-310\nSeller: Tidal Print\nBuyer: School of Design\nDate: 2026-02-24\nTotal Amount: 75.50 GBP.\nPayment requested for poster printing.",
+      "ground_truth": {
+        "invoice_number": "W-310",
+        "invoice_date": "2026-02-24",
+        "due_date": null,
+        "supplier_name": "Tidal Print",
+        "customer_name": "School of Design",
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": "75.50",
+        "currency": "GBP"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-04",
+      "group": "test-04",
+      "label": "invoice",
+      "language": "en",
+      "text": "BILL FOR GOODS\nInvoice No: GL-809\nVendor: Meadow Glass\nBill To: Laboratory Finch\nSubtotal: 1000.00 USD\nGrand Total: 1080.00 USD\nPayment must be made within thirty days.",
+      "ground_truth": {
+        "invoice_number": "GL-809",
+        "invoice_date": null,
+        "due_date": null,
+        "supplier_name": "Meadow Glass",
+        "customer_name": "Laboratory Finch",
+        "subtotal": "1000.00",
+        "tax_amount": null,
+        "total_amount": "1080.00",
+        "currency": "USD"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-05",
+      "group": "test-05",
+      "label": "invoice",
+      "language": "en",
+      "text": "INVOICE\nInvoice Number: NO-713\nCompany: Beacon Media\nInvoice Date; 2026-03-26\nTotal: 1260.00 MAD\nDesign services delivered in March.",
+      "ground_truth": {
+        "invoice_number": "NO-713",
+        "invoice_date": "2026-03-26",
+        "due_date": null,
+        "supplier_name": "Beacon Media",
+        "customer_name": null,
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": "1260.00",
+        "currency": "MAD"
+      },
+      "layout": "degraded",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-06",
+      "group": "test-06",
+      "label": "invoice",
+      "language": "fr",
+      "text": "FACTURE\nFacture N°: MX-411\nSociété: Verrerie du Sud\nTotal: 700,00 EUR\nTotal: 750,00 EUR\nDeux montants contradictoires figurent sur ce document.",
+      "ground_truth": {
+        "invoice_number": "MX-411",
+        "invoice_date": null,
+        "due_date": null,
+        "supplier_name": "Verrerie du Sud",
+        "customer_name": null,
+        "subtotal": null,
+        "tax_amount": null,
+        "total_amount": null,
+        "currency": "EUR"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-07",
+      "group": "test-07",
+      "label": "contract",
+      "language": "en",
+      "text": "CONSULTANCY AGREEMENT\nContract Reference: CA-520\nParty 1: Linden Engineering\nParty 2: Solstice Research\nSigning Date: 2026-11-29\nEffective Date: 2026-12-01\nContract Amount: 12000.00 EUR\nThe consultant shall provide technical services under these conditions.",
+      "ground_truth": {
+        "contract_title": "CONSULTANCY AGREEMENT",
+        "contract_reference": "CA-520",
+        "parties": [
+          "Linden Engineering",
+          "Solstice Research"
+        ],
+        "signing_date": "2026-11-29",
+        "effective_date": "2026-12-01",
+        "expiration_date": null,
+        "contract_amount": "12000.00",
+        "currency": "EUR"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-08",
+      "group": "test-08",
+      "label": "contract",
+      "language": "fr",
+      "text": "CONTRAT DE LOCATION\nRéférence du contrat: CL-660\nBailleur: Atelier des Pins\nLocataire: Musée des Ondes\nDate de début: 2026-09-25\nDate de fin: 2027-09-25\nLe locataire accepte les obligations de restitution et de paiement.",
+      "ground_truth": {
+        "contract_title": "CONTRAT DE LOCATION",
+        "contract_reference": "CL-660",
+        "parties": [
+          "Atelier des Pins",
+          "Musée des Ondes"
+        ],
+        "signing_date": null,
+        "effective_date": "2026-09-25",
+        "expiration_date": "2027-09-25",
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-09",
+      "group": "test-09",
+      "label": "contract",
+      "language": "en",
+      "text": "DATA SHARING AGREEMENT\nAgreement Title: Research Data Exchange\nParties: Sequoia Lab | Nimbus School\nAgreement Reference: DS-322\nDate Signed: 2026-04-29\nData may only be processed for the agreed research purpose.",
+      "ground_truth": {
+        "contract_title": "Research Data Exchange",
+        "contract_reference": "DS-322",
+        "parties": [
+          "Sequoia Lab",
+          "Nimbus School"
+        ],
+        "signing_date": "2026-04-29",
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-10",
+      "group": "test-10",
+      "label": "contract",
+      "language": "en",
+      "text": "Employment terms\nEmployer: Estuary Instruments\nEmployee: Robin Example\nStart Date: 2026-06-28\nThe employee agrees to the duties, confidentiality obligations and termination terms described in this agreement.",
+      "ground_truth": {
+        "contract_title": null,
+        "contract_reference": null,
+        "parties": [
+          "Estuary Instruments",
+          "Robin Example"
+        ],
+        "signing_date": null,
+        "effective_date": "2026-06-28",
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-11",
+      "group": "test-11",
+      "label": "contract",
+      "language": "fr",
+      "text": "ACCORD DE CONFIDENTIALITÉ\nTitre du contrat: Protection des résultats\nPartie 1: Centre Obsidienne\nPartie 2: Laboratoire Opale\nDate de signature; 2026-07-23\nLes parties s'engagent à préserver le secret des données échangées.",
+      "ground_truth": {
+        "contract_title": "Protection des résultats",
+        "contract_reference": null,
+        "parties": [
+          "Centre Obsidienne",
+          "Laboratoire Opale"
+        ],
+        "signing_date": "2026-07-23",
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-12",
+      "group": "test-12",
+      "label": "contract",
+      "language": "en",
+      "text": "PURCHASE AGREEMENT\nContract Number: PA-881\nParty 1: Laurel Components\nParty 2: Aurora College\nContract Value: 1,250 EUR\nThe amount is intentionally ambiguous; written confirmation is required.",
+      "ground_truth": {
+        "contract_title": "PURCHASE AGREEMENT",
+        "contract_reference": "PA-881",
+        "parties": [
+          "Laurel Components",
+          "Aurora College"
+        ],
+        "signing_date": null,
+        "effective_date": null,
+        "expiration_date": null,
+        "contract_amount": null,
+        "currency": "EUR"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-13",
+      "group": "test-13",
+      "label": "certificate",
+      "language": "en",
+      "text": "CERTIFICATE OF ACHIEVEMENT\nCertificate Number: AC-917\nRecipient: Maya Example\nIssuer: Summit Science Academy\nIssue Date: 2026-11-29\nThis certifies successful completion of laboratory methods training.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF ACHIEVEMENT",
+        "certificate_number": "AC-917",
+        "issuer": "Summit Science Academy",
+        "recipient_name": "Maya Example",
+        "issue_date": "2026-11-29",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-14",
+      "group": "test-14",
+      "label": "certificate",
+      "language": "fr",
+      "text": "ATTESTATION DE PRÉSENCE\nNuméro de certificat: AP-318\nBénéficiaire: Leila Exemple\nDélivré par: Maison des Savoirs\nDate de délivrance: 2026-10-22\nLa présence au séminaire de recherche est certifiée.",
+      "ground_truth": {
+        "certificate_type": "ATTESTATION DE PRÉSENCE",
+        "certificate_number": "AP-318",
+        "issuer": "Maison des Savoirs",
+        "recipient_name": "Leila Exemple",
+        "issue_date": "2026-10-22",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-15",
+      "group": "test-15",
+      "label": "certificate",
+      "language": "en",
+      "text": "TRAINING COMPLETION\nCertificate Type: Instrument Safety\nAwarded To: Noah Sample\nIssued By: Plover Institute\nValid Until: 2027-12-24\nAll assessment requirements have been satisfied by the learner.",
+      "ground_truth": {
+        "certificate_type": "Instrument Safety",
+        "certificate_number": null,
+        "issuer": "Plover Institute",
+        "recipient_name": "Noah Sample",
+        "issue_date": null,
+        "expiration_date": "2027-12-24"
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-16",
+      "group": "test-16",
+      "label": "certificate",
+      "language": "fr",
+      "text": "CERTIFICAT\nTitulaire: Sami Démo\nOrganisme: Campus des Roches\nDate d'émission; 2026-08-21\nNous certifions la réussite du programme de sciences appliquées.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICAT",
+        "certificate_number": null,
+        "issuer": "Campus des Roches",
+        "recipient_name": "Sami Démo",
+        "issue_date": "2026-08-21",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-17",
+      "group": "test-17",
+      "label": "certificate",
+      "language": "en",
+      "text": "CERTIFICATE OF ATTENDANCE\nRecipient: Alex Placeholder\nIssuer: Juniper Training\nIssue Date: 03/04/2026\nThis certificate confirms attendance. The numeric issue date is ambiguous.",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF ATTENDANCE",
+        "certificate_number": null,
+        "issuer": "Juniper Training",
+        "recipient_name": "Alex Placeholder",
+        "issue_date": null,
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-18",
+      "group": "test-18",
+      "label": "certificate",
+      "language": "en",
+      "text": "STATEMENT OF QUALIFICATION\nCertificate Type: Workshop Participation\nRecipient Name: Theo Sample\nIssued By: Valley Skills Centre\nDate Issued: 2026-05-27\nThe named learner participated in the required training sessions.",
+      "ground_truth": {
+        "certificate_type": "Workshop Participation",
+        "certificate_number": null,
+        "issuer": "Valley Skills Centre",
+        "recipient_name": "Theo Sample",
+        "issue_date": "2026-05-27",
+        "expiration_date": null
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-19",
+      "group": "test-19",
+      "label": "form",
+      "language": "en",
+      "text": "RESEARCH ACCESS FORM\nForm Number: RF-314\nApplicant: Iris Example\nDate Submitted: 2026-11-29\nProject: River Ecology\nLocation: North Field Station\nPlease complete all required sections.",
+      "ground_truth": {
+        "form_title": "RESEARCH ACCESS FORM",
+        "form_reference": "RF-314",
+        "applicant_name": "Iris Example",
+        "submission_date": "2026-11-29",
+        "identified_fields": {
+          "Project": "River Ecology",
+          "Location": "North Field Station"
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-20",
+      "group": "test-20",
+      "label": "form",
+      "language": "fr",
+      "text": "FORMULAIRE DE DEMANDE\nRéférence du formulaire: FD-271\nNom du demandeur: Amina Exemple\nDate dépôt: 2026-09-28\nObjet: Accès au laboratoire\nLe demandeur doit remplir tous les champs.",
+      "ground_truth": {
+        "form_title": "FORMULAIRE DE DEMANDE",
+        "form_reference": "FD-271",
+        "applicant_name": "Amina Exemple",
+        "submission_date": "2026-09-28",
+        "identified_fields": {
+          "Objet": "Accès au laboratoire"
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-21",
+      "group": "test-21",
+      "label": "form",
+      "language": "en",
+      "text": "REGISTRATION REQUEST\nForm Title: Instrument Booking\nFull Name: Paul Sample\nSubmission Date; 2026-04-23\nInstrument: Spectrometer\nDuration: Two hours",
+      "ground_truth": {
+        "form_title": "Instrument Booking",
+        "form_reference": null,
+        "applicant_name": "Paul Sample",
+        "submission_date": "2026-04-23",
+        "identified_fields": {
+          "Instrument": "Spectrometer",
+          "Duration": "Two hours"
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-22",
+      "group": "test-22",
+      "label": "form",
+      "language": "en",
+      "text": "APPLICATION FORM\nApplicant Name: ____\nEmail: ____\nSubmission Date: ____\nThe blank fields require completion before the application can be approved.",
+      "ground_truth": {
+        "form_title": "APPLICATION FORM",
+        "form_reference": null,
+        "applicant_name": null,
+        "submission_date": null,
+        "identified_fields": {
+          "Email": null
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-23",
+      "group": "test-23",
+      "label": "form",
+      "language": "fr",
+      "text": "QUESTIONNAIRE DE FORMATION\nTitre du formulaire: Évaluation du stage\nNom complet: Luc Exemple\nDate de soumission: 2026-02-26\nService: Physique\nSignature: ____",
+      "ground_truth": {
+        "form_title": "Évaluation du stage",
+        "form_reference": null,
+        "applicant_name": "Luc Exemple",
+        "submission_date": "2026-02-26",
+        "identified_fields": {
+          "Service": "Physique",
+          "Signature": null
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-24",
+      "group": "test-24",
+      "label": "form",
+      "language": "en",
+      "text": "FUNDING APPLICATION\nForm Reference: FA-414\nApplicant Name: Erin Sample\nSubmission Date: 2026-06-25\nTopic: Water quality\nRequested support: Travel\nApplicants should submit the completed form to the review office.",
+      "ground_truth": {
+        "form_title": null,
+        "form_reference": "FA-414",
+        "applicant_name": "Erin Sample",
+        "submission_date": "2026-06-25",
+        "identified_fields": {
+          "Topic": "Water quality",
+          "Requested support": "Travel"
+        }
+      },
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-25",
+      "group": "test-25",
+      "label": "other",
+      "language": "en",
+      "text": "TECHNICAL MEMORANDUM\nThe server log shows a timeout during the evening backup. Engineers will inspect the network cable and repeat the transfer after replacing the switch. This memo records diagnostic observations.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-26",
+      "group": "test-26",
+      "label": "other",
+      "language": "fr",
+      "text": "COMPTE RENDU DE RÉUNION\nLes participants ont discuté du calendrier des expériences. La prochaine séance aura lieu lundi. Le secrétariat transmettra les observations aux équipes concernées.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-27",
+      "group": "test-27",
+      "label": "other",
+      "language": "en",
+      "text": "Maintenance bulletin\nInspect the ventilation filter every month. Disconnect the fan before cleaning the housing. Record unusual noise in the maintenance log and notify the technician.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-28",
+      "group": "test-28",
+      "label": "other",
+      "language": "en",
+      "text": "INVITATION\nYou are invited to a public lecture on marine biodiversity. The speaker will describe coastal ecosystems and answer audience questions. Admission is free and no registration is required.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-29",
+      "group": "test-29",
+      "label": "other",
+      "language": "fr",
+      "text": "Notice de bibliothèque\nLa bibliothèque ferme exceptionnellement vendredi après-midi. Les prêts seront prolongés automatiquement. Les lecteurs peuvent consulter le catalogue en ligne pendant cette fermeture.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    },
+    {
+      "id": "test-30",
+      "group": "test-30",
+      "label": "other",
+      "language": "en",
+      "text": "FIELD OBSERVATION NOTE\nRainfall increased overnight and the river gauge rose by four centimetres. The survey team photographed the bank and recorded soil moisture. Further measurements are planned tomorrow.",
+      "ground_truth": null,
+      "layout": "clean",
+      "source": "Independently authored Phase 2 fictional challenge; no human inter-annotator validation"
+    }
+  ]
+}

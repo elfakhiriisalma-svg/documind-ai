@@ -1,0 +1,656 @@
+{
+  "evaluated_at": "2026-10-31T22:16:18.551296+00:00",
+  "source": "SYNTHETIC proof-of-concept; no claim of general real-world accuracy",
+  "ocr": [
+    {
+      "filename": "invoice.png",
+      "method": "ocr",
+      "page_count": 1,
+      "ocr_page_count": 1,
+      "duration_seconds": 1.4826897999737412,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.020618556701030927,
+      "missing_expected_phrases": []
+    },
+    {
+      "filename": "invoice.jpg",
+      "method": "ocr",
+      "page_count": 1,
+      "ocr_page_count": 1,
+      "duration_seconds": 0.5736798000289127,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.020618556701030927,
+      "missing_expected_phrases": []
+    },
+    {
+      "filename": "scanned-invoice.pdf",
+      "method": "ocr",
+      "page_count": 1,
+      "ocr_page_count": 1,
+      "duration_seconds": 0.49551479995716363,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.020618556701030927,
+      "missing_expected_phrases": []
+    },
+    {
+      "filename": "multiple-scans.pdf",
+      "method": "ocr",
+      "page_count": 2,
+      "ocr_page_count": 2,
+      "duration_seconds": 0.7828089999966323,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.014778325123152709,
+      "missing_expected_phrases": []
+    },
+    {
+      "filename": "mixed-invoice.pdf",
+      "method": "mixed",
+      "page_count": 2,
+      "ocr_page_count": 1,
+      "duration_seconds": 0.33934820001013577,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.014814814814814815,
+      "missing_expected_phrases": [],
+      "digital_page_cer": 0.0,
+      "ocr_page_cer": 0.0
+    },
+    {
+      "filename": "digital-invoice.pdf",
+      "method": "digital",
+      "page_count": 1,
+      "ocr_page_count": 0,
+      "duration_seconds": 0.015177199966274202,
+      "normalized_cer": 0.0,
+      "raw_cer": 0.0,
+      "missing_expected_phrases": []
+    }
+  ],
+  "classification": {
+    "model_version": "tfidf-lr-6bf19357851cc972",
+    "threshold": 0.35,
+    "training_performed": false,
+    "partitions": {
+      "train": {
+        "documents": 80,
+        "distribution": {
+          "invoice": 16,
+          "contract": 16,
+          "certificate": 16,
+          "form": 16,
+          "other": 16
+        },
+        "groups": [
+          "certificate-template-01",
+          "certificate-template-02",
+          "certificate-template-04",
+          "certificate-template-05",
+          "certificate-template-07",
+          "certificate-template-08",
+          "certificate-template-10",
+          "certificate-template-12",
+          "contract-template-01",
+          "contract-template-02",
+          "contract-template-04",
+          "contract-template-05",
+          "contract-template-07",
+          "contract-template-09",
+          "contract-template-11",
+          "contract-template-12",
+          "form-template-01",
+          "form-template-02",
+          "form-template-03",
+          "form-template-04",
+          "form-template-06",
+          "form-template-07",
+          "form-template-10",
+          "form-template-11",
+          "invoice-template-01",
+          "invoice-template-02",
+          "invoice-template-04",
+          "invoice-template-05",
+          "invoice-template-07",
+          "invoice-template-10",
+          "invoice-template-11",
+          "invoice-template-12",
+          "other-template-02",
+          "other-template-05",
+          "other-template-06",
+          "other-template-07",
+          "other-template-08",
+          "other-template-09",
+          "other-template-10",
+          "other-template-11"
+        ]
+      },
+      "validation": {
+        "documents": 20,
+        "distribution": {
+          "invoice": 4,
+          "contract": 4,
+          "certificate": 4,
+          "form": 4,
+          "other": 4
+        },
+        "groups": [
+          "certificate-template-03",
+          "certificate-template-06",
+          "contract-template-03",
+          "contract-template-10",
+          "form-template-05",
+          "form-template-08",
+          "invoice-template-03",
+          "invoice-template-09",
+          "other-template-03",
+          "other-template-04"
+        ]
+      },
+      "test": {
+        "documents": 20,
+        "distribution": {
+          "invoice": 4,
+          "contract": 4,
+          "certificate": 4,
+          "form": 4,
+          "other": 4
+        },
+        "groups": [
+          "certificate-template-09",
+          "certificate-template-11",
+          "contract-template-06",
+          "contract-template-08",
+          "form-template-09",
+          "form-template-12",
+          "invoice-template-06",
+          "invoice-template-08",
+          "other-template-01",
+          "other-template-12"
+        ]
+      }
+    },
+    "accuracy": 1.0,
+    "classification_report": {
+      "invoice": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "contract": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "certificate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "form": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "other": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "invoice",
+      "contract",
+      "certificate",
+      "form",
+      "other"
+    ],
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "dummy_accuracy": 0.2,
+    "selective": {
+      "accepted": 19,
+      "total": 20,
+      "coverage": 0.95,
+      "accepted_accuracy": 1.0
+    },
+    "held_out_predictions": [
+      {
+        "id": "invoice-08-en",
+        "label": "invoice",
+        "raw": "invoice",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.5289342489777156,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "invoice-08-fr",
+        "label": "invoice",
+        "raw": "invoice",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.46542900874727333,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "invoice-06-en",
+        "label": "invoice",
+        "raw": "invoice",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.6237415663759807,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "invoice-06-fr",
+        "label": "invoice",
+        "raw": "invoice",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.6832625900332124,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "contract-06-en",
+        "label": "contract",
+        "raw": "contract",
+        "category": "contract",
+        "candidate_category": "contract",
+        "confidence": 0.3712232309756987,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "contract-06-fr",
+        "label": "contract",
+        "raw": "contract",
+        "category": "contract",
+        "candidate_category": "contract",
+        "confidence": 0.49493092163712216,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "contract-08-en",
+        "label": "contract",
+        "raw": "contract",
+        "category": "contract",
+        "candidate_category": "contract",
+        "confidence": 0.477566017501378,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "contract-08-fr",
+        "label": "contract",
+        "raw": "contract",
+        "category": "contract",
+        "candidate_category": "contract",
+        "confidence": 0.4615208613680719,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "certificate-09-en",
+        "label": "certificate",
+        "raw": "certificate",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.5848224730017265,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "certificate-09-fr",
+        "label": "certificate",
+        "raw": "certificate",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.6090926216912437,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "certificate-11-en",
+        "label": "certificate",
+        "raw": "certificate",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.5005644709443968,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "certificate-11-fr",
+        "label": "certificate",
+        "raw": "certificate",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.6071071527022539,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "form-12-en",
+        "label": "form",
+        "raw": "form",
+        "category": "form",
+        "candidate_category": "form",
+        "confidence": 0.4931665145134966,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "form-12-fr",
+        "label": "form",
+        "raw": "form",
+        "category": "form",
+        "candidate_category": "form",
+        "confidence": 0.5150580793771471,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "form-09-en",
+        "label": "form",
+        "raw": "form",
+        "category": "form",
+        "candidate_category": "form",
+        "confidence": 0.7141205647261324,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "form-09-fr",
+        "label": "form",
+        "raw": "form",
+        "category": "form",
+        "candidate_category": "form",
+        "confidence": 0.708969783872395,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "other-12-en",
+        "label": "other",
+        "raw": "other",
+        "category": "unknown",
+        "candidate_category": "other",
+        "confidence": 0.3616273883198274,
+        "status": "needs_review",
+        "reason": "unfamiliar_vocabulary"
+      },
+      {
+        "id": "other-12-fr",
+        "label": "other",
+        "raw": "other",
+        "category": "other",
+        "candidate_category": "other",
+        "confidence": 0.36004613628306265,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "other-01-en",
+        "label": "other",
+        "raw": "other",
+        "category": "other",
+        "candidate_category": "other",
+        "confidence": 0.42545413970275836,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "id": "other-01-fr",
+        "label": "other",
+        "raw": "other",
+        "category": "other",
+        "candidate_category": "other",
+        "confidence": 0.3638775560422874,
+        "status": "classified",
+        "reason": null
+      }
+    ],
+    "unknown_challenges": [
+      {
+        "category": "unknown",
+        "candidate_category": "other",
+        "confidence": 0.22895583409041012,
+        "status": "needs_review",
+        "reason": "unfamiliar_vocabulary"
+      },
+      {
+        "category": "other",
+        "candidate_category": "other",
+        "confidence": 0.4751911540200328,
+        "status": "classified",
+        "reason": null
+      },
+      {
+        "category": "unknown",
+        "candidate_category": "other",
+        "confidence": 0.23905834220764535,
+        "status": "needs_review",
+        "reason": "unfamiliar_vocabulary"
+      },
+      {
+        "category": "unknown",
+        "candidate_category": null,
+        "confidence": null,
+        "status": "needs_review",
+        "reason": "insufficient_text"
+      },
+      {
+        "category": "unknown",
+        "candidate_category": "certificate",
+        "confidence": 0.29738677973390854,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      },
+      {
+        "category": "unknown",
+        "candidate_category": "invoice",
+        "confidence": 0.2501153662594162,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      },
+      {
+        "category": "unknown",
+        "candidate_category": "contract",
+        "confidence": 0.23837008458814163,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      },
+      {
+        "category": "unknown",
+        "candidate_category": "invoice",
+        "confidence": 0.23148268152227858,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      }
+    ]
+  },
+  "fields": {
+    "extractor_version": "rules-1.0.0",
+    "dataset": "datasets\\field_extraction\\test.json",
+    "dataset_sha256": "e35f79f074d8ee253b07f7ee590a315fe2ab0475ec99cf9154d39c0b35cd7f15",
+    "source": "SYNTHETIC; does not demonstrate real-world extraction accuracy",
+    "documents": 20,
+    "category_distribution": {
+      "invoice": 4,
+      "contract": 4,
+      "certificate": 4,
+      "form": 4,
+      "other": 2,
+      "unknown": 2
+    },
+    "schema_documents": 16,
+    "metric_definition": "Exact top-level schema fields; lists/dictionaries require whole-field matches. Expected nulls count only as TN, never TP. Wrong values count as FP and FN. ISO dates, Decimal-equivalent money, case/accent-sensitive strings; no fuzzy matching.",
+    "overall": {
+      "tp": 81,
+      "fp": 0,
+      "fn": 8,
+      "tn": 23,
+      "slots": 112,
+      "exact": 104,
+      "absent": 23,
+      "precision": 1.0,
+      "recall": 0.9101123595505618,
+      "f1": 0.9529411764705883,
+      "exact_match_accuracy": 0.9285714285714286,
+      "missing_field_accuracy": 1.0
+    },
+    "per_category": {
+      "invoice": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "tn": 9,
+        "slots": 36,
+        "exact": 36,
+        "absent": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_match_accuracy": 1.0,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.0052266999846324325
+      },
+      "contract": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 3,
+        "tn": 6,
+        "slots": 32,
+        "exact": 29,
+        "absent": 6,
+        "precision": 1.0,
+        "recall": 0.8846153846153846,
+        "f1": 0.9387755102040816,
+        "exact_match_accuracy": 0.90625,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.0037754999939352274
+      },
+      "certificate": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 3,
+        "tn": 6,
+        "slots": 24,
+        "exact": 21,
+        "absent": 6,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "exact_match_accuracy": 0.875,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.0021077999845147133
+      },
+      "form": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 2,
+        "tn": 2,
+        "slots": 20,
+        "exact": 18,
+        "absent": 2,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "exact_match_accuracy": 0.9,
+        "missing_field_accuracy": 1.0,
+        "documents": 4,
+        "duration_seconds": 0.001918999943882227
+      }
+    },
+    "duration_seconds": 0.013054799987003207,
+    "policy_checks": [
+      {
+        "id": "test-other-newsletter",
+        "category": "other",
+        "no_specialized_data": true,
+        "review_required": false
+      },
+      {
+        "id": "test-other-notes",
+        "category": "other",
+        "no_specialized_data": true,
+        "review_required": false
+      },
+      {
+        "id": "test-unknown-ambiguous",
+        "category": "unknown",
+        "no_specialized_data": true,
+        "review_required": true
+      },
+      {
+        "id": "test-unknown-short",
+        "category": "unknown",
+        "no_specialized_data": true,
+        "review_required": true
+      }
+    ]
+  },
+  "dataset_sha256": {
+    "datasets\\synthetic_documents.jsonl": "424b072579779a9b826940658bff65ecc1036dbf337b145909b4f3d3cd9ad890",
+    "datasets\\field_extraction\\test.json": "e35f79f074d8ee253b07f7ee590a315fe2ab0475ec99cf9154d39c0b35cd7f15"
+  }
+}

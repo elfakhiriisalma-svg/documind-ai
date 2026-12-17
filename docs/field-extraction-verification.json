@@ -1,0 +1,873 @@
+{
+  "verified_at": "2026-10-30T20:46:39.172661+00:00",
+  "method": "Streamlit AppTest controls -> live HTTP -> actual Tesseract/ML/rules -> native PostgreSQL; no mocks",
+  "database_port": 55432,
+  "results": [
+    {
+      "id": "290d02be-bca2-4ec2-92b7-239793e1582f",
+      "filename": "m5-verification-dev-invoice-en.png",
+      "ground_truth": {
+        "invoice_number": "DEV-101",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Cedar Systems",
+        "customer_name": "Bay Labs",
+        "subtotal": "2000.00",
+        "tax_amount": "400.00",
+        "total_amount": "2400.00",
+        "currency": "MAD"
+      },
+      "ocr": {
+        "document_id": "290d02be-bca2-4ec2-92b7-239793e1582f",
+        "status": "processed",
+        "extracted_text": "INVOICE\n\nInvoice Number: DEV-101\nInvoice Date: 28/10/2026\nDue Date: 2026-11-30\nSupplier: Cedar Systems\nCustomer: Bay Labs\nSubtotal: 2000.00 MAD\nTax Amount: 400.00 MAD\nTotal: 2400.00 MAD",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.628870900021866,
+        "extracted_at": "2026-10-30T20:47:24.487354Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "290d02be-bca2-4ec2-92b7-239793e1582f",
+        "status": "classified",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.7409473655685473,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:47:37.032976Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "fields": {
+        "data": {
+          "invoice_number": "DEV-101",
+          "invoice_date": "2026-10-28",
+          "due_date": "2026-11-30",
+          "supplier_name": "Cedar Systems",
+          "customer_name": "Bay Labs",
+          "subtotal": "2000.00",
+          "tax_amount": "400.00",
+          "total_amount": "2400.00",
+          "currency": "MAD"
+        },
+        "evidence": [
+          {
+            "field": "invoice_number",
+            "raw_value": "DEV-101",
+            "snippet": "Invoice Number: DEV-101",
+            "start": 9,
+            "end": 32
+          },
+          {
+            "field": "invoice_date",
+            "raw_value": "28/10/2026",
+            "snippet": "Invoice Date: 28/10/2026",
+            "start": 33,
+            "end": 57
+          },
+          {
+            "field": "due_date",
+            "raw_value": "2026-11-30",
+            "snippet": "Due Date: 2026-11-30",
+            "start": 58,
+            "end": 78
+          },
+          {
+            "field": "supplier_name",
+            "raw_value": "Cedar Systems",
+            "snippet": "Supplier: Cedar Systems",
+            "start": 79,
+            "end": 102
+          },
+          {
+            "field": "customer_name",
+            "raw_value": "Bay Labs",
+            "snippet": "Customer: Bay Labs",
+            "start": 103,
+            "end": 121
+          },
+          {
+            "field": "subtotal",
+            "raw_value": "2000.00 MAD",
+            "snippet": "Subtotal: 2000.00 MAD",
+            "start": 122,
+            "end": 143
+          },
+          {
+            "field": "tax_amount",
+            "raw_value": "400.00 MAD",
+            "snippet": "Tax Amount: 400.00 MAD",
+            "start": 144,
+            "end": 166
+          },
+          {
+            "field": "total_amount",
+            "raw_value": "2400.00 MAD",
+            "snippet": "Total: 2400.00 MAD",
+            "start": 167,
+            "end": 185
+          },
+          {
+            "field": "currency",
+            "raw_value": "2000.00 MAD",
+            "snippet": "Subtotal: 2000.00 MAD",
+            "start": 122,
+            "end": 143
+          },
+          {
+            "field": "currency",
+            "raw_value": "400.00 MAD",
+            "snippet": "Tax Amount: 400.00 MAD",
+            "start": 144,
+            "end": 166
+          },
+          {
+            "field": "currency",
+            "raw_value": "2400.00 MAD",
+            "snippet": "Total: 2400.00 MAD",
+            "start": 167,
+            "end": 185
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false,
+        "document_id": "290d02be-bca2-4ec2-92b7-239793e1582f",
+        "status": "extracted",
+        "category": "invoice",
+        "extractor_version": "rules-1.0.0",
+        "extracted_at": "2026-10-30T20:47:49.604943Z",
+        "processing_time_seconds": 0.0101015999680385,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "field_comparison": {
+        "counts": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "slots": 9,
+          "exact": 9,
+          "absent": 0
+        },
+        "errors": []
+      },
+      "ui_display_and_json_download_verified": true,
+      "sql_persistence_and_original_file_verified": true
+    },
+    {
+      "id": "a00ffa75-060e-412f-8711-771fdfdb9305",
+      "filename": "m5-verification-dev-invoice-en.pdf",
+      "ground_truth": {
+        "invoice_number": "DEV-101",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Cedar Systems",
+        "customer_name": "Bay Labs",
+        "subtotal": "2000.00",
+        "tax_amount": "400.00",
+        "total_amount": "2400.00",
+        "currency": "MAD"
+      },
+      "ocr": {
+        "document_id": "a00ffa75-060e-412f-8711-771fdfdb9305",
+        "status": "processed",
+        "extracted_text": "INVOICE\n\nInvoice Number: DEV-101\nInvoice Date: 28/10/2026\nDue Date: 2026-11-30\nSupplier: Cedar Systems\nCustomer: Bay Labs\nSubtotal: 2000.00 MAD\nTax Amount: 400.00 MAD\nTotal: 2400.00 MAD",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.3351963000604883,
+        "extracted_at": "2026-10-30T20:48:09.209134Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "a00ffa75-060e-412f-8711-771fdfdb9305",
+        "status": "classified",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.7409473655685473,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:48:13.267821Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "fields": {
+        "data": {
+          "invoice_number": "DEV-101",
+          "invoice_date": "2026-10-28",
+          "due_date": "2026-11-30",
+          "supplier_name": "Cedar Systems",
+          "customer_name": "Bay Labs",
+          "subtotal": "2000.00",
+          "tax_amount": "400.00",
+          "total_amount": "2400.00",
+          "currency": "MAD"
+        },
+        "evidence": [
+          {
+            "field": "invoice_number",
+            "raw_value": "DEV-101",
+            "snippet": "Invoice Number: DEV-101",
+            "start": 9,
+            "end": 32
+          },
+          {
+            "field": "invoice_date",
+            "raw_value": "28/10/2026",
+            "snippet": "Invoice Date: 28/10/2026",
+            "start": 33,
+            "end": 57
+          },
+          {
+            "field": "due_date",
+            "raw_value": "2026-11-30",
+            "snippet": "Due Date: 2026-11-30",
+            "start": 58,
+            "end": 78
+          },
+          {
+            "field": "supplier_name",
+            "raw_value": "Cedar Systems",
+            "snippet": "Supplier: Cedar Systems",
+            "start": 79,
+            "end": 102
+          },
+          {
+            "field": "customer_name",
+            "raw_value": "Bay Labs",
+            "snippet": "Customer: Bay Labs",
+            "start": 103,
+            "end": 121
+          },
+          {
+            "field": "subtotal",
+            "raw_value": "2000.00 MAD",
+            "snippet": "Subtotal: 2000.00 MAD",
+            "start": 122,
+            "end": 143
+          },
+          {
+            "field": "tax_amount",
+            "raw_value": "400.00 MAD",
+            "snippet": "Tax Amount: 400.00 MAD",
+            "start": 144,
+            "end": 166
+          },
+          {
+            "field": "total_amount",
+            "raw_value": "2400.00 MAD",
+            "snippet": "Total: 2400.00 MAD",
+            "start": 167,
+            "end": 185
+          },
+          {
+            "field": "currency",
+            "raw_value": "2000.00 MAD",
+            "snippet": "Subtotal: 2000.00 MAD",
+            "start": 122,
+            "end": 143
+          },
+          {
+            "field": "currency",
+            "raw_value": "400.00 MAD",
+            "snippet": "Tax Amount: 400.00 MAD",
+            "start": 144,
+            "end": 166
+          },
+          {
+            "field": "currency",
+            "raw_value": "2400.00 MAD",
+            "snippet": "Total: 2400.00 MAD",
+            "start": 167,
+            "end": 185
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false,
+        "document_id": "a00ffa75-060e-412f-8711-771fdfdb9305",
+        "status": "extracted",
+        "category": "invoice",
+        "extractor_version": "rules-1.0.0",
+        "extracted_at": "2026-10-30T20:48:17.476680Z",
+        "processing_time_seconds": 0.0005443999543786049,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "field_comparison": {
+        "counts": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "slots": 9,
+          "exact": 9,
+          "absent": 0
+        },
+        "errors": []
+      },
+      "ui_display_and_json_download_verified": true,
+      "sql_persistence_and_original_file_verified": true
+    },
+    {
+      "id": "2a861b3a-27f3-4492-a6c9-7130539c3f4f",
+      "filename": "m5-verification-dev-certificate-en.png",
+      "ground_truth": {
+        "certificate_type": "CERTIFICATE OF COMPLETION",
+        "certificate_number": "DEV-CERT-21",
+        "issuer": "Coral Academy",
+        "recipient_name": "Omar Vale",
+        "issue_date": "2026-10-28",
+        "expiration_date": "2028-10-28"
+      },
+      "ocr": {
+        "document_id": "2a861b3a-27f3-4492-a6c9-7130539c3f4f",
+        "status": "processed",
+        "extracted_text": "CERTIFICATE OF COMPLETION\n\nCertificate Number: DEV-CERT-21\n\nIssuer: Coral Academy\n\nRecipient: Omar Vale\n\nIssue Date: October 28, 2026\n\nExpiration Date: 2028-10-28\n\nThis certificate confirms completion of the training course. Director\nsignature and official seal.",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.33009910001419485,
+        "extracted_at": "2026-10-30T20:48:28.464241Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "2a861b3a-27f3-4492-a6c9-7130539c3f4f",
+        "status": "classified",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.6312760795152342,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:48:33.373552Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "fields": {
+        "data": {
+          "certificate_type": "CERTIFICATE OF COMPLETION",
+          "certificate_number": "DEV-CERT-21",
+          "issuer": "Coral Academy",
+          "recipient_name": "Omar Vale",
+          "issue_date": "2026-10-28",
+          "expiration_date": "2028-10-28"
+        },
+        "evidence": [
+          {
+            "field": "certificate_type",
+            "raw_value": "CERTIFICATE OF COMPLETION",
+            "snippet": "CERTIFICATE OF COMPLETION",
+            "start": 0,
+            "end": 25
+          },
+          {
+            "field": "certificate_number",
+            "raw_value": "DEV-CERT-21",
+            "snippet": "Certificate Number: DEV-CERT-21",
+            "start": 27,
+            "end": 58
+          },
+          {
+            "field": "issuer",
+            "raw_value": "Coral Academy",
+            "snippet": "Issuer: Coral Academy",
+            "start": 60,
+            "end": 81
+          },
+          {
+            "field": "recipient_name",
+            "raw_value": "Omar Vale",
+            "snippet": "Recipient: Omar Vale",
+            "start": 83,
+            "end": 103
+          },
+          {
+            "field": "issue_date",
+            "raw_value": "October 28, 2026",
+            "snippet": "Issue Date: October 28, 2026",
+            "start": 105,
+            "end": 133
+          },
+          {
+            "field": "expiration_date",
+            "raw_value": "2028-10-28",
+            "snippet": "Expiration Date: 2028-10-28",
+            "start": 135,
+            "end": 162
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false,
+        "document_id": "2a861b3a-27f3-4492-a6c9-7130539c3f4f",
+        "status": "extracted",
+        "category": "certificate",
+        "extractor_version": "rules-1.0.0",
+        "extracted_at": "2026-10-30T20:48:37.903009Z",
+        "processing_time_seconds": 0.0014584000455215573,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "field_comparison": {
+        "counts": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "slots": 6,
+          "exact": 6,
+          "absent": 0
+        },
+        "errors": []
+      },
+      "ui_display_and_json_download_verified": true,
+      "sql_persistence_and_original_file_verified": true
+    },
+    {
+      "id": "3577fef2-8ad5-4a5a-a564-34860676727b",
+      "filename": "m5-verification-dev-contract-en.png",
+      "ground_truth": {
+        "contract_title": "EMPLOYMENT CONTRACT",
+        "contract_reference": "DEV-C-11",
+        "parties": [
+          "Cedar Systems",
+          "Ada Vale"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-11-01",
+        "expiration_date": "2027-10-31",
+        "contract_amount": "1250.50",
+        "currency": "EUR"
+      },
+      "ocr": {
+        "document_id": "3577fef2-8ad5-4a5a-a564-34860676727b",
+        "status": "processed",
+        "extracted_text": "EMPLOYMENT CONTRACT\n\nContract Reference: DEV-C-11\n\nParty 1: Cedar Systems\n\nParty 2: Ada Vale\n\nSigning Date: October 28, 2026\n\nEffective Date: 2026-11-01\n\nExpiration Date: 2027-10-31\n\nContract Amount: 1,250.50 EUR\n\nThe parties agree to confidentiality obligations. Both parties sign this\n\ncontract.",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.35362099995836616,
+        "extracted_at": "2026-10-30T20:48:49.036786Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "3577fef2-8ad5-4a5a-a564-34860676727b",
+        "status": "classified",
+        "category": "contract",
+        "candidate_category": "contract",
+        "confidence": 0.47841502620182,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:48:53.299739Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "fields": {
+        "data": {
+          "contract_title": "EMPLOYMENT CONTRACT",
+          "contract_reference": "DEV-C-11",
+          "parties": [
+            "Cedar Systems",
+            "Ada Vale"
+          ],
+          "signing_date": "2026-10-28",
+          "effective_date": "2026-11-01",
+          "expiration_date": "2027-10-31",
+          "contract_amount": "1250.50",
+          "currency": "EUR"
+        },
+        "evidence": [
+          {
+            "field": "contract_title",
+            "raw_value": "EMPLOYMENT CONTRACT",
+            "snippet": "EMPLOYMENT CONTRACT",
+            "start": 0,
+            "end": 19
+          },
+          {
+            "field": "contract_reference",
+            "raw_value": "DEV-C-11",
+            "snippet": "Contract Reference: DEV-C-11",
+            "start": 21,
+            "end": 49
+          },
+          {
+            "field": "parties",
+            "raw_value": "Cedar Systems",
+            "snippet": "Party 1: Cedar Systems",
+            "start": 51,
+            "end": 73
+          },
+          {
+            "field": "parties",
+            "raw_value": "Ada Vale",
+            "snippet": "Party 2: Ada Vale",
+            "start": 75,
+            "end": 92
+          },
+          {
+            "field": "signing_date",
+            "raw_value": "October 28, 2026",
+            "snippet": "Signing Date: October 28, 2026",
+            "start": 94,
+            "end": 124
+          },
+          {
+            "field": "effective_date",
+            "raw_value": "2026-11-01",
+            "snippet": "Effective Date: 2026-11-01",
+            "start": 126,
+            "end": 152
+          },
+          {
+            "field": "expiration_date",
+            "raw_value": "2027-10-31",
+            "snippet": "Expiration Date: 2027-10-31",
+            "start": 154,
+            "end": 181
+          },
+          {
+            "field": "contract_amount",
+            "raw_value": "1,250.50 EUR",
+            "snippet": "Contract Amount: 1,250.50 EUR",
+            "start": 183,
+            "end": 212
+          },
+          {
+            "field": "currency",
+            "raw_value": "1,250.50 EUR",
+            "snippet": "Contract Amount: 1,250.50 EUR",
+            "start": 183,
+            "end": 212
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false,
+        "document_id": "3577fef2-8ad5-4a5a-a564-34860676727b",
+        "status": "extracted",
+        "category": "contract",
+        "extractor_version": "rules-1.0.0",
+        "extracted_at": "2026-10-30T20:48:57.777086Z",
+        "processing_time_seconds": 0.0018678999040275812,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "field_comparison": {
+        "counts": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "slots": 8,
+          "exact": 8,
+          "absent": 0
+        },
+        "errors": []
+      },
+      "ui_display_and_json_download_verified": true,
+      "sql_persistence_and_original_file_verified": true
+    },
+    {
+      "id": "1e149923-426f-4ade-8489-eb9e3097e2d7",
+      "filename": "m5-verification-dev-form-en.png",
+      "ground_truth": {
+        "form_title": "APPLICATION FORM",
+        "form_reference": "DEV-F-31",
+        "applicant_name": "Nora Vale",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Email": "nora@example.test",
+          "Department": "Research"
+        }
+      },
+      "ocr": {
+        "document_id": "1e149923-426f-4ade-8489-eb9e3097e2d7",
+        "status": "processed",
+        "extracted_text": "APPLICATION FORM\n\nForm Reference: DEV-F-31\nApplicant Name: Nora Vale\nSubmission Date: 2026-10-28\nEmail: nora@example.test\nDepartment: Research\n\nPlease complete all required fields and sign this application form.",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.3183188000693917,
+        "extracted_at": "2026-10-30T20:49:08.752503Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "1e149923-426f-4ade-8489-eb9e3097e2d7",
+        "status": "classified",
+        "category": "form",
+        "candidate_category": "form",
+        "confidence": 0.42139798785040894,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:49:13.038208Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "fields": {
+        "data": {
+          "form_title": "APPLICATION FORM",
+          "form_reference": "DEV-F-31",
+          "applicant_name": "Nora Vale",
+          "submission_date": "2026-10-28",
+          "identified_fields": {
+            "Email": "nora@example.test",
+            "Department": "Research"
+          }
+        },
+        "evidence": [
+          {
+            "field": "identified_fields.Email",
+            "raw_value": "nora@example.test",
+            "snippet": "Email: nora@example.test",
+            "start": 97,
+            "end": 121
+          },
+          {
+            "field": "identified_fields.Department",
+            "raw_value": "Research",
+            "snippet": "Department: Research",
+            "start": 122,
+            "end": 142
+          },
+          {
+            "field": "form_title",
+            "raw_value": "APPLICATION FORM",
+            "snippet": "APPLICATION FORM",
+            "start": 0,
+            "end": 16
+          },
+          {
+            "field": "form_reference",
+            "raw_value": "DEV-F-31",
+            "snippet": "Form Reference: DEV-F-31",
+            "start": 18,
+            "end": 42
+          },
+          {
+            "field": "applicant_name",
+            "raw_value": "Nora Vale",
+            "snippet": "Applicant Name: Nora Vale",
+            "start": 43,
+            "end": 68
+          },
+          {
+            "field": "submission_date",
+            "raw_value": "2026-10-28",
+            "snippet": "Submission Date: 2026-10-28",
+            "start": 69,
+            "end": 96
+          }
+        ],
+        "missing_fields": [],
+        "review_issues": [],
+        "review_required": false,
+        "document_id": "1e149923-426f-4ade-8489-eb9e3097e2d7",
+        "status": "extracted",
+        "category": "form",
+        "extractor_version": "rules-1.0.0",
+        "extracted_at": "2026-10-30T20:49:17.558910Z",
+        "processing_time_seconds": 0.0012526999926194549,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.0,
+      "field_comparison": {
+        "counts": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "slots": 5,
+          "exact": 5,
+          "absent": 0
+        },
+        "errors": []
+      },
+      "ui_display_and_json_download_verified": true,
+      "sql_persistence_and_original_file_verified": true
+    },
+    {
+      "id": "d9ef574b-6cb7-4eeb-aceb-2fa306bf8369",
+      "filename": "m5-verification-dev-form-blank.png",
+      "ground_truth": {
+        "form_title": "REGISTRATION FORM",
+        "form_reference": null,
+        "applicant_name": null,
+        "submission_date": null,
+        "identified_fields": {
+          "Email": null,
+          "Phone": null
+        }
+      },
+      "ocr": {
+        "document_id": "d9ef574b-6cb7-4eeb-aceb-2fa306bf8369",
+        "status": "processed",
+        "extracted_text": "REGISTRATION FORM\nApplicant Name:\nEmail:\n\nPhone:\n\nPlease complete all required fields. Choose [ ] Morning [ ] Evening.",
+        "method": "ocr",
+        "page_count": 1,
+        "ocr_page_count": 1,
+        "processing_time_seconds": 0.25717599992640316,
+        "extracted_at": "2026-10-30T20:49:28.616409Z",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "classification": {
+        "document_id": "d9ef574b-6cb7-4eeb-aceb-2fa306bf8369",
+        "status": "classified",
+        "category": "form",
+        "candidate_category": "form",
+        "confidence": 0.4637337402403316,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-10-30T20:49:33.068820Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "fields": {
+        "data": {
+          "form_title": "REGISTRATION FORM",
+          "form_reference": null,
+          "applicant_name": null,
+          "submission_date": null,
+          "identified_fields": {
+            "Email": null,
+            "Phone": null
+          }
+        },
+        "evidence": [
+          {
+            "field": "identified_fields.Email",
+            "raw_value": "",
+            "snippet": "Email:",
+            "start": 34,
+            "end": 40
+          },
+          {
+            "field": "identified_fields.Phone",
+            "raw_value": "",
+            "snippet": "Phone:",
+            "start": 42,
+            "end": 48
+          },
+          {
+            "field": "form_title",
+            "raw_value": "REGISTRATION FORM",
+            "snippet": "REGISTRATION FORM",
+            "start": 0,
+            "end": 17
+          },
+          {
+            "field": "applicant_name",
+            "raw_value": "",
+            "snippet": "Applicant Name:",
+            "start": 18,
+            "end": 33
+          }
+        ],
+        "missing_fields": [
+          "form_reference",
+          "applicant_name",
+          "submission_date"
+        ],
+        "review_issues": [
+          {
+            "field": "identified_fields.Email",
+            "code": "blank_field",
+            "message": "The form field is unfilled or ambiguous."
+          },
+          {
+            "field": "identified_fields.Phone",
+            "code": "blank_field",
+            "message": "The form field is unfilled or ambiguous."
+          },
+          {
+            "field": "applicant_name",
+            "code": "missing_important_field",
+            "message": "An important field was not found; review the original text."
+          }
+        ],
+        "review_required": true,
+        "document_id": "d9ef574b-6cb7-4eeb-aceb-2fa306bf8369",
+        "status": "needs_review",
+        "category": "form",
+        "extractor_version": "rules-1.0.0",
+        "extracted_at": "2026-10-30T20:49:37.635683Z",
+        "processing_time_seconds": 0.0003437999403104186,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "normalized_cer": 0.11450381679389313,
+      "field_comparison": {
+        "counts": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "slots": 5,
+          "exact": 5,
+          "absent": 3
+        },
+        "errors": []
+      },
+      "ui_display_and_json_download_verified": true,
+      "sql_persistence_and_original_file_verified": true
+    }
+  ],
+  "backend_pid_before": 20560,
+  "backend_pid_after": 9784,
+  "previous_records_preserved": 7,
+  "records_after": 13,
+  "restart_persistence_verified": true,
+  "fresh_streamlit_session_verified": true,
+  "streamlit_server_health_verified": true
+}

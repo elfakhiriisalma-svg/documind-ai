@@ -1,0 +1,162 @@
+{
+  "name": "DocuMind - email ingress (configuration required)",
+  "active": false,
+  "nodes": [
+    {
+      "id": "email-attachments",
+      "name": "Email attachments",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2,
+      "position": [
+        100,
+        300
+      ],
+      "parameters": {
+        "format": "resolved",
+        "options": {
+          "downloadAttachments": true
+        },
+        "postProcessAction": "nothing"
+      }
+    },
+    {
+      "id": "prepare-attachments",
+      "name": "Prepare attachments",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        350,
+        300
+      ],
+      "parameters": {
+        "jsCode": "\nconst out=[];\nfor (const item of $input.all()) {\n  const message=item.json.messageId || item.json.metadata?.['message-id'];\n  if(!message) throw new Error('Stable message ID required for idempotency');\n  const encoded=Buffer.from(String(message)).toString('base64url');\n  if(encoded.length>90) throw new Error('Use a shorter stable source ID');\n  let i=0;\n  for(const attachment of Object.values(item.binary||{}))\n    out.push({json:{event_key:'email-'+encoded+'-'+i++},binary:{data:attachment}});\n}\nreturn out;\n"
+      }
+    },
+    {
+      "id": "upload-and-queue",
+      "name": "Upload and queue",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        600,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.DOCUMIND_BASE_URL + '/api/integrations/documents' }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Idempotency-Key",
+              "value": "={{ $json.event_key }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "data"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000
+    },
+    {
+      "id": "wait-for-worker",
+      "name": "Wait for worker",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        820,
+        300
+      ],
+      "parameters": {
+        "amount": 15,
+        "unit": "seconds"
+      }
+    },
+    {
+      "id": "read-machine-result",
+      "name": "Read machine result",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1040,
+        300
+      ],
+      "parameters": {
+        "url": "={{ $env.DOCUMIND_BASE_URL + '/api/integrations/documents/' + $json.document_id }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 30000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Email attachments": {
+      "main": [
+        [
+          {
+            "node": "Prepare attachments",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare attachments": {
+      "main": [
+        [
+          {
+            "node": "Upload and queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload and queue": {
+      "main": [
+        [
+          {
+            "node": "Wait for worker",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait for worker": {
+      "main": [
+        [
+          {
+            "node": "Read machine result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

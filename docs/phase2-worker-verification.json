@@ -1,0 +1,228 @@
+{
+  "verified_at": "2026-11-29T14:47:10.796316+00:00",
+  "method": "Real Python child worker + live HTTP + real OCR/ML/rules + PostgreSQL + Streamlit AppTest; no mocks",
+  "before": {
+    "documents": {
+      "before": 52,
+      "after": 52,
+      "changed_original_rows": 0
+    },
+    "document_reviews": {
+      "before": 7,
+      "after": 7,
+      "changed_original_rows": 0
+    },
+    "review_events": {
+      "before": 75,
+      "after": 75,
+      "changed_original_rows": 0
+    },
+    "automation_jobs": {
+      "before": 12,
+      "after": 12,
+      "changed_original_rows": 0
+    },
+    "automation_events": {
+      "before": 75,
+      "after": 75,
+      "changed_original_rows": 0
+    },
+    "original_files_checked": 63,
+    "original_env_values_preserved": true,
+    "added_nonsecret_env_keys": [
+      "OCR_ADDITIONAL_LANGUAGE",
+      "OCR_TESSDATA_DIR"
+    ],
+    "legacy_workflow_and_encrypted_credentials_preserved": true
+  },
+  "results": [
+    {
+      "document_id": "f6067ee7-aa3e-4697-872c-0bc5d35700e6",
+      "job": {
+        "id": "19ea3f5b-0efe-41d5-ad76-a328d4521179",
+        "document_id": "f6067ee7-aa3e-4697-872c-0bc5d35700e6",
+        "filename": "p2-worker-invoice.png",
+        "status": "ready_for_review",
+        "current_step": "complete",
+        "completed_steps": [
+          "extract",
+          "classify",
+          "fields"
+        ],
+        "attempts": 1,
+        "max_attempts": 3,
+        "last_error": null,
+        "error_code": null,
+        "created_at": "2026-11-29T14:47:33.548350Z",
+        "updated_at": "2026-11-29T14:48:25.723383Z",
+        "started_at": "2026-11-29T14:48:24.507303Z",
+        "completed_at": "2026-11-29T14:48:25.723517Z",
+        "next_attempt_at": null,
+        "lease_expires_at": null,
+        "retry_available": false
+      },
+      "prediction": {
+        "document_id": "f6067ee7-aa3e-4697-872c-0bc5d35700e6",
+        "status": "classified",
+        "category": "invoice",
+        "candidate_category": "invoice",
+        "confidence": 0.7409473655685473,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-11-29T14:48:25.671860Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "ocr_method": "ocr",
+      "streamlit_display_verified": true
+    },
+    {
+      "document_id": "a193ce31-a3c3-419e-ae2f-8e14352638e6",
+      "job": {
+        "id": "66d9c662-ec91-49d1-b11d-fede3fd60741",
+        "document_id": "a193ce31-a3c3-419e-ae2f-8e14352638e6",
+        "filename": "p2-worker-certificate.png",
+        "status": "ready_for_review",
+        "current_step": "complete",
+        "completed_steps": [
+          "extract",
+          "classify",
+          "fields"
+        ],
+        "attempts": 1,
+        "max_attempts": 3,
+        "last_error": null,
+        "error_code": null,
+        "created_at": "2026-11-29T14:47:53.855535Z",
+        "updated_at": "2026-11-29T14:48:26.726437Z",
+        "started_at": "2026-11-29T14:48:25.737478Z",
+        "completed_at": "2026-11-29T14:48:26.726611Z",
+        "next_attempt_at": null,
+        "lease_expires_at": null,
+        "retry_available": false
+      },
+      "prediction": {
+        "document_id": "a193ce31-a3c3-419e-ae2f-8e14352638e6",
+        "status": "classified",
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.6312760795152342,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-11-29T14:48:26.684804Z",
+        "reason": null,
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "ocr_method": "ocr",
+      "streamlit_display_verified": true
+    },
+    {
+      "document_id": "652f5358-53b1-4c7a-b4de-8a375e205335",
+      "job": {
+        "id": "529efa81-01c2-45ab-b4eb-febb7afdd01d",
+        "document_id": "652f5358-53b1-4c7a-b4de-8a375e205335",
+        "filename": "p2-worker-unknown.png",
+        "status": "needs_review",
+        "current_step": "complete",
+        "completed_steps": [
+          "extract",
+          "classify"
+        ],
+        "attempts": 1,
+        "max_attempts": 3,
+        "last_error": null,
+        "error_code": null,
+        "created_at": "2026-11-29T14:48:12.916853Z",
+        "updated_at": "2026-11-29T14:48:27.293078Z",
+        "started_at": "2026-11-29T14:48:26.742263Z",
+        "completed_at": "2026-11-29T14:48:27.293114Z",
+        "next_attempt_at": null,
+        "lease_expires_at": null,
+        "retry_available": false
+      },
+      "prediction": {
+        "document_id": "652f5358-53b1-4c7a-b4de-8a375e205335",
+        "status": "needs_review",
+        "category": "unknown",
+        "candidate_category": null,
+        "confidence": null,
+        "model_version": "tfidf-lr-6bf19357851cc972",
+        "classified_at": "2026-11-29T14:48:27.276009Z",
+        "reason": "insufficient_text",
+        "error": null,
+        "error_code": null,
+        "cached": true,
+        "previous_result_available": false
+      },
+      "ocr_method": "ocr",
+      "streamlit_display_verified": true
+    }
+  ],
+  "queued_jobs_survived_api_restart": true,
+  "recovery": {
+    "job": {
+      "id": "16dccadb-99b5-43bd-985f-654cfe462f2c",
+      "document_id": "78c5909c-f6af-48de-8dd8-5d20ed11bfff",
+      "filename": "p2-worker-recovery.png",
+      "status": "ready_for_review",
+      "current_step": "complete",
+      "completed_steps": [
+        "extract",
+        "classify",
+        "fields"
+      ],
+      "attempts": 2,
+      "max_attempts": 3,
+      "last_error": null,
+      "error_code": null,
+      "created_at": "2026-11-29T14:48:58.139604Z",
+      "updated_at": "2026-11-29T14:49:20.618733Z",
+      "started_at": "2026-11-29T14:49:03.215696Z",
+      "completed_at": "2026-11-29T14:49:20.618846Z",
+      "next_attempt_at": null,
+      "lease_expires_at": null,
+      "retry_available": false
+    },
+    "failure_code": "model_missing",
+    "ocr_timestamp_preserved": true
+  },
+  "after": {
+    "documents": {
+      "before": 52,
+      "after": 56,
+      "changed_original_rows": 0
+    },
+    "document_reviews": {
+      "before": 7,
+      "after": 7,
+      "changed_original_rows": 0
+    },
+    "review_events": {
+      "before": 75,
+      "after": 75,
+      "changed_original_rows": 0
+    },
+    "automation_jobs": {
+      "before": 12,
+      "after": 16,
+      "changed_original_rows": 0
+    },
+    "automation_events": {
+      "before": 75,
+      "after": 100,
+      "changed_original_rows": 0
+    },
+    "original_files_checked": 63,
+    "original_env_values_preserved": true,
+    "added_nonsecret_env_keys": [
+      "OCR_ADDITIONAL_LANGUAGE",
+      "OCR_TESSDATA_DIR"
+    ],
+    "legacy_workflow_and_encrypted_credentials_preserved": true
+  },
+  "no_human_review_writes": true
+}

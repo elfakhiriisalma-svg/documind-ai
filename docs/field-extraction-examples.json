@@ -1,0 +1,320 @@
+[
+  {
+    "id": "dev-invoice-en",
+    "category": "invoice",
+    "source": "Measured rule output on SYNTHETIC development text",
+    "text": "INVOICE\nInvoice Number: DEV-101\nInvoice Date: 28/10/2026\nDue Date: 2026-11-30\nSupplier: Cedar Systems\nCustomer: Bay Labs\nSubtotal: 2000.00 MAD\nTax Amount: 400.00 MAD\nTotal: 2400.00 MAD",
+    "result": {
+      "data": {
+        "invoice_number": "DEV-101",
+        "invoice_date": "2026-10-28",
+        "due_date": "2026-11-30",
+        "supplier_name": "Cedar Systems",
+        "customer_name": "Bay Labs",
+        "subtotal": "2000.00",
+        "tax_amount": "400.00",
+        "total_amount": "2400.00",
+        "currency": "MAD"
+      },
+      "evidence": [
+        {
+          "field": "invoice_number",
+          "raw_value": "DEV-101",
+          "snippet": "Invoice Number: DEV-101",
+          "start": 8,
+          "end": 31
+        },
+        {
+          "field": "invoice_date",
+          "raw_value": "28/10/2026",
+          "snippet": "Invoice Date: 28/10/2026",
+          "start": 32,
+          "end": 56
+        },
+        {
+          "field": "due_date",
+          "raw_value": "2026-11-30",
+          "snippet": "Due Date: 2026-11-30",
+          "start": 57,
+          "end": 77
+        },
+        {
+          "field": "supplier_name",
+          "raw_value": "Cedar Systems",
+          "snippet": "Supplier: Cedar Systems",
+          "start": 78,
+          "end": 101
+        },
+        {
+          "field": "customer_name",
+          "raw_value": "Bay Labs",
+          "snippet": "Customer: Bay Labs",
+          "start": 102,
+          "end": 120
+        },
+        {
+          "field": "subtotal",
+          "raw_value": "2000.00 MAD",
+          "snippet": "Subtotal: 2000.00 MAD",
+          "start": 121,
+          "end": 142
+        },
+        {
+          "field": "tax_amount",
+          "raw_value": "400.00 MAD",
+          "snippet": "Tax Amount: 400.00 MAD",
+          "start": 143,
+          "end": 165
+        },
+        {
+          "field": "total_amount",
+          "raw_value": "2400.00 MAD",
+          "snippet": "Total: 2400.00 MAD",
+          "start": 166,
+          "end": 184
+        },
+        {
+          "field": "currency",
+          "raw_value": "2000.00 MAD",
+          "snippet": "Subtotal: 2000.00 MAD",
+          "start": 121,
+          "end": 142
+        },
+        {
+          "field": "currency",
+          "raw_value": "400.00 MAD",
+          "snippet": "Tax Amount: 400.00 MAD",
+          "start": 143,
+          "end": 165
+        },
+        {
+          "field": "currency",
+          "raw_value": "2400.00 MAD",
+          "snippet": "Total: 2400.00 MAD",
+          "start": 166,
+          "end": 184
+        }
+      ],
+      "missing_fields": [],
+      "review_issues": [],
+      "review_required": false
+    }
+  },
+  {
+    "id": "dev-contract-en",
+    "category": "contract",
+    "source": "Measured rule output on SYNTHETIC development text",
+    "text": "EMPLOYMENT CONTRACT\nContract Reference: DEV-C-11\nParty 1: Cedar Systems\nParty 2: Ada Vale\nSigning Date: October 28, 2026\nEffective Date: 2026-11-01\nExpiration Date: 2027-10-31\nContract Amount: 1,250.50 EUR\nThe parties agree to confidentiality obligations. Both parties sign this contract.",
+    "result": {
+      "data": {
+        "contract_title": "EMPLOYMENT CONTRACT",
+        "contract_reference": "DEV-C-11",
+        "parties": [
+          "Cedar Systems",
+          "Ada Vale"
+        ],
+        "signing_date": "2026-10-28",
+        "effective_date": "2026-11-01",
+        "expiration_date": "2027-10-31",
+        "contract_amount": "1250.50",
+        "currency": "EUR"
+      },
+      "evidence": [
+        {
+          "field": "contract_title",
+          "raw_value": "EMPLOYMENT CONTRACT",
+          "snippet": "EMPLOYMENT CONTRACT",
+          "start": 0,
+          "end": 19
+        },
+        {
+          "field": "contract_reference",
+          "raw_value": "DEV-C-11",
+          "snippet": "Contract Reference: DEV-C-11",
+          "start": 20,
+          "end": 48
+        },
+        {
+          "field": "parties",
+          "raw_value": "Cedar Systems",
+          "snippet": "Party 1: Cedar Systems",
+          "start": 49,
+          "end": 71
+        },
+        {
+          "field": "parties",
+          "raw_value": "Ada Vale",
+          "snippet": "Party 2: Ada Vale",
+          "start": 72,
+          "end": 89
+        },
+        {
+          "field": "signing_date",
+          "raw_value": "October 28, 2026",
+          "snippet": "Signing Date: October 28, 2026",
+          "start": 90,
+          "end": 120
+        },
+        {
+          "field": "effective_date",
+          "raw_value": "2026-11-01",
+          "snippet": "Effective Date: 2026-11-01",
+          "start": 121,
+          "end": 147
+        },
+        {
+          "field": "expiration_date",
+          "raw_value": "2027-10-31",
+          "snippet": "Expiration Date: 2027-10-31",
+          "start": 148,
+          "end": 175
+        },
+        {
+          "field": "contract_amount",
+          "raw_value": "1,250.50 EUR",
+          "snippet": "Contract Amount: 1,250.50 EUR",
+          "start": 176,
+          "end": 205
+        },
+        {
+          "field": "currency",
+          "raw_value": "1,250.50 EUR",
+          "snippet": "Contract Amount: 1,250.50 EUR",
+          "start": 176,
+          "end": 205
+        }
+      ],
+      "missing_fields": [],
+      "review_issues": [],
+      "review_required": false
+    }
+  },
+  {
+    "id": "dev-certificate-en",
+    "category": "certificate",
+    "source": "Measured rule output on SYNTHETIC development text",
+    "text": "CERTIFICATE OF COMPLETION\nCertificate Number: DEV-CERT-21\nIssuer: Coral Academy\nRecipient: Omar Vale\nIssue Date: October 28, 2026\nExpiration Date: 2028-10-28\nThis certificate confirms completion of the training course. Director signature and official seal.",
+    "result": {
+      "data": {
+        "certificate_type": "CERTIFICATE OF COMPLETION",
+        "certificate_number": "DEV-CERT-21",
+        "issuer": "Coral Academy",
+        "recipient_name": "Omar Vale",
+        "issue_date": "2026-10-28",
+        "expiration_date": "2028-10-28"
+      },
+      "evidence": [
+        {
+          "field": "certificate_type",
+          "raw_value": "CERTIFICATE OF COMPLETION",
+          "snippet": "CERTIFICATE OF COMPLETION",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "field": "certificate_number",
+          "raw_value": "DEV-CERT-21",
+          "snippet": "Certificate Number: DEV-CERT-21",
+          "start": 26,
+          "end": 57
+        },
+        {
+          "field": "issuer",
+          "raw_value": "Coral Academy",
+          "snippet": "Issuer: Coral Academy",
+          "start": 58,
+          "end": 79
+        },
+        {
+          "field": "recipient_name",
+          "raw_value": "Omar Vale",
+          "snippet": "Recipient: Omar Vale",
+          "start": 80,
+          "end": 100
+        },
+        {
+          "field": "issue_date",
+          "raw_value": "October 28, 2026",
+          "snippet": "Issue Date: October 28, 2026",
+          "start": 101,
+          "end": 129
+        },
+        {
+          "field": "expiration_date",
+          "raw_value": "2028-10-28",
+          "snippet": "Expiration Date: 2028-10-28",
+          "start": 130,
+          "end": 157
+        }
+      ],
+      "missing_fields": [],
+      "review_issues": [],
+      "review_required": false
+    }
+  },
+  {
+    "id": "dev-form-en",
+    "category": "form",
+    "source": "Measured rule output on SYNTHETIC development text",
+    "text": "APPLICATION FORM\nForm Reference: DEV-F-31\nApplicant Name: Nora Vale\nSubmission Date: 2026-10-28\nEmail: nora@example.test\nDepartment: Research\nPlease complete all required fields and sign this application form.",
+    "result": {
+      "data": {
+        "form_title": "APPLICATION FORM",
+        "form_reference": "DEV-F-31",
+        "applicant_name": "Nora Vale",
+        "submission_date": "2026-10-28",
+        "identified_fields": {
+          "Email": "nora@example.test",
+          "Department": "Research"
+        }
+      },
+      "evidence": [
+        {
+          "field": "identified_fields.Email",
+          "raw_value": "nora@example.test",
+          "snippet": "Email: nora@example.test",
+          "start": 96,
+          "end": 120
+        },
+        {
+          "field": "identified_fields.Department",
+          "raw_value": "Research",
+          "snippet": "Department: Research",
+          "start": 121,
+          "end": 141
+        },
+        {
+          "field": "form_title",
+          "raw_value": "APPLICATION FORM",
+          "snippet": "APPLICATION FORM",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "field": "form_reference",
+          "raw_value": "DEV-F-31",
+          "snippet": "Form Reference: DEV-F-31",
+          "start": 17,
+          "end": 41
+        },
+        {
+          "field": "applicant_name",
+          "raw_value": "Nora Vale",
+          "snippet": "Applicant Name: Nora Vale",
+          "start": 42,
+          "end": 67
+        },
+        {
+          "field": "submission_date",
+          "raw_value": "2026-10-28",
+          "snippet": "Submission Date: 2026-10-28",
+          "start": 68,
+          "end": 95
+        }
+      ],
+      "missing_fields": [],
+      "review_issues": [],
+      "review_required": false
+    }
+  }
+]

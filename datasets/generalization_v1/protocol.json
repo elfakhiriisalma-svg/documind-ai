@@ -1,0 +1,19 @@
+{
+  "frozen_before_training": "2026-11-29",
+  "seed": 20261129,
+  "input": "Identical first 400 whitespace words for every approach; no filename, source ID, entity-label or document title feature",
+  "models": {
+    "word_lr": "word TF-IDF (1,2), max_features=20000, sublinear_tf; LogisticRegression C=4, balanced weights, max_iter=1000",
+    "char_lr": "char_wb TF-IDF (3,5), max_features=30000, sublinear_tf; LogisticRegression C=4, balanced weights, max_iter=1000",
+    "word_svm": "same word TF-IDF; LinearSVC C=1, balanced weights, max_iter=5000",
+    "minilm_lr": "official frozen multilingual MiniLM ONNX uint8 AVX2; 126-token chunks + specials, masked mean, average chunks and L2 normalize; balanced LogisticRegression C=4"
+  },
+  "calibration": "Sigmoid CalibratedClassifierCV(FrozenEstimator(base)) on separate calibration documents, balanced sample weights; no refit of vectorizer/encoder/classifier",
+  "policy_grid": {"threshold":[0.35,0.5,0.65,0.8,0.9],"margin":[0.0,0.1]},
+  "unknown_validation": "Existing 8 author-defined synthetic validation probes only, not real OOD labels",
+  "policy_objective": "mean of five-class macro correct acceptance recall and synthetic-probe rejection; ties prefer higher correct acceptance then higher threshold then margin",
+  "model_selection": "Highest validation raw five-class macro F1 of calibrated model; tie higher policy objective then simpler order word_lr,char_lr,word_svm,minilm_lr",
+  "final": "Evaluate every frozen candidate once after selection. Final outcomes never select model/threshold. Historical Phase2 six-source check and old synthetic test are diagnostics only.",
+  "promotion_gates": {"independent_real_test_all_five_classes":true,"minimum_real_examples_per_class":20,"minimum_accuracy_gain":0.05,"paired_group_bootstrap_lower_gain_above_zero":true,"no_unresolved_licensing_or_regression_failure":true},
+  "known_gate_failure": "Real final data covers only contract/form. Candidates stay experimental; original production model and manifest remain unchanged."
+}

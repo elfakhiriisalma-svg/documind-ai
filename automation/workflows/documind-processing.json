@@ -1,0 +1,709 @@
+{
+  "id": "DocuMindAutomaticM7",
+  "name": "DocuMind AI — Automatic Document Processing",
+  "active": false,
+  "nodes": [
+    {
+      "id": "f1b6940d-6022-55e5-b8eb-1f8291d4488c",
+      "name": "Poll schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "seconds",
+              "secondsInterval": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4000dec3-e4d7-585d-991b-7844adc5f438",
+      "name": "Pending jobs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "url": "http://127.0.0.1:8000/api/automation/jobs/pending?limit=5",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "bee2289d-a8c2-5522-81ad-19fa1a6641a1",
+      "name": "Jobs available",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ Array.isArray($json.jobs) && $json.jobs.length > 0 }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "d639e771-71d5-5aeb-abcf-b62da8f0fc61",
+      "name": "Split jobs",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "fieldToSplitOut": "jobs",
+        "options": {}
+      }
+    },
+    {
+      "id": "6eb6ef9f-9e08-5fdb-8379-1261c6c48382",
+      "name": "One job at a time",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      }
+    },
+    {
+      "id": "8e8db9f8-a44b-5e42-a4db-6d8674b89e79",
+      "name": "Claim job",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "url": "=http://127.0.0.1:8000/api/automation/jobs/{{ $json.id }}/claim",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"worker_id\":\"n8n-local\"}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "29c66d16-ca6d-57b4-9a09-f2bc2418f57f",
+      "name": "Claimed",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.claimed === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "30834f5b-c6ac-5230-85c9-13ec90b05087",
+      "name": "Extract text",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        0
+      ],
+      "parameters": {
+        "url": "=http://127.0.0.1:8000/api/automation/jobs/{{ $('Claim job').item.json.job.id }}/steps/extract",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { lease_token: $('Claim job').item.json.lease_token } }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "ed9fae99-6a69-52ac-9ebd-905bf737e7df",
+      "name": "Classify document",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        0
+      ],
+      "parameters": {
+        "url": "=http://127.0.0.1:8000/api/automation/jobs/{{ $('Claim job').item.json.job.id }}/steps/classify",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { lease_token: $('Claim job').item.json.lease_token } }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "2cf303e1-2877-597c-9e38-2ec2a5bc7aa5",
+      "name": "Extract fields",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1980,
+        0
+      ],
+      "parameters": {
+        "url": "=http://127.0.0.1:8000/api/automation/jobs/{{ $('Claim job').item.json.job.id }}/steps/fields",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { lease_token: $('Claim job').item.json.lease_token } }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "67b37699-239a-5214-b6b1-040222164d40",
+      "name": "Ready for human review",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2200,
+        0
+      ],
+      "parameters": {
+        "url": "=http://127.0.0.1:8000/api/automation/jobs/{{ $('Claim job').item.json.job.id }}/steps/complete",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { lease_token: $('Claim job').item.json.lease_token } }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "id": "f7d640fb-ba26-5ddc-8ee9-e3bae1a45f53",
+      "name": "Extraction saved",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2420,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.ok === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "2fe151a6-5b31-506e-a8d3-36fcc226a1cc",
+      "name": "Classification saved",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2640,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.ok === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "2d176eb0-758c-591b-b731-db1bffb34090",
+      "name": "Supported category",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2860,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.allow_fields === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "19b8b04c-9e4d-5263-bf0a-0656ba116c9a",
+      "name": "Fields saved",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        3080,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.ok === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "93cdd897-efbd-50dd-86c6-0df29bd84aac",
+      "name": "Report interrupted request",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3300,
+        0
+      ],
+      "parameters": {
+        "url": "=http://127.0.0.1:8000/api/automation/jobs/{{ $('Claim job').item.json.job.id }}/failure",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 660000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { lease_token: $('Claim job').item.json.lease_token, error_code: 'worker_request_failed' } }}"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "documind-local-automation",
+          "name": "DocuMind automation header"
+        }
+      },
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Poll schedule": {
+      "main": [
+        [
+          {
+            "node": "Pending jobs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pending jobs": {
+      "main": [
+        [
+          {
+            "node": "Jobs available",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Jobs available": {
+      "main": [
+        [
+          {
+            "node": "Split jobs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split jobs": {
+      "main": [
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "One job at a time": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Claim job",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claim job": {
+      "main": [
+        [
+          {
+            "node": "Claimed",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claimed": {
+      "main": [
+        [
+          {
+            "node": "Extract text",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract text": {
+      "main": [
+        [
+          {
+            "node": "Extraction saved",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Report interrupted request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extraction saved": {
+      "main": [
+        [
+          {
+            "node": "Classify document",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Classify document": {
+      "main": [
+        [
+          {
+            "node": "Classification saved",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Report interrupted request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Classification saved": {
+      "main": [
+        [
+          {
+            "node": "Supported category",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract fields": {
+      "main": [
+        [
+          {
+            "node": "Fields saved",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Report interrupted request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fields saved": {
+      "main": [
+        [
+          {
+            "node": "Ready for human review",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Supported category": {
+      "main": [
+        [
+          {
+            "node": "Extract fields",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Ready for human review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ready for human review": {
+      "main": [
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Report interrupted request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Report interrupted request": {
+      "main": [
+        [
+          {
+            "node": "One job at a time",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Africa/Casablanca",
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "executionTimeout": 3600
+  },
+  "pinData": {}
+}

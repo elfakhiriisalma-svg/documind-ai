@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-04",
+  "pytest": {
+    "passed": 480,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "console_seconds": 176.52,
+    "native_postgres_cases": 19
+  },
+  "react_tests": {
+    "passed": 8,
+    "files": 2
+  },
+  "typescript_build": "passed",
+  "prettier": "passed",
+  "ruff_lint": "passed",
+  "ruff_format": {
+    "status": "passed",
+    "python_files": 188
+  },
+  "pip_check": "passed",
+  "alembic": {
+    "head": "0007_identity_ownership",
+    "schema_check": "No new upgrade operations detected"
+  },
+  "python_audit": {
+    "packages": 112,
+    "known_advisories": 0
+  },
+  "web_audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "n8n_candidate_audit": {
+    "info": 0,
+    "low": 2,
+    "moderate": 43,
+    "high": 75,
+    "critical": 30,
+    "total": 150
+  },
+  "n8n_candidate_version": "2.50.7",
+  "n8n_candidate_installed": false,
+  "startup_smoke_test": {
+    "mode": "automatic",
+    "services": {
+      "api": "started",
+      "frontend": "React build served on API origin; no Node runtime",
+      "worker": "started; authenticated queue poll verified"
+    }
+  },
+  "ai_model_promoted": false,
+  "docker_verified": false,
+  "targeted_security_tests": {
+    "passed": 30,
+    "native_cases": 5,
+    "seconds": 28.06,
+    "failed": 0,
+    "skipped": 0
+  },
+  "workflow_definitions": {
+    "count": 3,
+    "structural_json_checks": "passed",
+    "real_n8n_execution": false
+  },
+  "final_browser_accessibility": {
+    "closed_mobile_drawer_inert": true,
+    "open_drawer_accessible": true
+  },
+  "final_cleanup": {
+    "owned_verification_server_stopped": true,
+    "owned_verification_worker_stopped": true,
+    "postgresql_retained": true
+  },
+  "publication_checks": {
+    "inventory_created": 63,
+    "inventory_modified": 25,
+    "missing_inventory_files": 0,
+    "missing_current_documentation_links": 0,
+    "exact_private_config_matches_in_publishable_files": 0,
+    "compiled_client_newer_than_source": true
+  }
+}

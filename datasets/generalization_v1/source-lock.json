@@ -1,0 +1,20 @@
+{
+  "cuad-data.zip": {
+    "url": "https://raw.githubusercontent.com/TheAtticusProject/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/data.zip",
+    "sha256": "f8161d18bea4e9c05e78fa6dda61c19c846fb8087ea969c172753bc2f45b999a",
+    "bytes": 18309308,
+    "license": "CC-BY-4.0"
+  },
+  "fr.train.json": {
+    "url": "https://github.com/doc-analysis/XFUND/releases/download/v1.0/fr.train.json",
+    "sha256": "cf7dc183a0ccc1c3cd7ea4a53355fcd6b1d45dba9dc103b0bdf6f960b481692a",
+    "bytes": 3199432,
+    "license": "CC-BY-NC-SA-4.0"
+  },
+  "fr.val.json": {
+    "url": "https://github.com/doc-analysis/XFUND/releases/download/v1.0/fr.val.json",
+    "sha256": "67f031aff9be4df9563dd3ef820e95ef9e62a25b8a6b1a22b4f247c60ea2356c",
+    "bytes": 1198655,
+    "license": "CC-BY-NC-SA-4.0"
+  }
+}

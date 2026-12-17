@@ -1,0 +1,135 @@
+{
+  "production_model": {
+    "version": "tfidf-lr-6bf19357851cc972",
+    "trained_at": "2026-10-30T19:59:16.713524+00:00",
+    "dependencies": {
+      "sklearn": "1.9.1",
+      "skops": "0.16.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    },
+    "python": "3.14.3",
+    "preprocessing_version": "1",
+    "threshold": 0.35,
+    "minimum_margin": 0.1,
+    "minimum_vocabulary_coverage": 0.15,
+    "dataset_sha256": "424b072579779a9b826940658bff65ecc1036dbf337b145909b4f3d3cd9ad890",
+    "seed": 42,
+    "source": "SYNTHETIC proof-of-concept; not real-world accuracy evidence"
+  },
+  "n": 120,
+  "class_distribution": {
+    "invoice": 24,
+    "contract": 24,
+    "certificate": 24,
+    "form": 24,
+    "other": 24
+  },
+  "language_distribution": {
+    "en": 60,
+    "fr": 60
+  },
+  "exact_normalized_duplicates": 0,
+  "template_groups": 60,
+  "partitions": {
+    "train": {
+      "n": 80,
+      "groups": 40,
+      "distribution": {
+        "invoice": 16,
+        "contract": 16,
+        "certificate": 16,
+        "form": 16,
+        "other": 16
+      },
+      "raw_accuracy": 1.0
+    },
+    "validation": {
+      "n": 20,
+      "groups": 10,
+      "distribution": {
+        "invoice": 4,
+        "contract": 4,
+        "certificate": 4,
+        "form": 4,
+        "other": 4
+      },
+      "raw_accuracy": 1.0
+    },
+    "test": {
+      "n": 20,
+      "groups": 10,
+      "distribution": {
+        "invoice": 4,
+        "contract": 4,
+        "certificate": 4,
+        "form": 4,
+        "other": 4
+      },
+      "raw_accuracy": 1.0
+    }
+  },
+  "highest_cross_split_word_tfidf_cosines": [
+    [
+      0.290163825688052,
+      "form-01-fr",
+      "form-09-fr"
+    ],
+    [
+      0.26084613927282596,
+      "form-01-en",
+      "form-09-en"
+    ],
+    [
+      0.23693625134106663,
+      "form-03-fr",
+      "form-09-fr"
+    ],
+    [
+      0.23474467925726988,
+      "form-08-en",
+      "form-09-en"
+    ],
+    [
+      0.23399403396983476,
+      "form-03-fr",
+      "form-08-fr"
+    ],
+    [
+      0.23108854786768668,
+      "form-08-fr",
+      "form-09-fr"
+    ],
+    [
+      0.21997635679228955,
+      "form-04-fr",
+      "form-09-fr"
+    ],
+    [
+      0.2136227682634544,
+      "form-03-fr",
+      "form-05-fr"
+    ],
+    [
+      0.21085633558941846,
+      "form-03-en",
+      "form-05-en"
+    ],
+    [
+      0.20936466982296348,
+      "form-01-fr",
+      "form-05-fr"
+    ]
+  ],
+  "group_overlap": {
+    "train__validation": 0,
+    "train__test": 0,
+    "validation__test": 0
+  },
+  "interpretation": [
+    "Balanced categories are not representative production priors",
+    "No exact duplicate or shared template-group leakage; lexical/style overlap and synthetic simplicity remain",
+    "Excellent synthetic scores cannot demonstrate absence of overfitting or real generalization",
+    "Phase2 six external cases and synthetic final set are historical diagnostics, never Phase3 training or selection data"
+  ]
+}

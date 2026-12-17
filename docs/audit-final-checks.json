@@ -1,0 +1,183 @@
+{
+  "verified_at": "2026-11-29T13:26:50.678039+00:00",
+  "baseline_pytest": {
+    "passed": 405,
+    "seconds": 104.6
+  },
+  "final_pytest": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "421",
+    "time": "89.296",
+    "timestamp": "2026-11-29T13:18:37.430209+00:00",
+    "hostname": "DESKTOP-C4APT9T"
+  },
+  "test_modules": {
+    "tests.test_audit_regressions": 16,
+    "tests.test_automation": 24,
+    "tests.test_automation_frontend": 2,
+    "tests.test_automation_postgres": 2,
+    "tests.test_automation_workflow": 1,
+    "tests.test_classification_api": 19,
+    "tests.test_classification_frontend": 4,
+    "tests.test_classification_postgres": 4,
+    "tests.test_config": 2,
+    "tests.test_documents": 44,
+    "tests.test_exports": 26,
+    "tests.test_extraction_api": 18,
+    "tests.test_extraction_frontend": 5,
+    "tests.test_extraction_postgres": 2,
+    "tests.test_field_extraction": 61,
+    "tests.test_fields_api": 20,
+    "tests.test_fields_frontend": 4,
+    "tests.test_fields_postgres": 2,
+    "tests.test_final_workspace_ui": 6,
+    "tests.test_frontend": 8,
+    "tests.test_health": 3,
+    "tests.test_migrations": 4,
+    "tests.test_ml": 36,
+    "tests.test_ocr_integration": 6,
+    "tests.test_ocr_metrics": 6,
+    "tests.test_postgres_integration": 1,
+    "tests.test_previews": 7,
+    "tests.test_review_frontend": 3,
+    "tests.test_review_postgres": 3,
+    "tests.test_reviews": 38,
+    "tests.test_text_extraction": 35,
+    "tests.test_workspace": 9
+  },
+  "native_postgres_tests": 14,
+  "real_ocr_tests": 6,
+  "coverage": {
+    "covered_lines": 2669,
+    "num_statements": 2829,
+    "percent_covered": 93.06293706293707,
+    "percent_covered_display": "93",
+    "missing_lines": 160,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.34429126899964,
+    "percent_statements_covered_display": "94",
+    "num_branches": 746,
+    "num_partial_branches": 78,
+    "covered_branches": 658,
+    "missing_branches": 88,
+    "percent_branches_covered": 88.20375335120643,
+    "percent_branches_covered_display": "88"
+  },
+  "coverage_scope": "backend,frontend,ml; pytest process only, not external child processes",
+  "ruff_lint": "passed",
+  "ruff_format": "140 files already formatted",
+  "pip_check": "No broken requirements found",
+  "alembic": "0006_automation_jobs head; no new upgrade operations",
+  "preservation": {
+    "documents": {
+      "baseline": 30,
+      "current": 52,
+      "changed_original_rows": 0
+    },
+    "document_reviews": {
+      "baseline": 6,
+      "current": 7,
+      "changed_original_rows": 0
+    },
+    "review_events": {
+      "baseline": 63,
+      "current": 75,
+      "changed_original_rows": 0
+    },
+    "automation_jobs": {
+      "baseline": 8,
+      "current": 12,
+      "changed_original_rows": 0
+    },
+    "automation_events": {
+      "baseline": 50,
+      "current": 75,
+      "changed_original_rows": 0
+    },
+    "original_files_checked": 41,
+    "private_env_unchanged": true,
+    "n8n_workflow_and_credentials_unchanged": true
+  },
+  "manual_cmd_start_and_ctrl_c_cleanup_verified": true,
+  "full_stack_restart_readiness": {
+    "api": 200,
+    "ui": 200,
+    "n8n": 200
+  },
+  "exact_review_ocr_ml_fields_audit_restart_comparison": true,
+  "browser": {
+    "document_id": "c2cbc43e-ba88-4097-95ec-cb1193b46d2f",
+    "actual_native_ocr": true,
+    "category": "invoice",
+    "machine_total": "2400.00",
+    "human_total": "2450.00",
+    "explicit_approval_revision": 2,
+    "audit_events": 12,
+    "actual_downloads": [
+      "browser-export.json",
+      "browser-export.csv"
+    ],
+    "filter_after_restart_verified": true,
+    "approved_review_after_restart_verified": true,
+    "screenshots": [
+      "audit-screenshots/dashboard.jpg",
+      "audit-screenshots/approved-review.jpg",
+      "audit-screenshots/library-filter.jpg"
+    ]
+  },
+  "real_n8n_processing_execution_ids": [
+    4112,
+    4116,
+    4117
+  ],
+  "latest_execution_after_final_start": [
+    4151,
+    "success"
+  ],
+  "private_value_scan": {
+    "text_files": 201,
+    "secret_matches": 0
+  },
+  "modified": [
+    "frontend\\app.py",
+    "docs\\automation.md",
+    "docs\\architecture.md",
+    "docs\\verification.md",
+    "README.md",
+    "scripts\\verify_automation.py",
+    "scripts\\n8n_local.py",
+    "scripts\\local_stack.py",
+    "docs\\operations.md",
+    "requirements\\backend.txt",
+    "backend\\app\\services\\text_extraction.py",
+    "backend\\app\\services\\previews.py",
+    "backend\\app\\services\\file_validation.py",
+    "backend\\app\\services\\field_normalization.py",
+    "backend\\app\\services\\field_extraction.py",
+    "backend\\app\\services\\documents.py",
+    "backend\\app\\main.py"
+  ],
+  "created": [
+    "tests\\test_audit_regressions.py",
+    "start_documind.cmd",
+    "docs\\audit-automation-results.json",
+    "docs\\audit-dependency-results.json",
+    "docs\\audit-final-checks.json",
+    "scripts\\audit_runtime.py",
+    "scripts\\audit_preservation.py",
+    "AUDIT_REPORT.md",
+    "requirements\\audit.txt",
+    "docs\\audit-screenshots\\library-filter.jpg",
+    "docs\\audit-screenshots\\dashboard.jpg",
+    "docs\\audit-screenshots\\approved-review.jpg",
+    "docs\\audit-runtime-results.json",
+    "docs\\audit-model-evaluation.json"
+  ],
+  "restoration_drill": "NOT TESTED",
+  "remaining_dependency_risk": "npm installed 166 package findings; optional local n8n remains PARTIAL for production security",
+  "git": "Parent Desktop repository; project untracked, nothing staged/committed; source diff reviewed against private checkpoint",
+  "documentation_local_links_valid": true
+}

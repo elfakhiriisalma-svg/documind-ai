@@ -1,0 +1,332 @@
+{
+  "verified_at": "2026-11-29T15:03:19.984768+00:00",
+  "model": "tfidf-lr-6bf19357851cc972",
+  "limitation": "Six purposively selected sources, not representative; first pages/excerpts and assistant-assigned labels without independent human adjudication",
+  "observations": [
+    {
+      "id": "ca-invoice-excerpt",
+      "group": "ca-invoice",
+      "label": "invoice",
+      "language": "en",
+      "url": "https://www.dds.ca.gov/wp-content/uploads/2023/07/Enclosure-Sample-Invoice-Template.pdf",
+      "input_kind": "official_web_text_excerpt_not_ocr",
+      "text_sha256": "f897a3323dec60c043cd8c0d5e968daafcfff789173a0bc0a754acaaa95ba384",
+      "characters": 332,
+      "raw_prediction": "invoice",
+      "prediction": {
+        "category": "unknown",
+        "candidate_category": "invoice",
+        "confidence": 0.2810232877176726,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      }
+    },
+    {
+      "id": "tx-certificate-excerpt",
+      "group": "tx-certificate",
+      "label": "certificate",
+      "language": "en",
+      "url": "https://www.prb.texas.gov/wp-content/uploads/2017/02/Certificate-of-Completion.pdf",
+      "input_kind": "official_web_text_excerpt_not_ocr",
+      "text_sha256": "02489b7015128dcbf10ba89e93d2d47152347633a1b33d8a4aa58f7e78c3e6b9",
+      "characters": 357,
+      "raw_prediction": "certificate",
+      "prediction": {
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.3781869827849759,
+        "status": "classified",
+        "reason": null
+      }
+    },
+    {
+      "id": "usgs-report-excerpt",
+      "group": "usgs-report",
+      "label": "other",
+      "language": "en",
+      "url": "https://nehrpsearch.nist.gov/static/files/USGS/PB2004101893.pdf",
+      "input_kind": "official_web_text_excerpt_not_ocr",
+      "text_sha256": "8734c948827819e43ede1628be58ad42de83ec07cdb3730eb1f419372c13a067",
+      "characters": 439,
+      "raw_prediction": "other",
+      "prediction": {
+        "category": "unknown",
+        "candidate_category": "other",
+        "confidence": 0.32263575269410094,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      }
+    },
+    {
+      "id": "irs-w9",
+      "group": "irs-w9",
+      "label": "form",
+      "language": "en",
+      "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "page": 0,
+      "sha256": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+      "downloaded": true,
+      "input_kind": "native_pdf_first_page_direct_text_not_ocr",
+      "source_pages": 6,
+      "text_sha256": "9602c9dcc6b5a0ef24cc6f7096a0c10aa90c0557e5527b8649d995c8b0a0b1ab",
+      "characters": 8668,
+      "raw_prediction": "other",
+      "prediction": {
+        "category": "unknown",
+        "candidate_category": "other",
+        "confidence": 0.23288471063863006,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      }
+    },
+    {
+      "id": "fr-cerfa",
+      "group": "fr-cerfa",
+      "label": "form",
+      "language": "fr",
+      "url": "https://www.formulaires.service-public.gouv.fr/cerfas/15776?lang=fr",
+      "page": 0,
+      "sha256": "c28daa99c33ce605a93b50cdbc2cabfc52ee489b3ff236b27071d9dec4061ae7",
+      "downloaded": true,
+      "input_kind": "native_pdf_first_page_direct_text_not_ocr",
+      "source_pages": 2,
+      "text_sha256": "d4e3169f144d1b10d0f7871d3b6ad4a2f8582581b44d9b0e21db3a03313d1b2f",
+      "characters": 4595,
+      "raw_prediction": "certificate",
+      "prediction": {
+        "category": "certificate",
+        "candidate_category": "certificate",
+        "confidence": 0.41764092104590933,
+        "status": "classified",
+        "reason": null
+      }
+    },
+    {
+      "id": "uk-contract",
+      "group": "uk-contract",
+      "label": "contract",
+      "language": "en",
+      "url": "https://assets.publishing.service.gov.uk/media/6953ae6897f1c5e3c92a8322/MHCLG__Model_Services_Contract_Terms_and_Conditions.pdf",
+      "page": 0,
+      "sha256": "00f37dbba296eb4f3db214f24cc7f8a478ebe48ab494669e0c494e98424c1f3d",
+      "downloaded": true,
+      "input_kind": "native_pdf_first_page_direct_text_not_ocr",
+      "source_pages": 84,
+      "text_sha256": "2af22cc2fb41d6ccc2193fb879886c4b774848ca79f20145ad0f7bdac924b73f",
+      "characters": 922,
+      "raw_prediction": "contract",
+      "prediction": {
+        "category": "unknown",
+        "candidate_category": "contract",
+        "confidence": 0.26130424018053294,
+        "status": "needs_review",
+        "reason": "low_confidence"
+      }
+    }
+  ],
+  "raw": {
+    "accuracy": 0.6666666666666666,
+    "report": {
+      "invoice": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "contract": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "certificate": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 1.0
+      },
+      "form": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "other": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 1.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.6,
+        "recall": 0.8,
+        "f1-score": 0.6666666666666666,
+        "support": 6.0
+      },
+      "weighted avg": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5555555555555555,
+        "support": 6.0
+      }
+    },
+    "labels": [
+      "invoice",
+      "contract",
+      "certificate",
+      "form",
+      "other"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "application": {
+    "accuracy": 0.16666666666666666,
+    "report": {
+      "invoice": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "contract": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "certificate": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 1.0
+      },
+      "form": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "other": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "unknown": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "accuracy": 0.16666666666666666,
+      "macro avg": {
+        "precision": 0.08333333333333333,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.1111111111111111,
+        "support": 6.0
+      },
+      "weighted avg": {
+        "precision": 0.08333333333333333,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.1111111111111111,
+        "support": 6.0
+      }
+    },
+    "labels": [
+      "invoice",
+      "contract",
+      "certificate",
+      "form",
+      "other",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "coverage": 0.3333333333333333
+}

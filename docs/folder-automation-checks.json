@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "pytest": {
+    "tests": 502,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "console_seconds": 162.31
+  },
+  "frontend_tests": {
+    "passed": 9
+  },
+  "targeted_folder_and_native_tests_passed": 27,
+  "native_postgres_cases": 20,
+  "ruff_lint": "passed",
+  "ruff_format": {
+    "status": "passed",
+    "python_files": 191
+  },
+  "pip_check": "passed",
+  "typescript_build": "passed",
+  "prettier": "passed",
+  "build_warnings": "Two upstream Lucide use-client directive warnings",
+  "alembic": "0007_identity_ownership head; no new operations",
+  "additional_python_packages": 0,
+  "paid_services_used": 0,
+  "n8n_started_or_upgraded": false,
+  "preservation": {
+    "tables": {
+      "documents": {
+        "before": 60,
+        "after": 60,
+        "all_original_columns_unchanged": true
+      },
+      "document_reviews": {
+        "before": 7,
+        "after": 7,
+        "all_original_columns_unchanged": true
+      },
+      "review_events": {
+        "before": 75,
+        "after": 75,
+        "all_original_columns_unchanged": true
+      },
+      "automation_jobs": {
+        "before": 20,
+        "after": 20,
+        "all_original_columns_unchanged": true
+      },
+      "automation_events": {
+        "before": 123,
+        "after": 123,
+        "all_original_columns_unchanged": true
+      },
+      "users": {
+        "before": 1,
+        "after": 1,
+        "all_original_columns_unchanged": true
+      }
+    },
+    "private_env_unchanged": true,
+    "original_files_checked": 65,
+    "activation": {
+      "new_dedicated_key_created": true,
+      "existing_key_rotated": false,
+      "authenticated": true,
+      "no_production_upload_or_review_created": true
+    }
+  }
+}

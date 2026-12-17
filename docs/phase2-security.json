@@ -1,0 +1,124 @@
+{
+  "verified_at": "2026-11-29T14:55:15.403280+00:00",
+  "legacy_n8n_version": "2.45.7",
+  "fresh_installed_audit": {
+    "info": 0,
+    "low": 3,
+    "moderate": 59,
+    "high": 76,
+    "critical": 28,
+    "total": 166
+  },
+  "lockfile_only_candidate_version": "2.49.8",
+  "candidate_audit_from_same_day": {
+    "info": 0,
+    "low": 2,
+    "moderate": 44,
+    "high": 70,
+    "critical": 30,
+    "total": 146
+  },
+  "counts_are": "Affected npm package entries, including transitive metavulnerabilities; not unique exploitable CVEs",
+  "decision": "Use Python HTTP queue worker by default; legacy n8n stopped, retained offline, explicit opt-in only",
+  "candidate_installed": false,
+  "legacy_data_deleted": false,
+  "force_downgrade_rejected": "npm suggested n8n 1.17.0; incompatible and not a verified security remediation",
+  "python_advisory_count": 0,
+  "python_dependencies_scanned": 94,
+  "sample_direct_advisories": [
+    {
+      "package": "@azure/msal-node",
+      "title": "MSAL Node authorization code flow may disclose parameters to an attacker-controlled endpoint",
+      "url": "https://github.com/advisories/GHSA-xcx6-jx8p-x3h5",
+      "severity": "high",
+      "range": ">=5.0.0-beta.0 <7.1.0"
+    },
+    {
+      "package": "@hono/node-server",
+      "title": "@hono/node-server: `serveStatic` decodes the request path a second time, leading to bypass of middleware on static paths",
+      "url": "https://github.com/advisories/GHSA-rmxm-3fg6-px4f",
+      "severity": "moderate",
+      "range": ">=1.19.10 <2.1.3"
+    },
+    {
+      "package": "@hono/node-server",
+      "title": "@hono/node-server: Backslash in the request path is parsed as a path separator, bypassing path-based access control at a reverse proxy",
+      "url": "https://github.com/advisories/GHSA-jpvv-r467-5p4w",
+      "severity": "moderate",
+      "range": "<1.19.18"
+    },
+    {
+      "package": "@langchain/mongodb",
+      "title": "LangChain: MongoDBChatMessageHistory query injection can allow cross-session access",
+      "url": "https://github.com/advisories/GHSA-m6rx-h84q-8r95",
+      "severity": "moderate",
+      "range": "<=1.3.0"
+    },
+    {
+      "package": "@langchain/redis",
+      "title": "LangChain: RediSearch Filter Injection via Unescaped Tag/Text Values",
+      "url": "https://github.com/advisories/GHSA-5x6v-p487-7qh2",
+      "severity": "low",
+      "range": "<=1.1.0"
+    },
+    {
+      "package": "@modelcontextprotocol/node",
+      "title": "MCP TypeScript SDK: HTTP server transports and handlers did not limit request body size or JSON-RPC batch length",
+      "url": "https://github.com/advisories/GHSA-f897-62hf-6gxq",
+      "severity": "high",
+      "range": ">=2.0.0 <2.1.0"
+    },
+    {
+      "package": "@modelcontextprotocol/sdk",
+      "title": "MCP TypeScript SDK: Experimental tasks were not tied to the session that created them",
+      "url": "https://github.com/advisories/GHSA-22jm-h49p-29qw",
+      "severity": "high",
+      "range": ">=1.24.0 <1.32.0"
+    },
+    {
+      "package": "@modelcontextprotocol/sdk",
+      "title": "MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation",
+      "url": "https://github.com/advisories/GHSA-46jr-4wx8-v453",
+      "severity": "high",
+      "range": ">=1.3.0 <1.32.0"
+    },
+    {
+      "package": "@modelcontextprotocol/sdk",
+      "title": "MCP TypeScript SDK: Server bearer authentication accepted tokens issued for another service",
+      "url": "https://github.com/advisories/GHSA-rvq5-wwqv-78pq",
+      "severity": "moderate",
+      "range": ">=1.6.0 <1.32.0"
+    },
+    {
+      "package": "@modelcontextprotocol/sdk",
+      "title": "MCP TypeScript client SDK: HTTP client transports and OAuth requests followed cross-origin redirects and re-sent custom headers and request bodies",
+      "url": "https://github.com/advisories/GHSA-6prh-2h8m-c8cw",
+      "severity": "moderate",
+      "range": "<1.32.0"
+    },
+    {
+      "package": "@modelcontextprotocol/server",
+      "title": "MCP  TypeScript server SDK: Shared transport or server instances delivered one HTTP client's messages to another",
+      "url": "https://github.com/advisories/GHSA-jm63-cq47-j5jp",
+      "severity": "high",
+      "range": ">=2.0.0 <2.3.0"
+    },
+    {
+      "package": "@modelcontextprotocol/server",
+      "title": "MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation",
+      "url": "https://github.com/advisories/GHSA-46jr-4wx8-v453",
+      "severity": "high",
+      "range": ">=2.0.0 <2.3.0"
+    }
+  ],
+  "evidence_sha256": {
+    "data\\phase2\\npm-audit.json": "c8a8b1e19378c1a8ff77b6d77623651c2c31c1f8d056ce995d7f31a53bc905da",
+    "data\\phase2\\python-audit.json": "7c7fe73592642779bc11ba48c9b064ed5562881ce74938ff9bb59692470e28ca"
+  },
+  "limits": [
+    "No exploit execution was attempted",
+    "No proof every archived advisory is reachable through this specific workflow",
+    "Retained legacy packages are still vulnerable; no clean-n8n claim",
+    "Loopback API has no full end-user authentication; trusted local demonstration only"
+  ]
+}

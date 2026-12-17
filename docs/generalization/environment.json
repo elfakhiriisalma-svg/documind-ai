@@ -1,0 +1,26 @@
+{
+  "measured_on": "2026-11-29T19:27:11.044902+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "ram_bytes": 8415133696,
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "skops": "0.16.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "httpx": "0.28.1",
+    "pytest": "9.2.0",
+    "ruff": "0.17.3"
+  },
+  "protocol_sha256": "ff129ccaab9ce3bb944611999b990cec254c781e1e59a3265433844aff0e5130",
+  "profiling_protocol_sha256": "66f3d0f42e3ddd431c41a8785c711c5e545e444c1587b2884890a07b726c95df",
+  "prepared_sha256": "5f468f89031c1052417f7daa999177bf2de2203076b96e856b95a403d770248f",
+  "note": "Local PC with background application services; no CPU isolation or server SLA claim"
+}

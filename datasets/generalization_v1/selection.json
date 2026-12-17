@@ -1,0 +1,1555 @@
+{
+  "created_at": "2026-11-29T18:47:08.633619+00:00",
+  "dependencies": {
+    "sklearn": "1.9.1",
+    "skops": "0.16.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "protocol_sha256": "ff129ccaab9ce3bb944611999b990cec254c781e1e59a3265433844aff0e5130",
+  "split_lock_sha256": "cf8816b884487d9b68c7059ee814beed841c497f19662fcb2f4176a425a77b77",
+  "production_manifest_sha256": "909b16a29ec5d361d322203b0ef8d3f0f752549dab4221ce8caa1219c864ed8b",
+  "models": {
+    "word_lr": {
+      "name": "word_lr",
+      "seed": 42,
+      "classes": [
+        "certificate",
+        "contract",
+        "form",
+        "invoice",
+        "other"
+      ],
+      "policy": {
+        "threshold": 0.9,
+        "margin": 0.1,
+        "known_macro_correct_acceptance": 0.6798076923076923,
+        "probe_rejection": 1.0,
+        "utility": 0.8399038461538462
+      },
+      "policy_candidates": [
+        {
+          "threshold": 0.35,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.35,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8886217948717949,
+          "probe_rejection": 0.375,
+          "utility": 0.6318108974358975
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8886217948717949,
+          "probe_rejection": 0.375,
+          "utility": 0.6318108974358975
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8860576923076924,
+          "probe_rejection": 0.75,
+          "utility": 0.8180288461538462
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8860576923076924,
+          "probe_rejection": 0.75,
+          "utility": 0.8180288461538462
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.6798076923076923,
+          "probe_rejection": 1.0,
+          "utility": 0.8399038461538462
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.6798076923076923,
+          "probe_rejection": 1.0,
+          "utility": 0.8399038461538462
+        }
+      ],
+      "validation": {
+        "n": 116,
+        "observed_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "accuracy": 0.9827586206896551,
+        "report_all_five": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "contract": {
+            "precision": 1.0,
+            "recall": 0.9871794871794872,
+            "f1-score": 0.9935483870967742,
+            "support": 78.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 32.0
+          },
+          "other": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.9827586206896551,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.8974358974358975,
+            "f1-score": 0.8653763440860216,
+            "support": 116.0
+          },
+          "weighted avg": {
+            "precision": 0.9913793103448276,
+            "recall": 0.9827586206896551,
+            "f1-score": 0.9841675936225435,
+            "support": 116.0
+          }
+        },
+        "macro_f1_observed_classes": 0.8653763440860216,
+        "weighted_f1": 0.9841675936225435,
+        "raw_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            77,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "matrix_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other",
+          "unknown"
+        ],
+        "policy_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            75,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "policy_accuracy_counting_abstention_as_error": 0.9310344827586207,
+        "coverage": 0.9310344827586207,
+        "accepted_accuracy": 1.0,
+        "probability": {
+          "log_loss": 0.08369290422401744,
+          "multiclass_brier_sum": 0.03349091797382185,
+          "ece_10_bins": 0.039900461919078666,
+          "reliability_bins": [
+            {
+              "low": 0.6000000000000001,
+              "high": 0.7000000000000001,
+              "n": 3,
+              "accuracy": 1.0,
+              "confidence": 0.6323311453947534
+            },
+            {
+              "low": 0.7000000000000001,
+              "high": 0.8,
+              "n": 1,
+              "accuracy": 0.0,
+              "confidence": 0.7296771386348364
+            },
+            {
+              "low": 0.8,
+              "high": 0.9,
+              "n": 4,
+              "accuracy": 0.75,
+              "confidence": 0.858018579581573
+            },
+            {
+              "low": 0.9,
+              "high": 1.0,
+              "n": 108,
+              "accuracy": 1.0,
+              "confidence": 0.9781139299829976
+            }
+          ]
+        }
+      },
+      "uncalibrated_validation_accuracy": 0.9568965517241379,
+      "training_accuracy": 1.0,
+      "fit_plus_representation_seconds": 1.9833089000312611,
+      "development_total_seconds": 8.557652799994685,
+      "protocol_sha256": "ff129ccaab9ce3bb944611999b990cec254c781e1e59a3265433844aff0e5130",
+      "split_lock_sha256": "cf8816b884487d9b68c7059ee814beed841c497f19662fcb2f4176a425a77b77",
+      "uncalibrated_probability": {
+        "log_loss": 0.14404364602801834,
+        "multiclass_brier_sum": 0.044387884240358146,
+        "ece_10_bins": 0.09814562429454332,
+        "reliability_bins": [
+          {
+            "low": 0.30000000000000004,
+            "high": 0.4,
+            "n": 2,
+            "accuracy": 0.0,
+            "confidence": 0.35101555894108627
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 3,
+            "accuracy": 0.0,
+            "confidence": 0.42995701806405767
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.7000000000000001,
+            "n": 1,
+            "accuracy": 1.0,
+            "confidence": 0.6157992718817098
+          },
+          {
+            "low": 0.7000000000000001,
+            "high": 0.8,
+            "n": 4,
+            "accuracy": 1.0,
+            "confidence": 0.7538469555446499
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 22,
+            "accuracy": 1.0,
+            "confidence": 0.8689043449531245
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 84,
+            "accuracy": 1.0,
+            "confidence": 0.9388086556056937
+          }
+        ]
+      },
+      "base_sha256": "87220f5dc0a5970225d045d4cc6a54c74159580003517e3fb4c7b1d1eff62197",
+      "calibrated_sha256": "9fff1b6c41924c0a0248117e81160ccb01999cff93ba492ced4330dc865e7648"
+    },
+    "char_lr": {
+      "name": "char_lr",
+      "seed": 42,
+      "classes": [
+        "certificate",
+        "contract",
+        "form",
+        "invoice",
+        "other"
+      ],
+      "policy": {
+        "threshold": 0.8,
+        "margin": 0.1,
+        "known_macro_correct_acceptance": 0.9860576923076924,
+        "probe_rejection": 0.75,
+        "utility": 0.8680288461538461
+      },
+      "policy_candidates": [
+        {
+          "threshold": 0.35,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.9974358974358974,
+          "probe_rejection": 0.125,
+          "utility": 0.5612179487179487
+        },
+        {
+          "threshold": 0.35,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.9974358974358974,
+          "probe_rejection": 0.375,
+          "utility": 0.6862179487179487
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.9974358974358974,
+          "probe_rejection": 0.125,
+          "utility": 0.5612179487179487
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.9974358974358974,
+          "probe_rejection": 0.375,
+          "utility": 0.6862179487179487
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.9923076923076923,
+          "probe_rejection": 0.375,
+          "utility": 0.6836538461538462
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.9923076923076923,
+          "probe_rejection": 0.375,
+          "utility": 0.6836538461538462
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.9860576923076924,
+          "probe_rejection": 0.75,
+          "utility": 0.8680288461538461
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.9860576923076924,
+          "probe_rejection": 0.75,
+          "utility": 0.8680288461538461
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.6860576923076923,
+          "probe_rejection": 1.0,
+          "utility": 0.8430288461538462
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.6860576923076923,
+          "probe_rejection": 1.0,
+          "utility": 0.8430288461538462
+        }
+      ],
+      "validation": {
+        "n": 116,
+        "observed_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "accuracy": 0.9913793103448276,
+        "report_all_five": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "contract": {
+            "precision": 1.0,
+            "recall": 0.9871794871794872,
+            "f1-score": 0.9935483870967742,
+            "support": 78.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 32.0
+          },
+          "other": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "accuracy": 0.9913793103448276,
+          "macro avg": {
+            "precision": 0.9333333333333333,
+            "recall": 0.9974358974358974,
+            "f1-score": 0.9587096774193549,
+            "support": 116.0
+          },
+          "weighted avg": {
+            "precision": 0.9942528735632183,
+            "recall": 0.9913793103448276,
+            "f1-score": 0.9922135706340378,
+            "support": 116.0
+          }
+        },
+        "macro_f1_observed_classes": 0.9587096774193549,
+        "weighted_f1": 0.9922135706340378,
+        "raw_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            77,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "matrix_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other",
+          "unknown"
+        ],
+        "policy_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            75,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            31,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "policy_accuracy_counting_abstention_as_error": 0.9655172413793104,
+        "coverage": 0.9655172413793104,
+        "accepted_accuracy": 1.0,
+        "probability": {
+          "log_loss": 0.04538553087489399,
+          "multiclass_brier_sum": 0.013109793800482251,
+          "ece_10_bins": 0.03237722424366598,
+          "reliability_bins": [
+            {
+              "low": 0.30000000000000004,
+              "high": 0.4,
+              "n": 1,
+              "accuracy": 0.0,
+              "confidence": 0.3142940338992885
+            },
+            {
+              "low": 0.5,
+              "high": 0.6000000000000001,
+              "n": 1,
+              "accuracy": 1.0,
+              "confidence": 0.5735083193001534
+            },
+            {
+              "low": 0.6000000000000001,
+              "high": 0.7000000000000001,
+              "n": 1,
+              "accuracy": 1.0,
+              "confidence": 0.6008948780526336
+            },
+            {
+              "low": 0.7000000000000001,
+              "high": 0.8,
+              "n": 1,
+              "accuracy": 1.0,
+              "confidence": 0.7958728453610336
+            },
+            {
+              "low": 0.8,
+              "high": 0.9,
+              "n": 3,
+              "accuracy": 1.0,
+              "confidence": 0.8853306754588696
+            },
+            {
+              "low": 0.9,
+              "high": 1.0,
+              "n": 109,
+              "accuracy": 1.0,
+              "confidence": 0.9810299812159964
+            }
+          ]
+        }
+      },
+      "uncalibrated_validation_accuracy": 0.9913793103448276,
+      "training_accuracy": 1.0,
+      "fit_plus_representation_seconds": 9.344667400000617,
+      "development_total_seconds": 31.6314326999709,
+      "protocol_sha256": "ff129ccaab9ce3bb944611999b990cec254c781e1e59a3265433844aff0e5130",
+      "split_lock_sha256": "cf8816b884487d9b68c7059ee814beed841c497f19662fcb2f4176a425a77b77",
+      "uncalibrated_probability": {
+        "log_loss": 0.12052842417577045,
+        "multiclass_brier_sum": 0.03233970166249821,
+        "ece_10_bins": 0.09265183359945278,
+        "reliability_bins": [
+          {
+            "low": 0.30000000000000004,
+            "high": 0.4,
+            "n": 2,
+            "accuracy": 0.5,
+            "confidence": 0.3354467846953989
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 2,
+            "accuracy": 1.0,
+            "confidence": 0.49272562248606333
+          },
+          {
+            "low": 0.5,
+            "high": 0.6000000000000001,
+            "n": 3,
+            "accuracy": 1.0,
+            "confidence": 0.5400495092302018
+          },
+          {
+            "low": 0.7000000000000001,
+            "high": 0.8,
+            "n": 3,
+            "accuracy": 1.0,
+            "confidence": 0.7634893822830889
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 19,
+            "accuracy": 1.0,
+            "confidence": 0.8647963182003455
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 87,
+            "accuracy": 1.0,
+            "confidence": 0.9454516754914266
+          }
+        ]
+      },
+      "base_sha256": "24b2d7d462f12657338b3568a60ff4549edde265c06742037bca5b27d8722bbf",
+      "calibrated_sha256": "697954d8194e4629084ebc6b620d37fd9c48de5a3b5817d176ad1bb2a191b379"
+    },
+    "word_svm": {
+      "name": "word_svm",
+      "seed": 42,
+      "classes": [
+        "certificate",
+        "contract",
+        "form",
+        "invoice",
+        "other"
+      ],
+      "policy": {
+        "threshold": 0.9,
+        "margin": 0.1,
+        "known_macro_correct_acceptance": 0.6860576923076923,
+        "probe_rejection": 1.0,
+        "utility": 0.8430288461538462
+      },
+      "policy_candidates": [
+        {
+          "threshold": 0.35,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.35,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.125,
+          "utility": 0.5112179487179487
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.5,
+          "utility": 0.6987179487179487
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8974358974358975,
+          "probe_rejection": 0.5,
+          "utility": 0.6987179487179487
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.8886217948717949,
+          "probe_rejection": 0.75,
+          "utility": 0.8193108974358975
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.8886217948717949,
+          "probe_rejection": 0.75,
+          "utility": 0.8193108974358975
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.6860576923076923,
+          "probe_rejection": 1.0,
+          "utility": 0.8430288461538462
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.6860576923076923,
+          "probe_rejection": 1.0,
+          "utility": 0.8430288461538462
+        }
+      ],
+      "validation": {
+        "n": 116,
+        "observed_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "accuracy": 0.9827586206896551,
+        "report_all_five": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "contract": {
+            "precision": 1.0,
+            "recall": 0.9871794871794872,
+            "f1-score": 0.9935483870967742,
+            "support": 78.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 32.0
+          },
+          "other": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 2.0
+          },
+          "accuracy": 0.9827586206896551,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.8974358974358975,
+            "f1-score": 0.8653763440860216,
+            "support": 116.0
+          },
+          "weighted avg": {
+            "precision": 0.9913793103448276,
+            "recall": 0.9827586206896551,
+            "f1-score": 0.9841675936225435,
+            "support": 116.0
+          }
+        },
+        "macro_f1_observed_classes": 0.8653763440860216,
+        "weighted_f1": 0.9841675936225435,
+        "raw_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            77,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "matrix_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other",
+          "unknown"
+        ],
+        "policy_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            75,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            31,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "policy_accuracy_counting_abstention_as_error": 0.9396551724137931,
+        "coverage": 0.9396551724137931,
+        "accepted_accuracy": 1.0,
+        "probability": {
+          "log_loss": 0.05464778734295456,
+          "multiclass_brier_sum": 0.025082358224780808,
+          "ece_10_bins": 0.024819072924133573,
+          "reliability_bins": [
+            {
+              "low": 0.6000000000000001,
+              "high": 0.7000000000000001,
+              "n": 1,
+              "accuracy": 0.0,
+              "confidence": 0.6939384182756061
+            },
+            {
+              "low": 0.7000000000000001,
+              "high": 0.8,
+              "n": 3,
+              "accuracy": 0.6666666666666666,
+              "confidence": 0.744132778028216
+            },
+            {
+              "low": 0.8,
+              "high": 0.9,
+              "n": 3,
+              "accuracy": 1.0,
+              "confidence": 0.8584201044710001
+            },
+            {
+              "low": 0.9,
+              "high": 1.0,
+              "n": 109,
+              "accuracy": 1.0,
+              "confidence": 0.9859822383463097
+            }
+          ]
+        }
+      },
+      "uncalibrated_validation_accuracy": 0.9655172413793104,
+      "training_accuracy": 1.0,
+      "fit_plus_representation_seconds": 1.7361632999964058,
+      "development_total_seconds": 9.650956799974665,
+      "protocol_sha256": "ff129ccaab9ce3bb944611999b990cec254c781e1e59a3265433844aff0e5130",
+      "split_lock_sha256": "cf8816b884487d9b68c7059ee814beed841c497f19662fcb2f4176a425a77b77",
+      "uncalibrated_probability": null,
+      "base_sha256": "19071ed72944321aa89316ce0c070558aacea087df1174e1b58fb85add0fe4fa",
+      "calibrated_sha256": "fea6d9aed7b721299531d0558b4de119f649edddff09ba94fbe55fb5b2c8af74"
+    },
+    "minilm_lr": {
+      "name": "minilm_lr",
+      "seed": 42,
+      "classes": [
+        "certificate",
+        "contract",
+        "form",
+        "invoice",
+        "other"
+      ],
+      "policy": {
+        "threshold": 0.9,
+        "margin": 0.1,
+        "known_macro_correct_acceptance": 0.5641025641025641,
+        "probe_rejection": 0.875,
+        "utility": 0.719551282051282
+      },
+      "policy_candidates": [
+        {
+          "threshold": 0.35,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.9974358974358974,
+          "probe_rejection": 0.125,
+          "utility": 0.5612179487179487
+        },
+        {
+          "threshold": 0.35,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.9886217948717949,
+          "probe_rejection": 0.125,
+          "utility": 0.5568108974358974
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.9948717948717949,
+          "probe_rejection": 0.125,
+          "utility": 0.5599358974358974
+        },
+        {
+          "threshold": 0.5,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.9886217948717949,
+          "probe_rejection": 0.125,
+          "utility": 0.5568108974358974
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.7735576923076923,
+          "probe_rejection": 0.125,
+          "utility": 0.44927884615384617
+        },
+        {
+          "threshold": 0.65,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.7735576923076923,
+          "probe_rejection": 0.125,
+          "utility": 0.44927884615384617
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.7559294871794873,
+          "probe_rejection": 0.625,
+          "utility": 0.6904647435897436
+        },
+        {
+          "threshold": 0.8,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.7559294871794873,
+          "probe_rejection": 0.625,
+          "utility": 0.6904647435897436
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.0,
+          "known_macro_correct_acceptance": 0.5641025641025641,
+          "probe_rejection": 0.875,
+          "utility": 0.719551282051282
+        },
+        {
+          "threshold": 0.9,
+          "margin": 0.1,
+          "known_macro_correct_acceptance": 0.5641025641025641,
+          "probe_rejection": 0.875,
+          "utility": 0.719551282051282
+        }
+      ],
+      "validation": {
+        "n": 116,
+        "observed_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "accuracy": 0.9913793103448276,
+        "report_all_five": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "contract": {
+            "precision": 1.0,
+            "recall": 0.9871794871794872,
+            "f1-score": 0.9935483870967742,
+            "support": 78.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 32.0
+          },
+          "other": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "accuracy": 0.9913793103448276,
+          "macro avg": {
+            "precision": 0.9333333333333333,
+            "recall": 0.9974358974358974,
+            "f1-score": 0.9587096774193549,
+            "support": 116.0
+          },
+          "weighted avg": {
+            "precision": 0.9942528735632183,
+            "recall": 0.9913793103448276,
+            "f1-score": 0.9922135706340378,
+            "support": 116.0
+          }
+        },
+        "macro_f1_observed_classes": 0.9587096774193549,
+        "weighted_f1": 0.9922135706340378,
+        "raw_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            77,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "matrix_labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other",
+          "unknown"
+        ],
+        "policy_confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            64,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "policy_accuracy_counting_abstention_as_error": 0.7155172413793104,
+        "coverage": 0.7155172413793104,
+        "accepted_accuracy": 1.0,
+        "probability": {
+          "log_loss": 0.11026647886289402,
+          "multiclass_brier_sum": 0.04020794616830016,
+          "ece_10_bins": 0.08479993197834929,
+          "reliability_bins": [
+            {
+              "low": 0.4,
+              "high": 0.5,
+              "n": 1,
+              "accuracy": 1.0,
+              "confidence": 0.49929228911536117
+            },
+            {
+              "low": 0.5,
+              "high": 0.6000000000000001,
+              "n": 5,
+              "accuracy": 0.8,
+              "confidence": 0.5538525228580666
+            },
+            {
+              "low": 0.6000000000000001,
+              "high": 0.7000000000000001,
+              "n": 4,
+              "accuracy": 1.0,
+              "confidence": 0.6409470331443171
+            },
+            {
+              "low": 0.7000000000000001,
+              "high": 0.8,
+              "n": 2,
+              "accuracy": 1.0,
+              "confidence": 0.7685206139849847
+            },
+            {
+              "low": 0.8,
+              "high": 0.9,
+              "n": 21,
+              "accuracy": 1.0,
+              "confidence": 0.8677647428509755
+            },
+            {
+              "low": 0.9,
+              "high": 1.0,
+              "n": 83,
+              "accuracy": 1.0,
+              "confidence": 0.9586839039360008
+            }
+          ]
+        }
+      },
+      "uncalibrated_validation_accuracy": 0.9913793103448276,
+      "training_accuracy": 0.9957264957264957,
+      "fit_plus_representation_seconds": 608.9430067000212,
+      "development_total_seconds": 942.8076090000104,
+      "protocol_sha256": "ff129ccaab9ce3bb944611999b990cec254c781e1e59a3265433844aff0e5130",
+      "split_lock_sha256": "cf8816b884487d9b68c7059ee814beed841c497f19662fcb2f4176a425a77b77",
+      "uncalibrated_probability": {
+        "log_loss": 0.10624850541353226,
+        "multiclass_brier_sum": 0.03569945693016052,
+        "ece_10_bins": 0.08021466228468666,
+        "reliability_bins": [
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "n": 4,
+            "accuracy": 0.75,
+            "confidence": 0.4458904266357422
+          },
+          {
+            "low": 0.5,
+            "high": 0.6000000000000001,
+            "n": 1,
+            "accuracy": 1.0,
+            "confidence": 0.5744033455848694
+          },
+          {
+            "low": 0.6000000000000001,
+            "high": 0.7000000000000001,
+            "n": 4,
+            "accuracy": 1.0,
+            "confidence": 0.6493710875511169
+          },
+          {
+            "low": 0.7000000000000001,
+            "high": 0.8,
+            "n": 4,
+            "accuracy": 1.0,
+            "confidence": 0.7689040899276733
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "n": 12,
+            "accuracy": 1.0,
+            "confidence": 0.8595749735832214
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 91,
+            "accuracy": 1.0,
+            "confidence": 0.9598805904388428
+          }
+        ]
+      },
+      "base_sha256": "9a36c07217a3eaec780dcef5657871ef08ab4026a1e857bce34f52992835299d",
+      "calibrated_sha256": "0e1df6a78d9d2d8f3c45f4ffce6e9e6620fc1c2b89e8fc45e137f3a848a9bda2"
+    }
+  },
+  "baseline_validation": {
+    "n": 116,
+    "observed_labels": [
+      "invoice",
+      "contract",
+      "certificate",
+      "form",
+      "other"
+    ],
+    "accuracy": 0.853448275862069,
+    "report_all_five": {
+      "invoice": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "contract": {
+        "precision": 1.0,
+        "recall": 0.9871794871794872,
+        "f1-score": 0.9935483870967742,
+        "support": 78.0
+      },
+      "certificate": {
+        "precision": 0.13333333333333333,
+        "recall": 1.0,
+        "f1-score": 0.23529411764705882,
+        "support": 2.0
+      },
+      "form": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 32.0
+      },
+      "other": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1-score": 0.5,
+        "support": 2.0
+      },
+      "accuracy": 0.853448275862069,
+      "macro avg": {
+        "precision": 0.6933333333333334,
+        "recall": 0.8974358974358975,
+        "f1-score": 0.6791018342820999,
+        "support": 116.0
+      },
+      "weighted avg": {
+        "precision": 0.9735632183908046,
+        "recall": 0.853448275862069,
+        "f1-score": 0.8819025496739296,
+        "support": 116.0
+      }
+    },
+    "macro_f1_observed_classes": 0.6791018342820999,
+    "weighted_f1": 0.8819025496739296,
+    "raw_confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        77,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13,
+        16,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "matrix_labels": [
+      "invoice",
+      "contract",
+      "certificate",
+      "form",
+      "other",
+      "unknown"
+    ],
+    "policy_confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        48,
+        0,
+        0,
+        0,
+        30
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        30
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "policy_accuracy_counting_abstention_as_error": 0.46551724137931033,
+    "coverage": 0.46551724137931033,
+    "accepted_accuracy": 1.0,
+    "probability": {
+      "log_loss": 1.1139359242179854,
+      "multiclass_brier_sum": 0.5623093440077851,
+      "ece_10_bins": 0.4995775310300018,
+      "reliability_bins": [
+        {
+          "low": 0.2,
+          "high": 0.30000000000000004,
+          "n": 32,
+          "accuracy": 0.59375,
+          "confidence": 0.2665594132663929
+        },
+        {
+          "low": 0.30000000000000004,
+          "high": 0.4,
+          "n": 54,
+          "accuracy": 0.9259259259259259,
+          "confidence": 0.3438437343713704
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 25,
+          "accuracy": 1.0,
+          "confidence": 0.4314877663285591
+        },
+        {
+          "low": 0.5,
+          "high": 0.6000000000000001,
+          "n": 3,
+          "accuracy": 1.0,
+          "confidence": 0.536583064736233
+        },
+        {
+          "low": 0.7000000000000001,
+          "high": 0.8,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.7409619418536539
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 1,
+          "accuracy": 1.0,
+          "confidence": 0.813638225664883
+        }
+      ]
+    }
+  },
+  "selected": "char_lr",
+  "production_promoted": false,
+  "promotion_reason": "Real final corpus lacks invoice, certificate and other; retain published model regardless of partial gains",
+  "random_seed": 20261129
+}

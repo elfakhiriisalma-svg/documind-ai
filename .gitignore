@@ -1,0 +1,51 @@
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+web/node_modules/
+web/dist/
+web/public/vendor/swagger/
+dist/
+
+# Local data and runtime output
+data/
+uploads/
+exports/
+logs/
+tmp/
+*.log
+*.sqlite
+*.sqlite3
+models/*/
+models/current.json
+models/*.tmp
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated demonstrations, study guides and publication intermediates
+output/
+DocuMind_Preparation_*/
+DocuMind_Soutenance/
+*.zip
+*.mp4
+*.pptx

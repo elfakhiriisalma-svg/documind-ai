@@ -1,0 +1,1057 @@
+{
+  "created_at": "2026-11-29T14:38:33.000240+00:00",
+  "environment": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "dependencies": {
+      "sklearn": "1.9.1",
+      "skops": "0.16.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    },
+    "model": "tfidf-lr-6bf19357851cc972",
+    "threshold": 0.35,
+    "clock": "perf_counter",
+    "serial": true
+  },
+  "corpus_hashes": {
+    "development.json": "c953cdc4fe126e035f080af331c257286b0dc6a27e1529066747b242e5c09b62",
+    "test.json": "311c9f71a45d86a5ba67034e6cb2293ae75f2826f37ced201e70eb43b5bd71df"
+  },
+  "ocr_profile": "bilingual",
+  "semicolon_fields": true,
+  "classifier": "published",
+  "reason_classifier": "Character candidate is exploratory; keep published model until independently human-annotated real validation exists",
+  "ocr_development": {
+    "baseline": {
+      "samples": 20,
+      "ocr_counts": {
+        "character_errors": 21,
+        "reference_characters": 3627,
+        "word_errors": 7,
+        "reference_words": 489
+      },
+      "ocr": {
+        "cer": 0.005789909015715467,
+        "wer": 0.014314928425357873
+      },
+      "raw_classification": {
+        "accuracy": 0.95,
+        "report": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "contract": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 4.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          }
+        },
+        "labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "selective_classification": {
+        "coverage": 0.75,
+        "accepted_accuracy": 1.0,
+        "forced_abstention_as_error_accuracy": 0.75
+      },
+      "pipeline_accuracy": 0.75,
+      "fields_oracle": {
+        "tp": 73,
+        "fp": 0,
+        "fn": 1,
+        "tn": 38,
+        "slots": 112,
+        "exact": 111,
+        "absent": 38,
+        "precision": 1.0,
+        "recall": 0.9864864864864865,
+        "f1": 0.9931972789115647,
+        "exact_match_accuracy": 0.9910714285714286,
+        "missing_field_accuracy": 1.0
+      },
+      "fields_after_ocr": {
+        "tp": 72,
+        "fp": 2,
+        "fn": 2,
+        "tn": 37,
+        "slots": 112,
+        "exact": 109,
+        "absent": 38,
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1": 0.972972972972973,
+        "exact_match_accuracy": 0.9732142857142857,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "fields_pipeline": {
+        "tp": 60,
+        "fp": 2,
+        "fn": 14,
+        "tn": 37,
+        "slots": 112,
+        "exact": 97,
+        "absent": 38,
+        "precision": 0.967741935483871,
+        "recall": 0.8108108108108109,
+        "f1": 0.8823529411764706,
+        "exact_match_accuracy": 0.8660714285714286,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "timing_seconds": {
+        "input_preparation": {
+          "median": 0.000776899978518486,
+          "p95": 0.0011623849801253529
+        },
+        "ocr": {
+          "median": 0.2786364499479532,
+          "p95": 0.5215081299771557
+        },
+        "classification": {
+          "median": 0.0011858000070787966,
+          "p95": 0.0039765249937772935
+        },
+        "fields": {
+          "median": 0.0002760500065051019,
+          "p95": 0.0014471100119408243
+        },
+        "pipeline": {
+          "median": 0.2805911499890499,
+          "p95": 0.5261262249783616
+        }
+      }
+    },
+    "upscale": {
+      "samples": 20,
+      "ocr_counts": {
+        "character_errors": 21,
+        "reference_characters": 3627,
+        "word_errors": 7,
+        "reference_words": 489
+      },
+      "ocr": {
+        "cer": 0.005789909015715467,
+        "wer": 0.014314928425357873
+      },
+      "raw_classification": {
+        "accuracy": 0.95,
+        "report": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "contract": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 4.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          }
+        },
+        "labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "selective_classification": {
+        "coverage": 0.75,
+        "accepted_accuracy": 1.0,
+        "forced_abstention_as_error_accuracy": 0.75
+      },
+      "pipeline_accuracy": 0.75,
+      "fields_oracle": {
+        "tp": 73,
+        "fp": 0,
+        "fn": 1,
+        "tn": 38,
+        "slots": 112,
+        "exact": 111,
+        "absent": 38,
+        "precision": 1.0,
+        "recall": 0.9864864864864865,
+        "f1": 0.9931972789115647,
+        "exact_match_accuracy": 0.9910714285714286,
+        "missing_field_accuracy": 1.0
+      },
+      "fields_after_ocr": {
+        "tp": 72,
+        "fp": 2,
+        "fn": 2,
+        "tn": 37,
+        "slots": 112,
+        "exact": 109,
+        "absent": 38,
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1": 0.972972972972973,
+        "exact_match_accuracy": 0.9732142857142857,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "fields_pipeline": {
+        "tp": 60,
+        "fp": 2,
+        "fn": 14,
+        "tn": 37,
+        "slots": 112,
+        "exact": 97,
+        "absent": 38,
+        "precision": 0.967741935483871,
+        "recall": 0.8108108108108109,
+        "f1": 0.8823529411764706,
+        "exact_match_accuracy": 0.8660714285714286,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "timing_seconds": {
+        "input_preparation": {
+          "median": 0.0008213999681174755,
+          "p95": 0.0030580199207179367
+        },
+        "ocr": {
+          "median": 0.27368320006644353,
+          "p95": 0.3032947800704278
+        },
+        "classification": {
+          "median": 0.001160049985628575,
+          "p95": 0.0012347500654868785
+        },
+        "fields": {
+          "median": 0.00026285002240911126,
+          "p95": 0.0003691249061375856
+        },
+        "pipeline": {
+          "median": 0.27579369995510206,
+          "p95": 0.3066349800268654
+        }
+      }
+    },
+    "bilingual": {
+      "samples": 20,
+      "ocr_counts": {
+        "character_errors": 19,
+        "reference_characters": 3627,
+        "word_errors": 5,
+        "reference_words": 489
+      },
+      "ocr": {
+        "cer": 0.005238489109456851,
+        "wer": 0.010224948875255624
+      },
+      "raw_classification": {
+        "accuracy": 0.95,
+        "report": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "contract": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 4.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          }
+        },
+        "labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "selective_classification": {
+        "coverage": 0.75,
+        "accepted_accuracy": 1.0,
+        "forced_abstention_as_error_accuracy": 0.75
+      },
+      "pipeline_accuracy": 0.75,
+      "fields_oracle": {
+        "tp": 73,
+        "fp": 0,
+        "fn": 1,
+        "tn": 38,
+        "slots": 112,
+        "exact": 111,
+        "absent": 38,
+        "precision": 1.0,
+        "recall": 0.9864864864864865,
+        "f1": 0.9931972789115647,
+        "exact_match_accuracy": 0.9910714285714286,
+        "missing_field_accuracy": 1.0
+      },
+      "fields_after_ocr": {
+        "tp": 72,
+        "fp": 2,
+        "fn": 2,
+        "tn": 37,
+        "slots": 112,
+        "exact": 109,
+        "absent": 38,
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1": 0.972972972972973,
+        "exact_match_accuracy": 0.9732142857142857,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "fields_pipeline": {
+        "tp": 60,
+        "fp": 2,
+        "fn": 14,
+        "tn": 37,
+        "slots": 112,
+        "exact": 97,
+        "absent": 38,
+        "precision": 0.967741935483871,
+        "recall": 0.8108108108108109,
+        "f1": 0.8823529411764706,
+        "exact_match_accuracy": 0.8660714285714286,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "timing_seconds": {
+        "input_preparation": {
+          "median": 0.0007764000329189003,
+          "p95": 0.001658485009102151
+        },
+        "ocr": {
+          "median": 0.3696833500289358,
+          "p95": 0.4672061000252143
+        },
+        "classification": {
+          "median": 0.0012286999844945967,
+          "p95": 0.0016376449551898991
+        },
+        "fields": {
+          "median": 0.0002541000139899552,
+          "p95": 0.0003698850050568581
+        },
+        "pipeline": {
+          "median": 0.37191069999244064,
+          "p95": 0.47042703995248303
+        }
+      }
+    },
+    "bilingual-upscale": {
+      "samples": 20,
+      "ocr_counts": {
+        "character_errors": 19,
+        "reference_characters": 3627,
+        "word_errors": 5,
+        "reference_words": 489
+      },
+      "ocr": {
+        "cer": 0.005238489109456851,
+        "wer": 0.010224948875255624
+      },
+      "raw_classification": {
+        "accuracy": 0.95,
+        "report": {
+          "invoice": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "contract": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 4.0
+          },
+          "certificate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "form": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "other": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          },
+          "weighted avg": {
+            "precision": 0.96,
+            "recall": 0.95,
+            "f1-score": 0.9492063492063492,
+            "support": 20.0
+          }
+        },
+        "labels": [
+          "invoice",
+          "contract",
+          "certificate",
+          "form",
+          "other"
+        ],
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "selective_classification": {
+        "coverage": 0.75,
+        "accepted_accuracy": 1.0,
+        "forced_abstention_as_error_accuracy": 0.75
+      },
+      "pipeline_accuracy": 0.75,
+      "fields_oracle": {
+        "tp": 73,
+        "fp": 0,
+        "fn": 1,
+        "tn": 38,
+        "slots": 112,
+        "exact": 111,
+        "absent": 38,
+        "precision": 1.0,
+        "recall": 0.9864864864864865,
+        "f1": 0.9931972789115647,
+        "exact_match_accuracy": 0.9910714285714286,
+        "missing_field_accuracy": 1.0
+      },
+      "fields_after_ocr": {
+        "tp": 72,
+        "fp": 2,
+        "fn": 2,
+        "tn": 37,
+        "slots": 112,
+        "exact": 109,
+        "absent": 38,
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1": 0.972972972972973,
+        "exact_match_accuracy": 0.9732142857142857,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "fields_pipeline": {
+        "tp": 60,
+        "fp": 2,
+        "fn": 14,
+        "tn": 37,
+        "slots": 112,
+        "exact": 97,
+        "absent": 38,
+        "precision": 0.967741935483871,
+        "recall": 0.8108108108108109,
+        "f1": 0.8823529411764706,
+        "exact_match_accuracy": 0.8660714285714286,
+        "missing_field_accuracy": 0.9736842105263158
+      },
+      "timing_seconds": {
+        "input_preparation": {
+          "median": 0.0008245499921031296,
+          "p95": 0.0029064650181681046
+        },
+        "ocr": {
+          "median": 0.3660548499901779,
+          "p95": 0.39115331498906014
+        },
+        "classification": {
+          "median": 0.0011628000065684319,
+          "p95": 0.0012672449636738747
+        },
+        "fields": {
+          "median": 0.00027550000231713057,
+          "p95": 0.00033256495953537524
+        },
+        "pipeline": {
+          "median": 0.369031950016506,
+          "p95": 0.3931205450731795
+        }
+      }
+    }
+  },
+  "field_development": {
+    "baseline": {
+      "tp": 73,
+      "fp": 0,
+      "fn": 1,
+      "tn": 38,
+      "slots": 112,
+      "exact": 111,
+      "absent": 38,
+      "precision": 1.0,
+      "recall": 0.9864864864864865,
+      "f1": 0.9931972789115647,
+      "exact_match_accuracy": 0.9910714285714286,
+      "missing_field_accuracy": 1.0
+    },
+    "candidate": {
+      "tp": 74,
+      "fp": 0,
+      "fn": 0,
+      "tn": 38,
+      "slots": 112,
+      "exact": 112,
+      "absent": 38,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match_accuracy": 1.0,
+      "missing_field_accuracy": 1.0
+    }
+  },
+  "char_candidate_development": {
+    "accuracy": 0.95,
+    "report": {
+      "invoice": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "contract": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "certificate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "form": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "other": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4.0
+      },
+      "accuracy": 0.95,
+      "macro avg": {
+        "precision": 0.96,
+        "recall": 0.95,
+        "f1-score": 0.9492063492063492,
+        "support": 20.0
+      },
+      "weighted avg": {
+        "precision": 0.96,
+        "recall": 0.95,
+        "f1-score": 0.9492063492063492,
+        "support": 20.0
+      }
+    },
+    "labels": [
+      "invoice",
+      "contract",
+      "certificate",
+      "form",
+      "other"
+    ],
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "leakage_audit": {
+    "exact_duplicates": 0,
+    "old_similarity_rejection_threshold": 0.9,
+    "groups_disjoint": true,
+    "similarities": [
+      {
+        "id": "dev-01",
+        "max_old_sequence_similarity": 0.4404332129963899
+      },
+      {
+        "id": "dev-02",
+        "max_old_sequence_similarity": 0.4835164835164835
+      },
+      {
+        "id": "dev-03",
+        "max_old_sequence_similarity": 0.42105263157894735
+      },
+      {
+        "id": "dev-04",
+        "max_old_sequence_similarity": 0.5917602996254682
+      },
+      {
+        "id": "dev-05",
+        "max_old_sequence_similarity": 0.38968481375358166
+      },
+      {
+        "id": "dev-06",
+        "max_old_sequence_similarity": 0.49056603773584906
+      },
+      {
+        "id": "dev-07",
+        "max_old_sequence_similarity": 0.46537396121883656
+      },
+      {
+        "id": "dev-08",
+        "max_old_sequence_similarity": 0.3696969696969697
+      },
+      {
+        "id": "dev-09",
+        "max_old_sequence_similarity": 0.4952978056426332
+      },
+      {
+        "id": "dev-10",
+        "max_old_sequence_similarity": 0.3642611683848797
+      },
+      {
+        "id": "dev-11",
+        "max_old_sequence_similarity": 0.3880597014925373
+      },
+      {
+        "id": "dev-12",
+        "max_old_sequence_similarity": 0.39762611275964393
+      },
+      {
+        "id": "dev-13",
+        "max_old_sequence_similarity": 0.544891640866873
+      },
+      {
+        "id": "dev-14",
+        "max_old_sequence_similarity": 0.5587301587301587
+      },
+      {
+        "id": "dev-15",
+        "max_old_sequence_similarity": 0.42071197411003236
+      },
+      {
+        "id": "dev-16",
+        "max_old_sequence_similarity": 0.5949820788530465
+      },
+      {
+        "id": "dev-17",
+        "max_old_sequence_similarity": 0.36153846153846153
+      },
+      {
+        "id": "dev-18",
+        "max_old_sequence_similarity": 0.3137254901960784
+      },
+      {
+        "id": "dev-19",
+        "max_old_sequence_similarity": 0.3541147132169576
+      },
+      {
+        "id": "dev-20",
+        "max_old_sequence_similarity": 0.2839506172839506
+      },
+      {
+        "id": "test-01",
+        "max_old_sequence_similarity": 0.6324786324786325
+      },
+      {
+        "id": "test-02",
+        "max_old_sequence_similarity": 0.4359673024523161
+      },
+      {
+        "id": "test-03",
+        "max_old_sequence_similarity": 0.4195804195804196
+      },
+      {
+        "id": "test-04",
+        "max_old_sequence_similarity": 0.46496815286624205
+      },
+      {
+        "id": "test-05",
+        "max_old_sequence_similarity": 0.5963302752293578
+      },
+      {
+        "id": "test-06",
+        "max_old_sequence_similarity": 0.38926174496644295
+      },
+      {
+        "id": "test-07",
+        "max_old_sequence_similarity": 0.5329949238578681
+      },
+      {
+        "id": "test-08",
+        "max_old_sequence_similarity": 0.3917525773195876
+      },
+      {
+        "id": "test-09",
+        "max_old_sequence_similarity": 0.3558282208588957
+      },
+      {
+        "id": "test-10",
+        "max_old_sequence_similarity": 0.39420289855072466
+      },
+      {
+        "id": "test-11",
+        "max_old_sequence_similarity": 0.3323442136498516
+      },
+      {
+        "id": "test-12",
+        "max_old_sequence_similarity": 0.44984802431610943
+      },
+      {
+        "id": "test-13",
+        "max_old_sequence_similarity": 0.46808510638297873
+      },
+      {
+        "id": "test-14",
+        "max_old_sequence_similarity": 0.5205479452054794
+      },
+      {
+        "id": "test-15",
+        "max_old_sequence_similarity": 0.3857566765578635
+      },
+      {
+        "id": "test-16",
+        "max_old_sequence_similarity": 0.36900369003690037
+      },
+      {
+        "id": "test-17",
+        "max_old_sequence_similarity": 0.4524590163934426
+      },
+      {
+        "id": "test-18",
+        "max_old_sequence_similarity": 0.38440111420612816
+      },
+      {
+        "id": "test-19",
+        "max_old_sequence_similarity": 0.43312101910828027
+      },
+      {
+        "id": "test-20",
+        "max_old_sequence_similarity": 0.4495677233429395
+      },
+      {
+        "id": "test-21",
+        "max_old_sequence_similarity": 0.5543859649122806
+      },
+      {
+        "id": "test-22",
+        "max_old_sequence_similarity": 0.5827338129496403
+      },
+      {
+        "id": "test-23",
+        "max_old_sequence_similarity": 0.5034013605442177
+      },
+      {
+        "id": "test-24",
+        "max_old_sequence_similarity": 0.4297994269340974
+      },
+      {
+        "id": "test-25",
+        "max_old_sequence_similarity": 0.31476997578692495
+      },
+      {
+        "id": "test-26",
+        "max_old_sequence_similarity": 0.37209302325581395
+      },
+      {
+        "id": "test-27",
+        "max_old_sequence_similarity": 0.31413612565445026
+      },
+      {
+        "id": "test-28",
+        "max_old_sequence_similarity": 0.32323232323232326
+      },
+      {
+        "id": "test-29",
+        "max_old_sequence_similarity": 0.3123425692695214
+      },
+      {
+        "id": "test-30",
+        "max_old_sequence_similarity": 0.34986945169712796
+      }
+    ],
+    "limitation": "Lexical similarity/group IDs cannot prove independent authorship or representative real-world sampling"
+  }
+}

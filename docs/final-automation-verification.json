@@ -1,0 +1,545 @@
+{
+  "verified_at": "2026-10-31T22:27:38.858440+00:00",
+  "method": "Real scheduled n8n; live HTTP; AppTest; native PostgreSQL; no mocks",
+  "n8n_version": "2.45.7",
+  "before": {
+    "documents": {
+      "baseline": 20,
+      "current": 25,
+      "changed_original_rows": 0
+    },
+    "document_reviews": {
+      "baseline": 5,
+      "current": 6,
+      "changed_original_rows": 0
+    },
+    "review_events": {
+      "baseline": 51,
+      "current": 63,
+      "changed_original_rows": 0
+    },
+    "original_files_checked": 20,
+    "preserved_artifacts": [
+      "models/current.json",
+      "datasets/synthetic_documents.jsonl",
+      "backend/app/services/text_extraction.py",
+      "backend/app/services/field_extraction.py"
+    ]
+  },
+  "results": [
+    {
+      "document_id": "5731dfcf-8e1e-42c7-8d72-d3519cde74f5",
+      "job": {
+        "id": "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+        "document_id": "5731dfcf-8e1e-42c7-8d72-d3519cde74f5",
+        "filename": "m8-automatic-invoice.png",
+        "status": "ready_for_review",
+        "current_step": "complete",
+        "completed_steps": [
+          "extract",
+          "classify",
+          "fields"
+        ],
+        "attempts": 1,
+        "max_attempts": 3,
+        "last_error": null,
+        "error_code": null,
+        "created_at": "2026-10-31T22:28:18.826521Z",
+        "updated_at": "2026-10-31T22:32:12.505210Z",
+        "started_at": "2026-10-31T22:32:11.167562Z",
+        "completed_at": "2026-10-31T22:32:12.505396Z",
+        "next_attempt_at": null,
+        "lease_expires_at": null,
+        "retry_available": false
+      },
+      "category": "invoice",
+      "extraction_method": "ocr"
+    },
+    {
+      "document_id": "d95c15db-661e-4867-9416-803349b3684b",
+      "job": {
+        "id": "d54db466-ce67-4106-a3df-bebd886342eb",
+        "document_id": "d95c15db-661e-4867-9416-803349b3684b",
+        "filename": "m8-automatic-certificate.png",
+        "status": "ready_for_review",
+        "current_step": "complete",
+        "completed_steps": [
+          "extract",
+          "classify",
+          "fields"
+        ],
+        "attempts": 1,
+        "max_attempts": 3,
+        "last_error": null,
+        "error_code": null,
+        "created_at": "2026-10-31T22:29:00.021110Z",
+        "updated_at": "2026-10-31T22:32:13.343487Z",
+        "started_at": "2026-10-31T22:32:12.533156Z",
+        "completed_at": "2026-10-31T22:32:13.343645Z",
+        "next_attempt_at": null,
+        "lease_expires_at": null,
+        "retry_available": false
+      },
+      "category": "certificate",
+      "extraction_method": "ocr"
+    },
+    {
+      "document_id": "d56281f3-9ab3-43b5-af63-084cd7991e06",
+      "job": {
+        "id": "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+        "document_id": "d56281f3-9ab3-43b5-af63-084cd7991e06",
+        "filename": "m8-automatic-unknown.png",
+        "status": "needs_review",
+        "current_step": "complete",
+        "completed_steps": [
+          "extract",
+          "classify"
+        ],
+        "attempts": 1,
+        "max_attempts": 3,
+        "last_error": null,
+        "error_code": null,
+        "created_at": "2026-10-31T22:29:43.801003Z",
+        "updated_at": "2026-10-31T22:32:13.875207Z",
+        "started_at": "2026-10-31T22:32:13.372777Z",
+        "completed_at": "2026-10-31T22:32:13.875264Z",
+        "next_attempt_at": null,
+        "lease_expires_at": null,
+        "retry_available": false
+      },
+      "category": "unknown",
+      "extraction_method": "ocr"
+    }
+  ],
+  "resumed_existing_synthetic_cases": false,
+  "queued_while_n8n_stopped_survived_api_restart": true,
+  "recovery": {
+    "job": {
+      "id": "075a6a82-c011-4bab-adfe-d9788f6c4c4a",
+      "document_id": "48205b89-ac7e-48f7-a556-3554a7652d3a",
+      "filename": "m8-automatic-recovery.png",
+      "status": "ready_for_review",
+      "current_step": "complete",
+      "completed_steps": [
+        "extract",
+        "classify",
+        "fields"
+      ],
+      "attempts": 2,
+      "max_attempts": 3,
+      "last_error": null,
+      "error_code": null,
+      "created_at": "2026-10-31T22:32:47.007635Z",
+      "updated_at": "2026-10-31T22:33:55.982577Z",
+      "started_at": "2026-10-31T22:33:23.727448Z",
+      "completed_at": "2026-10-31T22:33:55.982836Z",
+      "next_attempt_at": null,
+      "lease_expires_at": null,
+      "retry_available": false
+    },
+    "ocr_timestamp_preserved": true,
+    "failure_code": "model_missing"
+  },
+  "executions": [
+    {
+      "id": 21,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:32:10.806",
+      "stoppedAt": "2026-10-31 22:32:13.886",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": [],
+        "Split jobs": [],
+        "One job at a time": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Claim job": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Claimed": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Extract text": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Extraction saved": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Classify document": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Classification saved": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Supported category": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Extract fields": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Fields saved": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ],
+        "Ready for human review": [
+          "44f43a24-83a0-4603-a8c7-74e4f161c91e",
+          "56f658b8-f503-4e84-bca8-46c2ac0d63a3",
+          "d54db466-ce67-4106-a3df-bebd886342eb"
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:32:15.771",
+      "stoppedAt": "2026-10-31 22:32:15.816",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 23,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:32:20.772",
+      "stoppedAt": "2026-10-31 22:32:20.807",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 24,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:32:25.759",
+      "stoppedAt": "2026-10-31 22:32:25.795",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 25,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:32:25.850",
+      "stoppedAt": "2026-10-31 22:32:25.890",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 26,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.415",
+      "stoppedAt": "2026-10-31 22:33:24.595",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": [],
+        "Split jobs": [],
+        "One job at a time": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Claim job": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Claimed": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Extract text": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Extraction saved": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Classify document": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Classification saved": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.422",
+      "stoppedAt": "2026-10-31 22:33:23.959",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 28,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.429",
+      "stoppedAt": "2026-10-31 22:33:23.979",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 29,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.436",
+      "stoppedAt": "2026-10-31 22:33:23.992",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 30,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.445",
+      "stoppedAt": "2026-10-31 22:33:24.043",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 31,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.453",
+      "stoppedAt": "2026-10-31 22:33:24.030",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 32,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:23.460",
+      "stoppedAt": "2026-10-31 22:33:24.011",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 33,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.341",
+      "stoppedAt": "2026-10-31 22:33:56.003",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": [],
+        "Split jobs": [],
+        "One job at a time": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Claim job": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Claimed": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Extract text": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Extraction saved": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Classify document": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Classification saved": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Supported category": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Extract fields": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Fields saved": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ],
+        "Ready for human review": [
+          "075a6a82-c011-4bab-adfe-d9788f6c4c4a"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.348",
+      "stoppedAt": "2026-10-31 22:33:54.797",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 35,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.356",
+      "stoppedAt": "2026-10-31 22:33:54.882",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 36,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.363",
+      "stoppedAt": "2026-10-31 22:33:54.775",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 37,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.370",
+      "stoppedAt": "2026-10-31 22:33:54.898",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 38,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.385",
+      "stoppedAt": "2026-10-31 22:33:54.944",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 39,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.393",
+      "stoppedAt": "2026-10-31 22:33:55.725",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 40,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.400",
+      "stoppedAt": "2026-10-31 22:33:55.778",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 41,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:54.408",
+      "stoppedAt": "2026-10-31 22:33:55.804",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    },
+    {
+      "id": 42,
+      "status": "success",
+      "mode": "trigger",
+      "startedAt": "2026-10-31 22:33:55.869",
+      "stoppedAt": "2026-10-31 22:33:55.992",
+      "executed_nodes": {
+        "Poll schedule": [],
+        "Pending jobs": [],
+        "Jobs available": []
+      }
+    }
+  ],
+  "after": {
+    "documents": {
+      "baseline": 20,
+      "current": 29,
+      "changed_original_rows": 0
+    },
+    "document_reviews": {
+      "baseline": 5,
+      "current": 6,
+      "changed_original_rows": 0
+    },
+    "review_events": {
+      "baseline": 51,
+      "current": 63,
+      "changed_original_rows": 0
+    },
+    "original_files_checked": 20,
+    "preserved_artifacts": [
+      "models/current.json",
+      "datasets/synthetic_documents.jsonl",
+      "backend/app/services/text_extraction.py",
+      "backend/app/services/field_extraction.py"
+    ]
+  },
+  "rechecked_after_reboot_at": "2026-11-01T10:48:16.360169+00:00",
+  "persisted_m8_job_outcomes_and_execution_ids_21_26_33_rechecked": true
+}

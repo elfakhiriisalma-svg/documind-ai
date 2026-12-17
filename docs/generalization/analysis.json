@@ -1,0 +1,1267 @@
+{
+  "language_metadata_shortcut": {
+    "mapping": {
+      "en": "contract",
+      "fr": "form"
+    },
+    "accuracy": 1.0,
+    "warning": "A source/label confounding diagnostic; uses provided language metadata, not a deployed NLP classifier"
+  },
+  "production_policy_reasons": {
+    "accepted": 61,
+    "low_confidence": 44,
+    "ambiguous_prediction": 1
+  },
+  "selected_historical_base_accuracy": 0.8,
+  "selected_historical_calibrated_accuracy": 0.85,
+  "historical_errors": [
+    {
+      "id": "contract-06-en",
+      "expected": "contract",
+      "base": "contract",
+      "calibrated": "other"
+    },
+    {
+      "id": "contract-06-fr",
+      "expected": "contract",
+      "base": "form",
+      "calibrated": "other"
+    },
+    {
+      "id": "contract-08-fr",
+      "expected": "contract",
+      "base": "other",
+      "calibrated": "other"
+    },
+    {
+      "id": "other-12-en",
+      "expected": "other",
+      "base": "contract",
+      "calibrated": "other"
+    },
+    {
+      "id": "other-12-fr",
+      "expected": "other",
+      "base": "form",
+      "calibrated": "other"
+    }
+  ],
+  "raw_errors_and_abstentions": {
+    "published": [
+      {
+        "id": "cuad-0221",
+        "group": "real-group-0221",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3150460153341133,
+        "probabilities": {
+          "certificate": 0.2335256210258912,
+          "contract": 0.3150460153341133,
+          "form": 0.0957301461081434,
+          "invoice": 0.11796185961124694,
+          "other": 0.23773635792060516
+        }
+      },
+      {
+        "id": "cuad-0014",
+        "group": "real-group-0014",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.34739139031739774,
+        "probabilities": {
+          "certificate": 0.16344562699922932,
+          "contract": 0.34739139031739774,
+          "form": 0.11768528153848941,
+          "invoice": 0.21426736728911747,
+          "other": 0.157210333855766
+        }
+      },
+      {
+        "id": "cuad-0487",
+        "group": "real-group-0006",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3475140732374067,
+        "probabilities": {
+          "certificate": 0.20444743122725187,
+          "contract": 0.3475140732374067,
+          "form": 0.11112274188892549,
+          "invoice": 0.10052692406320787,
+          "other": 0.23638882958320803
+        }
+      },
+      {
+        "id": "cuad-0214",
+        "group": "real-group-0214",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.33378966856157144,
+        "probabilities": {
+          "certificate": 0.2035643354240766,
+          "contract": 0.33378966856157144,
+          "form": 0.13273622718396766,
+          "invoice": 0.1161917115672519,
+          "other": 0.21371805726313234
+        }
+      },
+      {
+        "id": "cuad-0415",
+        "group": "real-group-0415",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.30097781867675844,
+        "probabilities": {
+          "certificate": 0.21926793055212188,
+          "contract": 0.30097781867675844,
+          "form": 0.1260139308247945,
+          "invoice": 0.11267673203282036,
+          "other": 0.24106358791350485
+        }
+      },
+      {
+        "id": "cuad-0389",
+        "group": "real-group-0389",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3362785116379631,
+        "probabilities": {
+          "certificate": 0.19012591150395397,
+          "contract": 0.3362785116379631,
+          "form": 0.10770849991539556,
+          "invoice": 0.09986581883127064,
+          "other": 0.26602125811141675
+        }
+      },
+      {
+        "id": "cuad-0114",
+        "group": "real-group-0114",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3302592561446639,
+        "probabilities": {
+          "certificate": 0.2169389588591874,
+          "contract": 0.3302592561446639,
+          "form": 0.0969422956052082,
+          "invoice": 0.14713610269104407,
+          "other": 0.2087233866998965
+        }
+      },
+      {
+        "id": "cuad-0475",
+        "group": "real-group-0475",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.29860745409224587,
+        "probabilities": {
+          "certificate": 0.2575252971858022,
+          "contract": 0.29860745409224587,
+          "form": 0.11116252032994516,
+          "invoice": 0.10189374285263648,
+          "other": 0.23081098553937024
+        }
+      },
+      {
+        "id": "cuad-0235",
+        "group": "real-group-0235",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3137953736834059,
+        "probabilities": {
+          "certificate": 0.20858722480122727,
+          "contract": 0.3137953736834059,
+          "form": 0.14548202468185592,
+          "invoice": 0.1288176455101893,
+          "other": 0.20331773132332165
+        }
+      },
+      {
+        "id": "cuad-0329",
+        "group": "real-group-0329",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.2728330553402622,
+        "probabilities": {
+          "certificate": 0.21118309778888056,
+          "contract": 0.2728330553402622,
+          "form": 0.12234657361010404,
+          "invoice": 0.18597357417509827,
+          "other": 0.20766369908565493
+        }
+      },
+      {
+        "id": "cuad-0145",
+        "group": "real-group-0145",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.28861520684972564,
+        "probabilities": {
+          "certificate": 0.28861520684972564,
+          "contract": 0.2645450129372395,
+          "form": 0.10799082209896557,
+          "invoice": 0.10006978830849592,
+          "other": 0.23877916980557337
+        }
+      },
+      {
+        "id": "cuad-0431",
+        "group": "real-group-0431",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3343875029211514,
+        "probabilities": {
+          "certificate": 0.20339128114526694,
+          "contract": 0.3343875029211514,
+          "form": 0.1175501742278765,
+          "invoice": 0.115852896172155,
+          "other": 0.2288181455335503
+        }
+      },
+      {
+        "id": "cuad-0309",
+        "group": "real-group-0309",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.33233333805197834,
+        "probabilities": {
+          "certificate": 0.17095548836080682,
+          "contract": 0.33233333805197834,
+          "form": 0.12376215865252937,
+          "invoice": 0.15200275480327252,
+          "other": 0.220946260131413
+        }
+      },
+      {
+        "id": "cuad-0317",
+        "group": "real-group-0317",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.34457563982247336,
+        "probabilities": {
+          "certificate": 0.23457558203954829,
+          "contract": 0.34457563982247336,
+          "form": 0.13292075754807997,
+          "invoice": 0.10297218976071908,
+          "other": 0.18495583082917944
+        }
+      },
+      {
+        "id": "cuad-0363",
+        "group": "real-group-0363",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3258504778167966,
+        "probabilities": {
+          "certificate": 0.19015565813730848,
+          "contract": 0.3258504778167966,
+          "form": 0.10195859066884731,
+          "invoice": 0.11330313757129809,
+          "other": 0.26873213580574956
+        }
+      },
+      {
+        "id": "cuad-0486",
+        "group": "real-group-0486",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.3191562542970486,
+        "probabilities": {
+          "certificate": 0.22069375741832017,
+          "contract": 0.3191562542970486,
+          "form": 0.10173788294452328,
+          "invoice": 0.12425992921377037,
+          "other": 0.23415217612633768
+        }
+      },
+      {
+        "id": "cuad-0083",
+        "group": "real-group-0083",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.35214809062364266,
+        "probabilities": {
+          "certificate": 0.18114104803219863,
+          "contract": 0.35214809062364266,
+          "form": 0.10323950043601565,
+          "invoice": 0.10196764638065144,
+          "other": 0.2615037145274916
+        }
+      },
+      {
+        "id": "xfund-train-020",
+        "group": "real-group-0530",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.2953142772193696,
+        "probabilities": {
+          "certificate": 0.2578787099401929,
+          "contract": 0.17508741260889962,
+          "form": 0.2953142772193696,
+          "invoice": 0.11775144125192534,
+          "other": 0.1539681589796126
+        }
+      },
+      {
+        "id": "xfund-val-005",
+        "group": "real-group-0530",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.2897043170259148,
+        "probabilities": {
+          "certificate": 0.25409263360194284,
+          "contract": 0.17402906758852188,
+          "form": 0.2897043170259148,
+          "invoice": 0.12848076211223072,
+          "other": 0.15369321967138969
+        }
+      },
+      {
+        "id": "xfund-train-046",
+        "group": "real-group-0556",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.286794171096549,
+        "probabilities": {
+          "certificate": 0.286794171096549,
+          "contract": 0.1625304664883645,
+          "form": 0.21423169711795562,
+          "invoice": 0.14366181912951986,
+          "other": 0.1927818461676111
+        }
+      },
+      {
+        "id": "xfund-val-016",
+        "group": "real-group-0675",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "other",
+        "policy": "unknown",
+        "confidence": 0.27813935147927993,
+        "probabilities": {
+          "certificate": 0.21758153829333957,
+          "contract": 0.18710180974906154,
+          "form": 0.2112411826842391,
+          "invoice": 0.10593611779407988,
+          "other": 0.27813935147927993
+        }
+      },
+      {
+        "id": "xfund-train-148",
+        "group": "real-group-0658",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.22364738262728556,
+        "probabilities": {
+          "certificate": 0.22364738262728556,
+          "contract": 0.185328001787016,
+          "form": 0.21734465832672886,
+          "invoice": 0.1512780104246893,
+          "other": 0.22240194683428013
+        }
+      },
+      {
+        "id": "xfund-train-006",
+        "group": "real-group-0516",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.23871546812428646,
+        "probabilities": {
+          "certificate": 0.22289647397139273,
+          "contract": 0.19134478638035665,
+          "form": 0.23871546812428646,
+          "invoice": 0.11976316550378324,
+          "other": 0.22728010602018092
+        }
+      },
+      {
+        "id": "xfund-train-029",
+        "group": "real-group-0539",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.2708293209142191,
+        "probabilities": {
+          "certificate": 0.2708293209142191,
+          "contract": 0.1901791680281239,
+          "form": 0.17377494473034943,
+          "invoice": 0.10447604381450426,
+          "other": 0.2607405225128032
+        }
+      },
+      {
+        "id": "xfund-train-106",
+        "group": "real-group-0616",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.27741779310155124,
+        "probabilities": {
+          "certificate": 0.22710141989912583,
+          "contract": 0.20061784509582095,
+          "form": 0.27741779310155124,
+          "invoice": 0.1035419268555041,
+          "other": 0.19132101504799787
+        }
+      },
+      {
+        "id": "xfund-train-113",
+        "group": "real-group-0623",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.3302541930154514,
+        "probabilities": {
+          "certificate": 0.3302541930154514,
+          "contract": 0.1515193481252424,
+          "form": 0.14487275414073478,
+          "invoice": 0.1026021230745481,
+          "other": 0.2707515816440233
+        }
+      },
+      {
+        "id": "xfund-train-133",
+        "group": "real-group-0643",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.23437628528055285,
+        "probabilities": {
+          "certificate": 0.23437628528055285,
+          "contract": 0.20502085029984732,
+          "form": 0.181361388407511,
+          "invoice": 0.1766891479876146,
+          "other": 0.20255232802447426
+        }
+      },
+      {
+        "id": "xfund-train-146",
+        "group": "real-group-0656",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.27386147641394404,
+        "probabilities": {
+          "certificate": 0.2111912483328246,
+          "contract": 0.16580425116785255,
+          "form": 0.27386147641394404,
+          "invoice": 0.10088599788189705,
+          "other": 0.24825702620348183
+        }
+      },
+      {
+        "id": "xfund-train-016",
+        "group": "real-group-0526",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.2597699216245255,
+        "probabilities": {
+          "certificate": 0.2597699216245255,
+          "contract": 0.16358953232296025,
+          "form": 0.21553629599274485,
+          "invoice": 0.11261055084041852,
+          "other": 0.24849369921935088
+        }
+      },
+      {
+        "id": "xfund-train-117",
+        "group": "real-group-0627",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.2666646581222802,
+        "probabilities": {
+          "certificate": 0.2666646581222802,
+          "contract": 0.26327181321687904,
+          "form": 0.16023826357964077,
+          "invoice": 0.0954546261283116,
+          "other": 0.2143706389528885
+        }
+      },
+      {
+        "id": "xfund-train-098",
+        "group": "real-group-0608",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.23305164198639503,
+        "probabilities": {
+          "certificate": 0.2024739428436419,
+          "contract": 0.20161440952761747,
+          "form": 0.23305164198639503,
+          "invoice": 0.15330639847978259,
+          "other": 0.2095536071625629
+        }
+      },
+      {
+        "id": "xfund-val-026",
+        "group": "real-group-0685",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.2859745909057414,
+        "probabilities": {
+          "certificate": 0.19400321889122046,
+          "contract": 0.18421842683283307,
+          "form": 0.2859745909057414,
+          "invoice": 0.12336231033878783,
+          "other": 0.21244145303141712
+        }
+      },
+      {
+        "id": "xfund-val-033",
+        "group": "real-group-0692",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.28441683410528446,
+        "probabilities": {
+          "certificate": 0.20359812416247308,
+          "contract": 0.28441683410528446,
+          "form": 0.18347126755556398,
+          "invoice": 0.09095691779519087,
+          "other": 0.23755685638148769
+        }
+      },
+      {
+        "id": "xfund-val-012",
+        "group": "real-group-0671",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.23768708621191373,
+        "probabilities": {
+          "certificate": 0.21105385680053024,
+          "contract": 0.19265574536116783,
+          "form": 0.23768708621191373,
+          "invoice": 0.15634154854443216,
+          "other": 0.20226176308195606
+        }
+      },
+      {
+        "id": "xfund-train-017",
+        "group": "real-group-0527",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "other",
+        "policy": "unknown",
+        "confidence": 0.24708362056657776,
+        "probabilities": {
+          "certificate": 0.23564870842086094,
+          "contract": 0.1763948870531274,
+          "form": 0.21688704702469444,
+          "invoice": 0.12398573693473945,
+          "other": 0.24708362056657776
+        }
+      },
+      {
+        "id": "xfund-train-091",
+        "group": "real-group-0601",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.3250383352715763,
+        "probabilities": {
+          "certificate": 0.20419989427022137,
+          "contract": 0.16109917254670236,
+          "form": 0.3250383352715763,
+          "invoice": 0.10005308602517407,
+          "other": 0.209609511886326
+        }
+      },
+      {
+        "id": "xfund-train-086",
+        "group": "real-group-0596",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.2612094311685904,
+        "probabilities": {
+          "certificate": 0.22940089783133108,
+          "contract": 0.19532496157029394,
+          "form": 0.2612094311685904,
+          "invoice": 0.13085985161159086,
+          "other": 0.18320485781819376
+        }
+      },
+      {
+        "id": "xfund-train-087",
+        "group": "real-group-0597",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "other",
+        "policy": "unknown",
+        "confidence": 0.2775023999480099,
+        "probabilities": {
+          "certificate": 0.24134481001778424,
+          "contract": 0.247375849246581,
+          "form": 0.11873242420132149,
+          "invoice": 0.11504451658630331,
+          "other": 0.2775023999480099
+        }
+      },
+      {
+        "id": "xfund-train-112",
+        "group": "real-group-0622",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.2802478434637698,
+        "probabilities": {
+          "certificate": 0.2802478434637698,
+          "contract": 0.175113685774723,
+          "form": 0.2268563741451929,
+          "invoice": 0.13731256138566814,
+          "other": 0.18046953523064613
+        }
+      },
+      {
+        "id": "xfund-train-015",
+        "group": "real-group-0525",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "other",
+        "policy": "unknown",
+        "confidence": 0.32995936955841687,
+        "probabilities": {
+          "certificate": 0.19666099352049468,
+          "contract": 0.1626106872815279,
+          "form": 0.20604002855004652,
+          "invoice": 0.10472892108951405,
+          "other": 0.32995936955841687
+        }
+      },
+      {
+        "id": "xfund-train-055",
+        "group": "real-group-0565",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "other",
+        "policy": "unknown",
+        "confidence": 0.2525672769922563,
+        "probabilities": {
+          "certificate": 0.20944420991193916,
+          "contract": 0.15921425976110953,
+          "form": 0.2506261303856655,
+          "invoice": 0.12814812294902955,
+          "other": 0.2525672769922563
+        }
+      },
+      {
+        "id": "xfund-train-102",
+        "group": "real-group-0612",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.2833816189467886,
+        "probabilities": {
+          "certificate": 0.19708389900798962,
+          "contract": 0.1993703174105483,
+          "form": 0.2833816189467886,
+          "invoice": 0.13162714434991513,
+          "other": 0.1885370202847583
+        }
+      },
+      {
+        "id": "xfund-train-011",
+        "group": "real-group-0521",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.28011870446258724,
+        "probabilities": {
+          "certificate": 0.28011870446258724,
+          "contract": 0.1583770213001225,
+          "form": 0.21816197070884283,
+          "invoice": 0.12074650971180675,
+          "other": 0.22259579381664074
+        }
+      },
+      {
+        "id": "xfund-train-092",
+        "group": "real-group-0602",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "other",
+        "policy": "unknown",
+        "confidence": 0.30639895487568725,
+        "probabilities": {
+          "certificate": 0.2335446357354806,
+          "contract": 0.21042023142032545,
+          "form": 0.1349750694297223,
+          "invoice": 0.11466110853878433,
+          "other": 0.30639895487568725
+        }
+      },
+      {
+        "id": "xfund-train-049",
+        "group": "real-group-0559",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "certificate",
+        "policy": "unknown",
+        "confidence": 0.25717256626954055,
+        "probabilities": {
+          "certificate": 0.25717256626954055,
+          "contract": 0.15520745803984745,
+          "form": 0.22579609620724664,
+          "invoice": 0.12133249838756921,
+          "other": 0.24049138109579613
+        }
+      }
+    ],
+    "word_lr": [
+      {
+        "id": "cuad-0451",
+        "group": "real-group-0451",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8763289049000063,
+        "probabilities": {
+          "certificate": 0.003388171964355342,
+          "contract": 0.8763289049000063,
+          "form": 0.0007266811253292531,
+          "invoice": 0.0024199380494741548,
+          "other": 0.11713630396083516
+        }
+      },
+      {
+        "id": "xfund-train-015",
+        "group": "real-group-0525",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.6928071635299503,
+        "probabilities": {
+          "certificate": 0.0032291841376903252,
+          "contract": 0.0004183950295689458,
+          "form": 0.6928071635299503,
+          "invoice": 0.0011495222510552515,
+          "other": 0.3023957350517351
+        }
+      },
+      {
+        "id": "xfund-train-092",
+        "group": "real-group-0602",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.7523763185481576,
+        "probabilities": {
+          "certificate": 0.00970604298460795,
+          "contract": 0.0006612924814292201,
+          "form": 0.7523763185481576,
+          "invoice": 0.0015083163645566717,
+          "other": 0.2357480296212486
+        }
+      }
+    ],
+    "char_lr": [],
+    "word_svm": [
+      {
+        "id": "xfund-train-015",
+        "group": "real-group-0525",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.8591265941352759,
+        "probabilities": {
+          "certificate": 0.003104393678992547,
+          "contract": 0.00023966280449669474,
+          "form": 0.8591265941352759,
+          "invoice": 0.0021482637723525193,
+          "other": 0.1353810856088822
+        }
+      }
+    ],
+    "minilm_lr": [
+      {
+        "id": "cuad-0297",
+        "group": "real-group-0120",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8494090189558925,
+        "probabilities": {
+          "certificate": 0.008820439185327907,
+          "contract": 0.8494090189558925,
+          "form": 0.11578946673007524,
+          "invoice": 0.025976840308122764,
+          "other": 4.234820581700674e-06
+        }
+      },
+      {
+        "id": "cuad-0469",
+        "group": "real-group-0388",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8995203174709686,
+        "probabilities": {
+          "certificate": 0.04314945136951405,
+          "contract": 0.8995203174709686,
+          "form": 0.054924935679179214,
+          "invoice": 0.0024010174296477944,
+          "other": 4.278050690481057e-06
+        }
+      },
+      {
+        "id": "cuad-0006",
+        "group": "real-group-0006",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8862176121488236,
+        "probabilities": {
+          "certificate": 0.025077447521395183,
+          "contract": 0.8862176121488236,
+          "form": 0.0885240813811062,
+          "invoice": 0.00012982386300800902,
+          "other": 5.103508566703706e-05
+        }
+      },
+      {
+        "id": "cuad-0487",
+        "group": "real-group-0006",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.7818040941209363,
+        "probabilities": {
+          "certificate": 0.032669077888297,
+          "contract": 0.7818040941209363,
+          "form": 0.15463762749325172,
+          "invoice": 0.0032884744475791274,
+          "other": 0.027600726049935877
+        }
+      },
+      {
+        "id": "cuad-0303",
+        "group": "real-group-0303",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.5873511367277331,
+        "probabilities": {
+          "certificate": 0.00041064627152238864,
+          "contract": 0.5873511367277331,
+          "form": 0.003450811602463274,
+          "invoice": 0.40875017643819767,
+          "other": 3.72289600836709e-05
+        }
+      },
+      {
+        "id": "cuad-0356",
+        "group": "real-group-0356",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8173836798569313,
+        "probabilities": {
+          "certificate": 0.015965917135145894,
+          "contract": 0.8173836798569313,
+          "form": 0.148564175489058,
+          "invoice": 0.017640770964614052,
+          "other": 0.0004454565542507533
+        }
+      },
+      {
+        "id": "cuad-0389",
+        "group": "real-group-0389",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.829115890623837,
+        "probabilities": {
+          "certificate": 0.007183765952769095,
+          "contract": 0.829115890623837,
+          "form": 0.07522244102959703,
+          "invoice": 0.0018413940437914894,
+          "other": 0.0866365083500055
+        }
+      },
+      {
+        "id": "cuad-0114",
+        "group": "real-group-0114",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.6777347215604222,
+        "probabilities": {
+          "certificate": 0.0005433587604278925,
+          "contract": 0.6777347215604222,
+          "form": 0.00791614651977251,
+          "invoice": 0.3136531447322009,
+          "other": 0.00015262842717654593
+        }
+      },
+      {
+        "id": "cuad-0364",
+        "group": "real-group-0364",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8930357433185382,
+        "probabilities": {
+          "certificate": 0.0010578697128124969,
+          "contract": 0.8930357433185382,
+          "form": 0.10303011048440236,
+          "invoice": 0.00284310530336675,
+          "other": 3.3171180880311656e-05
+        }
+      },
+      {
+        "id": "cuad-0235",
+        "group": "real-group-0235",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8841304356329013,
+        "probabilities": {
+          "certificate": 0.003112563685278833,
+          "contract": 0.8841304356329013,
+          "form": 0.11176716082316576,
+          "invoice": 0.0009199623746514442,
+          "other": 6.987748400273413e-05
+        }
+      },
+      {
+        "id": "cuad-0367",
+        "group": "real-group-0367",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.5731064632863898,
+        "probabilities": {
+          "certificate": 0.011641888402198047,
+          "contract": 0.5731064632863898,
+          "form": 0.3785138405760381,
+          "invoice": 0.036388267258518237,
+          "other": 0.0003495404768559196
+        }
+      },
+      {
+        "id": "cuad-0309",
+        "group": "real-group-0309",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.5921977521891664,
+        "probabilities": {
+          "certificate": 0.00025196270846216296,
+          "contract": 0.5921977521891664,
+          "form": 0.005694568352622345,
+          "invoice": 0.4018347009410852,
+          "other": 2.101580866387583e-05
+        }
+      },
+      {
+        "id": "cuad-0083",
+        "group": "real-group-0083",
+        "source": "cuad",
+        "language": "en",
+        "label": "contract",
+        "raw": "contract",
+        "policy": "unknown",
+        "confidence": 0.8847003254654418,
+        "probabilities": {
+          "certificate": 0.0675498218128247,
+          "contract": 0.8847003254654418,
+          "form": 0.037725135150410524,
+          "invoice": 0.0027628120089027543,
+          "other": 0.007261905562420123
+        }
+      },
+      {
+        "id": "xfund-train-029",
+        "group": "real-group-0539",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.7632031183352783,
+        "probabilities": {
+          "certificate": 0.030859332675578294,
+          "contract": 0.1942955994093726,
+          "form": 0.7632031183352783,
+          "invoice": 0.01164085803061464,
+          "other": 1.0915491561358913e-06
+        }
+      },
+      {
+        "id": "xfund-train-117",
+        "group": "real-group-0627",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.8292436515597122,
+        "probabilities": {
+          "certificate": 0.010034498332259605,
+          "contract": 0.15648261586624002,
+          "form": 0.8292436515597122,
+          "invoice": 0.004209626993334803,
+          "other": 2.9607248453180196e-05
+        }
+      },
+      {
+        "id": "xfund-train-098",
+        "group": "real-group-0608",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.609621829551475,
+        "probabilities": {
+          "certificate": 0.0025702903914043528,
+          "contract": 0.062102579222332616,
+          "form": 0.609621829551475,
+          "invoice": 0.32551954582868387,
+          "other": 0.00018575500610408088
+        }
+      },
+      {
+        "id": "xfund-val-033",
+        "group": "real-group-0692",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.6808331908218999,
+        "probabilities": {
+          "certificate": 0.016211171076072624,
+          "contract": 0.2972100063427094,
+          "form": 0.6808331908218999,
+          "invoice": 0.005745506782981614,
+          "other": 1.2497633653286472e-07
+        }
+      },
+      {
+        "id": "xfund-train-086",
+        "group": "real-group-0596",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.7872475686016405,
+        "probabilities": {
+          "certificate": 0.0014873439649206275,
+          "contract": 0.0849478840166432,
+          "form": 0.7872475686016405,
+          "invoice": 0.12631572810655825,
+          "other": 1.475310237556359e-06
+        }
+      },
+      {
+        "id": "xfund-train-015",
+        "group": "real-group-0525",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.7864673760964976,
+        "probabilities": {
+          "certificate": 0.0029368007655697637,
+          "contract": 0.021386414154664087,
+          "form": 0.7864673760964976,
+          "invoice": 0.001110379011901161,
+          "other": 0.18809902997136732
+        }
+      },
+      {
+        "id": "xfund-val-029",
+        "group": "real-group-0688",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.8922342353229419,
+        "probabilities": {
+          "certificate": 0.017977618281120315,
+          "contract": 0.08867750547012206,
+          "form": 0.8922342353229419,
+          "invoice": 0.0010882001569536325,
+          "other": 2.2440768862012873e-05
+        }
+      },
+      {
+        "id": "xfund-train-011",
+        "group": "real-group-0521",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.8918001035003351,
+        "probabilities": {
+          "certificate": 0.020037600820465257,
+          "contract": 0.0875268600913977,
+          "form": 0.8918001035003351,
+          "invoice": 0.0002847700274863499,
+          "other": 0.000350665560315287
+        }
+      },
+      {
+        "id": "xfund-train-092",
+        "group": "real-group-0602",
+        "source": "xfund-fr",
+        "language": "fr",
+        "label": "form",
+        "raw": "form",
+        "policy": "unknown",
+        "confidence": 0.6748166457884525,
+        "probabilities": {
+          "certificate": 0.00988477218431816,
+          "contract": 0.3085577915245173,
+          "form": 0.6748166457884525,
+          "invoice": 0.004767875216743947,
+          "other": 0.001972915285967974
+        }
+      }
+    ]
+  }
+}

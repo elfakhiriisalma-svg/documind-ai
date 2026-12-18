@@ -1,3 +1,5 @@
+> **Projet d'équipe – EMSI Marrakech 2026-2027.** Contribution de Salma Elfakhiri : interface React / TypeScript (traitement des documents, revue et approbation, tableaux de bord).
+
 <div align="center">
 
 # DocuMind AI
